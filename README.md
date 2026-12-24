@@ -62,3 +62,7 @@ Months and rules are in `internal/gorean`.
 ## Building
 
 With Go installed, run `./build.sh`. Tests: `go test ./...`.
+
+## License
+
+[MIT](LICENSE)
