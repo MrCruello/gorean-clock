@@ -65,4 +65,5 @@ With Go installed, run `./build.sh`. Tests: `go test ./...`.
 
 ## License
 
-[MIT](LICENSE)
+[MIT](LICENSE). `GoreanClock.exe` also contains code from Go and lxn/win; if you
+share it, include [their license notices](THIRD_PARTY_LICENSES.txt).
