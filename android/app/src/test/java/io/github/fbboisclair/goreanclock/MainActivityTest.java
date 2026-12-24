@@ -3,11 +3,17 @@ package io.github.fbboisclair.goreanclock;
 import static org.junit.Assert.assertEquals;
 import static org.junit.Assert.assertFalse;
 import static org.junit.Assert.assertNotNull;
+import static org.junit.Assert.assertNull;
 import static org.junit.Assert.assertTrue;
+import static org.robolectric.Shadows.shadowOf;
 
+import android.Manifest;
 import android.app.AlertDialog;
 import android.graphics.Bitmap;
 import android.graphics.Canvas;
+import android.location.Location;
+import android.location.LocationManager;
+import android.os.SystemClock;
 import android.view.View;
 import android.widget.CheckBox;
 import android.widget.EditText;
@@ -23,7 +29,10 @@ import org.robolectric.RuntimeEnvironment;
 import org.robolectric.android.controller.ActivityController;
 import org.robolectric.annotation.Config;
 import org.robolectric.annotation.GraphicsMode;
+import org.robolectric.shadows.ShadowApplication;
 import org.robolectric.shadows.ShadowDialog;
+import org.robolectric.shadows.ShadowLocationManager;
+import org.robolectric.shadows.ShadowLooper;
 
 /** Drives the screen; no test here reaches the network. */
 @RunWith(RobolectricTestRunner.class)
@@ -38,7 +47,7 @@ public class MainActivityTest {
         f.setAccessible(true);
         f.set(null, null);
         clock = Clock.get(RuntimeEnvironment.getApplication());
-        clock.sync = new Ntp.Sync("test", 1798134240000L, 1798134239500L, android.os.SystemClock.elapsedRealtime());
+        clock.sync = new Ntp.Sync("test", 1798134240000L, 1798134239500L, SystemClock.elapsedRealtime());
         clock.syncJob.start();
         clock.placeJob.start();
     }
@@ -109,7 +118,7 @@ public class MainActivityTest {
         ok.performClick();
         assertNotNull(zone.getError());
         assertFalse(clock.manual());
-        org.robolectric.shadows.ShadowLooper.idleMainLooper();
+        ShadowLooper.idleMainLooper();
         screenshot(d.getWindow().getDecorView(), "settings");
         zone.setText("Asia/Tokyo");
         ok.performClick();
@@ -117,5 +126,65 @@ public class MainActivityTest {
         assertTrue(clock.manual());
         assertEquals(139.69, clock.place().longitude(), 1e-9);
         assertEquals("Asia/Tokyo", clock.zone().getId());
+    }
+
+    private ShadowLocationManager phoneLocation(boolean allowed) {
+        clock.placeJob.done(true);
+        clock.placeJob.reset();
+        clock.prefs.edit().putBoolean("sun", true).putBoolean("asked", true).apply();
+        ShadowApplication app = shadowOf(RuntimeEnvironment.getApplication());
+        if (allowed) app.grantPermissions(Manifest.permission.ACCESS_COARSE_LOCATION);
+        ShadowLocationManager lm = shadowOf(RuntimeEnvironment.getApplication().getSystemService(LocationManager.class));
+        lm.setProviderEnabled(LocationManager.NETWORK_PROVIDER, true);
+        return lm;
+    }
+
+    private static Location fix(double longitude) {
+        Location l = new Location(LocationManager.NETWORK_PROVIDER);
+        l.setLatitude(45.5);
+        l.setLongitude(longitude);
+        l.setTime(System.currentTimeMillis());
+        l.setElapsedRealtimeNanos(SystemClock.elapsedRealtimeNanos());
+        return l;
+    }
+
+    @Test
+    public void usesRecentPhoneLocation() {
+        phoneLocation(true).setLastKnownLocation(LocationManager.NETWORK_PROVIDER, fix(-73.56));
+        clock.poll();
+        assertEquals(new Place("", -73.56, Place.Source.PHONE), clock.place());
+    }
+
+    @Test
+    public void waitsForNewPhoneLocation() {
+        ShadowLocationManager lm = phoneLocation(true);
+        clock.poll();
+        assertNull(clock.place());
+        lm.simulateLocation(fix(2.35));
+        ShadowLooper.idleMainLooper();
+        assertEquals(new Place("", 2.35, Place.Source.PHONE), clock.place());
+        assertFalse(clock.placeJob.running || clock.placeJob.failed);
+    }
+
+    @Test
+    public void withoutPermissionReportsFailedLookup() throws Exception {
+        Place.services = new String[] {"http://127.0.0.1:1/"};
+        phoneLocation(false).setLastKnownLocation(LocationManager.NETWORK_PROVIDER, fix(-73.56));
+        clock.poll();
+        for (int i = 0; i < 100 && clock.placeJob.running; i++) {
+            Thread.sleep(20);
+            ShadowLooper.idleMainLooper();
+        }
+        assertTrue(clock.placeJob.failed);
+        assertNull(clock.place());
+    }
+
+    @Test
+    public void asksForLocationOnlyForSunTime() {
+        MainActivity a = Robolectric.buildActivity(MainActivity.class).setup().get();
+        assertNull(shadowOf(a).getLastRequestedPermission());
+        a.findViewById(R.id.mode).performClick();
+        assertEquals(Manifest.permission.ACCESS_COARSE_LOCATION,
+                shadowOf(a).getLastRequestedPermission().requestedPermissions[0]);
     }
 }

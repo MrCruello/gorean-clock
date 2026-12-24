@@ -35,4 +35,5 @@
     <string name="bad_longitude">Entrez une longitude entre -180 et 180</string>
     <string name="bad_zone">Fuseau horaire inconnu</string>
     <string name="bad_offset">Entrez un nombre entier de 0 à 99999</string>
+    <dimen name="date">16sp</dimen> <!-- the longest day must fit a 360dp screen -->
 </resources>
