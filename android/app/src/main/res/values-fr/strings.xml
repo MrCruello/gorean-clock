@@ -36,4 +36,7 @@
     <string name="bad_zone">Fuseau horaire inconnu</string>
     <string name="bad_offset">Entrez un nombre entier de 0 à 99999</string>
     <dimen name="date">16sp</dimen> <!-- the longest day must fit a 360dp screen -->
+    <string name="last_known">%1$s (dernier lieu connu)</string>
+    <string name="widget_description">Heure et date goréennes. Les grandes tailles ajoutent l\'heure universelle.</string>
+    <string name="widget_sample">Cinquième jour de la Deuxième Main de Se\'Var, 10 176 Contasta Ar</string>
 </resources>

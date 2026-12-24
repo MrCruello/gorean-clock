@@ -35,4 +35,7 @@
     <string name="bad_longitude">Enter a longitude between -180 and 180</string>
     <string name="bad_zone">Unknown time zone</string>
     <string name="bad_offset">Enter a whole number from 0 to 99999</string>
+    <string name="last_known">%1$s (last known)</string>
+    <string name="widget_description">Gorean time and date. Wider sizes add universal time.</string>
+    <string name="widget_sample">Fifth Day of the Second Hand of Se\'Var, 10,176 Contasta Ar</string>
 </resources>

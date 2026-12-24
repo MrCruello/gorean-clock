@@ -4,6 +4,7 @@ import android.Manifest;
 import android.content.Context;
 import android.content.SharedPreferences;
 import android.content.pm.PackageManager;
+import android.content.res.Configuration;
 import android.location.Location;
 import android.location.LocationListener;
 import android.location.LocationManager;
@@ -16,6 +17,7 @@ import java.time.Instant;
 import java.time.ZoneId;
 import java.util.ArrayList;
 import java.util.List;
+import java.util.Locale;
 import java.util.concurrent.ExecutorService;
 import java.util.concurrent.Executors;
 
@@ -28,6 +30,15 @@ final class Clock {
     static Clock get(Context c) {
         if (instance == null) instance = new Clock(c.getApplicationContext());
         return instance;
+    }
+
+    /** The context in the language chosen in the app, which may differ from the phone's. */
+    static Context localized(Context base) {
+        String language = get(base).prefs.getString("language", "");
+        if (language.isEmpty()) return base;
+        Configuration c = new Configuration(base.getResources().getConfiguration());
+        c.setLocale(Locale.forLanguageTag(language));
+        return base.createConfigurationContext(c);
     }
 
     /** A background request that repeats. */
@@ -98,7 +109,25 @@ final class Clock {
             return new Place(prefs.getString("name", ""), Double.longBitsToDouble(prefs.getLong("longitude", 0)),
                     Place.Source.MANUAL);
         }
+        if (found == null && prefs.contains("lastLongitude")) {
+            return new Place(prefs.getString("lastName", ""),
+                    Double.longBitsToDouble(prefs.getLong("lastLongitude", 0)), Place.Source.LAST_KNOWN);
+        }
         return found;
+    }
+
+    /** Remembers an automatic place, so that the widget has it when the app is not running. */
+    private void setFound(Place p) {
+        found = p;
+        prefs.edit().putString("lastName", p.name())
+                .putLong("lastLongitude", Double.doubleToLongBits(p.longitude())).apply();
+        ClockWidget.updateAll(context);
+    }
+
+    /** Local time as the user wants it: sun time if chosen and possible, else zone time. */
+    Gorean.Frame localFrame() {
+        Place p = place();
+        return sunWanted() && p != null ? Gorean.sun(p.longitude()) : Gorean.zone(zone());
     }
 
     Instant now() {
@@ -152,14 +181,14 @@ final class Clock {
             }
             Place result = p;
             main.post(() -> {
-                if (result != null) found = result;
+                if (result != null) setFound(result);
                 placeJob.done(result != null);
             });
         });
     }
 
     private void useFix(Location l) {
-        found = new Place("", l.getLongitude(), Place.Source.PHONE);
+        setFound(new Place("", l.getLongitude(), Place.Source.PHONE));
         placeJob.done(true);
     }
 

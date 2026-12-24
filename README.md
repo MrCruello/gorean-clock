@@ -3,6 +3,13 @@
 Shows local and universal time in the calendar of Ar, from John Norman's Gor
 novels. There is a Windows program and an [Android app](#android).
 
+## Download
+
+- **Windows 10 and 11 (64-bit):** [GoreanClock.exe](https://github.com/MrCruello/gorean-clock/raw/main/release/GoreanClock.exe)
+- **Android 8 or later:** [GoreanClock.apk](https://github.com/MrCruello/gorean-clock/raw/main/release/GoreanClock.apk)
+
+Both are in the [release](release) folder.
+
 ## Windows
 
 Runs on 64-bit Windows 10 and 11 with nothing to install: double-click
@@ -40,7 +47,14 @@ program, with these differences:
   refuse, or the phone has none, your IP address is sent to ipwho.is, or to
   freeipapi.com if that fails. Setting the place yourself avoids both.
 - Time comes from pool.ntp.org, time.android.com or time.cloudflare.com while
-  the app is open. There is no tray icon or widget.
+  the app is open. There is no tray icon.
+
+**Widget:** touch and hold the home screen, choose Widgets, then Gorean Clock.
+It shows the local Ahn, Ehn and date, and universal time too when it is wide
+enough. It redraws at each new Ehn (108 seconds) without waking the phone, and
+uses the app's language, sun time and place settings. It never uses the network
+itself: it keeps the last NTP correction while the app is still in memory, and
+the phone's own clock otherwise.
 
 ## Conversion rules and where they come from
 

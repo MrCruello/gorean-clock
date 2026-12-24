@@ -11,7 +11,7 @@ import org.json.JSONObject;
 
 /** A longitude for sun time, and where it came from. */
 record Place(String name, double longitude, Source source) {
-    enum Source { PHONE, IP, MANUAL }
+    enum Source { PHONE, IP, MANUAL, LAST_KNOWN }
 
     /** Services tried in order when the phone gives no location. */
     static String[] services = {"https://ipwho.is/", "https://free.freeipapi.com/api/v1/json"};

@@ -5,7 +5,6 @@ import android.app.Activity;
 import android.app.AlertDialog;
 import android.content.Context;
 import android.content.SharedPreferences;
-import android.content.res.Configuration;
 import android.graphics.Insets;
 import android.os.Build;
 import android.os.Bundle;
@@ -36,13 +35,7 @@ public class MainActivity extends Activity {
 
     @Override
     protected void attachBaseContext(Context base) {
-        String language = Clock.get(base).prefs.getString("language", "");
-        if (!language.isEmpty()) {
-            Configuration c = new Configuration(base.getResources().getConfiguration());
-            c.setLocale(Locale.forLanguageTag(language));
-            base = base.createConfigurationContext(c);
-        }
-        super.attachBaseContext(base);
+        super.attachBaseContext(Clock.localized(base));
     }
 
     @Override
@@ -86,6 +79,7 @@ public class MainActivity extends Activity {
     @Override
     protected void onPause() {
         handler.removeCallbacks(tick);
+        ClockWidget.updateAll(this); // the settings may have changed
         super.onPause();
     }
 
@@ -129,7 +123,7 @@ public class MainActivity extends Activity {
         ZoneId zone = clock.zone();
         panel(R.id.local, R.string.local,
                 sun ? getString(R.string.sun_at, degrees(place.longitude())) : zone.getId().replace('_', ' '),
-                sun ? Gorean.sun(place.longitude()) : Gorean.zone(zone), now);
+                clock.localFrame(), now);
         panel(R.id.universal, R.string.universal, getString(R.string.utc), Gorean.UNIVERSAL, now);
         text(findViewById(R.id.place), getString(R.string.place, placeStatus(place)));
         text(findViewById(R.id.sync), getString(R.string.clock, clockStatus()));
@@ -171,6 +165,7 @@ public class MainActivity extends Activity {
         return switch (p.source()) {
             case PHONE -> getString(R.string.from_phone, name);
             case IP -> getString(R.string.from_ip, name);
+            case LAST_KNOWN -> getString(R.string.last_known, name);
             case MANUAL -> getString(R.string.from_user, name);
         };
     }
