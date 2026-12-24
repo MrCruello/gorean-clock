@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <bool name="french">false</bool>
+    <string name="app_name">Gorean Clock</string>
+    <string name="local">LOCAL TIME</string>
+    <string name="universal">UNIVERSAL TIME</string>
+    <string name="sun_at">True sun time at %1$s</string>
+    <string name="utc">Coordinated Universal Time</string>
+    <string name="earth">"Earth  %1$s"</string>
+    <string name="show_sun">Show sun time</string>
+    <string name="show_zone">Show zone time</string>
+    <string name="other_language">Français</string>
+    <string name="refresh">Refresh</string>
+    <string name="settings">Settings</string>
+    <string name="place">Location: %1$s</string>
+    <string name="place_unused">not needed for zone time</string>
+    <string name="searching">searching…</string>
+    <string name="place_failed">not found, will retry; showing zone time</string>
+    <string name="from_phone">%1$s (from this phone)</string>
+    <string name="from_ip">%1$s (from IP address)</string>
+    <string name="from_user">%1$s (set by you)</string>
+    <string name="clock">Clock: %1$s</string>
+    <string name="syncing">contacting NTP server…</string>
+    <string name="no_ntp">no NTP server reachable, using the phone clock</string>
+    <string name="synced_behind">%1$s at %2$s, phone is %3$s s behind</string>
+    <string name="synced_ahead">%1$s at %2$s, phone is %3$s s ahead</string>
+    <string name="stale">" (last refresh failed)"</string>
+    <string name="auto">Use this phone\'s time zone and location</string>
+    <string name="hint">Location is only used for sun time. If the phone gives none, your IP address is sent to ipwho.is, or to freeipapi.com if that fails.</string>
+    <string name="name">Place name</string>
+    <string name="longitude">Longitude in degrees (west is negative)</string>
+    <string name="zone">Time zone, e.g. Europe/Paris (empty: phone)</string>
+    <string name="server">NTP server (empty: automatic)</string>
+    <string name="offset">Year offset (Earth year + offset)</string>
+    <string name="bad_longitude">Enter a longitude between -180 and 180</string>
+    <string name="bad_zone">Unknown time zone</string>
+    <string name="bad_offset">Enter a whole number from 0 to 99999</string>
+</resources>

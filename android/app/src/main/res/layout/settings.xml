@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingHorizontal="24dp"
+        android:paddingTop="12dp">
+        <CheckBox
+            android:id="@+id/auto"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="48dp"
+            android:text="@string/auto" />
+        <TextView style="@style/Label" android:text="@string/hint" />
+        <LinearLayout
+            android:id="@+id/manual"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+        <TextView style="@style/Label" android:labelFor="@+id/name" android:text="@string/name" />
+        <EditText android:id="@id/name" style="@style/Field" android:inputType="textCapWords" />
+        <TextView style="@style/Label" android:labelFor="@+id/longitude" android:text="@string/longitude" />
+        <EditText android:id="@id/longitude" style="@style/Field" android:inputType="text" />
+        <TextView style="@style/Label" android:labelFor="@+id/zone" android:text="@string/zone" />
+        <EditText android:id="@id/zone" style="@style/Field" android:inputType="textNoSuggestions" />
+        </LinearLayout>
+        <TextView style="@style/Label" android:labelFor="@+id/server" android:text="@string/server" />
+        <EditText android:id="@id/server" style="@style/Field" android:inputType="textUri" />
+        <TextView style="@style/Label" android:labelFor="@+id/offset" android:text="@string/offset" />
+        <EditText android:id="@id/offset" style="@style/Field" android:inputType="number" />
+    </LinearLayout>
+</ScrollView>

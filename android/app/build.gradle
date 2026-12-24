@@ -1,0 +1,48 @@
+plugins { id 'com.android.application' }
+
+// keystore.properties (not in the repository) holds the release signing key:
+// storeFile, storePassword, keyAlias and keyPassword.
+def signing = new Properties()
+def signingFile = rootProject.file('keystore.properties')
+if (signingFile.exists()) signingFile.withInputStream { signing.load(it) }
+
+android {
+    namespace 'io.github.fbboisclair.goreanclock'
+    compileSdk 36
+    defaultConfig {
+        applicationId 'io.github.fbboisclair.goreanclock'
+        minSdk 26
+        targetSdk 36
+        versionCode 1
+        versionName '1.0.0'
+    }
+    signingConfigs {
+        release {
+            if (signingFile.exists()) {
+                storeFile file(signing.storeFile)
+                storePassword signing.storePassword
+                keyAlias signing.keyAlias
+                keyPassword signing.keyPassword
+            }
+        }
+    }
+    buildTypes {
+        release { if (signingFile.exists()) signingConfig signingConfigs.release }
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+    testOptions { unitTests.includeAndroidResources = true }
+}
+
+dependencies {
+    testImplementation 'junit:junit:4.13.2'
+    testImplementation 'org.robolectric:robolectric:4.16'
+}
+
+tasks.withType(Test).configureEach {
+    inputs.file rootProject.file('../testdata/golden.tsv')
+    systemProperty 'golden', rootProject.file('../testdata/golden.tsv').path
+    systemProperty 'screenshots', layout.buildDirectory.dir('screenshots').get().asFile.path
+}

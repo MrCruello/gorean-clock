@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <bool name="french">true</bool>
+    <string name="app_name">Horloge goréenne</string>
+    <string name="local">HEURE LOCALE</string>
+    <string name="universal">HEURE UNIVERSELLE</string>
+    <string name="sun_at">Heure solaire vraie à %1$s</string>
+    <string name="utc">Temps universel coordonné</string>
+    <string name="earth">"Terre  %1$s"</string>
+    <string name="show_sun">Heure solaire</string>
+    <string name="show_zone">Heure du fuseau</string>
+    <string name="other_language">English</string>
+    <string name="refresh">Actualiser</string>
+    <string name="settings">Paramètres</string>
+    <string name="place">Lieu : %1$s</string>
+    <string name="place_unused">inutile pour l\'heure du fuseau</string>
+    <string name="searching">recherche…</string>
+    <string name="place_failed">introuvable, nouvel essai prévu ; heure du fuseau affichée</string>
+    <string name="from_phone">%1$s (d\'après ce téléphone)</string>
+    <string name="from_ip">%1$s (d\'après l\'adresse IP)</string>
+    <string name="from_user">%1$s (choisi par vous)</string>
+    <string name="clock">Horloge : %1$s</string>
+    <string name="syncing">contact du serveur NTP…</string>
+    <string name="no_ntp">aucun serveur NTP joignable, horloge du téléphone utilisée</string>
+    <string name="synced_behind">%1$s à %2$s, le téléphone a %3$s s de retard</string>
+    <string name="synced_ahead">%1$s à %2$s, le téléphone a %3$s s d\'avance</string>
+    <string name="stale">" (dernière actualisation échouée)"</string>
+    <string name="auto">Utiliser le fuseau et le lieu de ce téléphone</string>
+    <string name="hint">Le lieu ne sert qu\'à l\'heure solaire. Si le téléphone n\'en donne pas, votre adresse IP est envoyée à ipwho.is, ou à freeipapi.com en cas d\'échec.</string>
+    <string name="name">Nom du lieu</string>
+    <string name="longitude">Longitude en degrés (ouest négatif)</string>
+    <string name="zone">Fuseau, p. ex. Europe/Paris (vide : téléphone)</string>
+    <string name="server">Serveur NTP (vide : automatique)</string>
+    <string name="offset">Décalage d\'année (année terrestre + décalage)</string>
+    <string name="bad_longitude">Entrez une longitude entre -180 et 180</string>
+    <string name="bad_zone">Fuseau horaire inconnu</string>
+    <string name="bad_offset">Entrez un nombre entier de 0 à 99999</string>
+</resources>

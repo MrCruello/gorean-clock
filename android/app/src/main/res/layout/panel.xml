@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/card"
+    android:orientation="vertical"
+    android:padding="14dp">
+    <TextView android:id="@+id/title" style="@style/Unit" android:textStyle="bold" />
+    <TextView android:id="@+id/source" style="@style/Line" />
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:baselineAligned="false"
+        android:paddingHorizontal="16dp">
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+            <TextView android:id="@+id/ahn" style="@style/Digits" />
+            <TextView style="@style/Unit" tools:ignore="HardcodedText" android:text="Ahn" />
+        </LinearLayout>
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+            <TextView android:id="@+id/ehn" style="@style/Digits" />
+            <TextView style="@style/Unit" tools:ignore="HardcodedText" android:text="Ehn" />
+        </LinearLayout>
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+            <TextView android:id="@+id/ihn" style="@style/Digits" />
+            <TextView style="@style/Unit" tools:ignore="HardcodedText" android:text="Ihn" />
+        </LinearLayout>
+    </LinearLayout>
+    <TextView android:id="@+id/day" style="@style/Date" android:layout_marginTop="8dp" />
+    <TextView android:id="@+id/period" style="@style/Date" />
+    <TextView android:id="@+id/year" style="@style/Date" />
+    <TextView android:id="@+id/earth" style="@style/Line" android:layout_marginTop="8dp" />
+</LinearLayout>

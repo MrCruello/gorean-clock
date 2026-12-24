@@ -1,11 +1,13 @@
 # Gorean Clock
 
 Shows local and universal time in the calendar of Ar, from John Norman's Gor
-novels. Runs on 64-bit Windows 10 and 11 with nothing to install: double-click
+novels. There is a Windows program and an [Android app](#android).
+
+## Windows
+
+Runs on 64-bit Windows 10 and 11 with nothing to install: double-click
 `GoreanClock.exe`. It is not signed, so Windows SmartScreen may warn the first
 time.
-
-## Using it
 
 - **Local time** follows the time zone of your location. **Show sun time**
   switches to true sun time, where the 10th Ahn is when the sun is highest at
@@ -26,6 +28,19 @@ Windows time zone.
 **Privacy:** automatic location shows your IP address to ipwho.is, or to
 freeipapi.com if that fails. Setting the place yourself turns this off.
 Settings are in `%APPDATA%\GoreanClock\config.json`.
+
+## Android
+
+`GoreanClock.apk` needs Android 8 or later. Open it on the phone and allow
+installing from that source when asked. It shows the same times as the Windows
+program, with these differences:
+
+- Local time follows the phone's own time zone, which needs no location.
+- **Show sun time** asks for the approximate location of the phone. If you
+  refuse, or the phone has none, your IP address is sent to ipwho.is, or to
+  freeipapi.com if that fails. Setting the place yourself avoids both.
+- Time comes from pool.ntp.org, time.android.com or time.cloudflare.com while
+  the app is open. There is no tray icon or widget.
 
 ## Conversion rules and where they come from
 
@@ -57,11 +72,18 @@ Pages used:
 [chronology](https://www.oocities.org/bretthor_kor/chrono.html),
 [time measures](https://www.oocities.org/waterfall_inn/timemeasurecalender.html).
 
-Months and rules are in `internal/gorean`.
+Months and rules are in `internal/gorean`, and ported to Android in
+`Gorean.java`. Both programs are tested against `testdata/golden.tsv`; after
+changing a rule, update both and run
+`UPDATE_GOLDEN=1 go test ./internal/gorean`.
 
 ## Building
 
-With Go installed, run `./build.sh`. Tests: `go test ./...`.
+Windows: with Go installed, run `./build.sh`. Tests: `go test ./...`.
+
+Android: with JDK 17 or later and the Android SDK, run `./gradlew
+assembleDebug` in `android`. Tests: `./gradlew testDebugUnitTest`. Release
+builds are signed with the key described in `android/app/build.gradle`.
 
 ## License
 

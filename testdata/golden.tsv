@@ -1,0 +1,996 @@
+# unix milliseconds, frame, clock, English date, French date
+1773878400000	utc	20 Ahn  00 Ehn  00 Ihn	Fifth Day of the Waiting Hand, 10,175 Contasta Ar	Cinquième jour de la Main d'Attente, 10 175 Contasta Ar
+1773964980917	utc	20 Ahn  01 Ehn  54 Ihn	First Day of the First Hand of En'Kara, 10,176 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 176 Contasta Ar
+1774051561834	utc	20 Ahn  03 Ehn  28 Ihn	Second Day of the First Hand of En'Kara, 10,176 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 176 Contasta Ar
+1774138142751	utc	20 Ahn  05 Ehn  02 Ihn	Third Day of the First Hand of En'Kara, 10,176 Contasta Ar	Troisième jour de la Première Main d'En'Kara, 10 176 Contasta Ar
+1774224723668	utc	20 Ahn  06 Ehn  56 Ihn	Fourth Day of the First Hand of En'Kara, 10,176 Contasta Ar	Quatrième jour de la Première Main d'En'Kara, 10 176 Contasta Ar
+1774311304585	utc	20 Ahn  08 Ehn  30 Ihn	Fifth Day of the First Hand of En'Kara, 10,176 Contasta Ar	Cinquième jour de la Première Main d'En'Kara, 10 176 Contasta Ar
+1774397885502	utc	20 Ahn  10 Ehn  04 Ihn	First Day of the Second Hand of En'Kara, 10,176 Contasta Ar	Premier jour de la Deuxième Main d'En'Kara, 10 176 Contasta Ar
+1774484466419	utc	20 Ahn  11 Ehn  58 Ihn	Second Day of the Second Hand of En'Kara, 10,176 Contasta Ar	Deuxième jour de la Deuxième Main d'En'Kara, 10 176 Contasta Ar
+1774571047336	utc	20 Ahn  13 Ehn  32 Ihn	Third Day of the Second Hand of En'Kara, 10,176 Contasta Ar	Troisième jour de la Deuxième Main d'En'Kara, 10 176 Contasta Ar
+1774657628253	utc	20 Ahn  15 Ehn  06 Ihn	Fourth Day of the Second Hand of En'Kara, 10,176 Contasta Ar	Quatrième jour de la Deuxième Main d'En'Kara, 10 176 Contasta Ar
+1774744209170	utc	20 Ahn  16 Ehn  60 Ihn	Fifth Day of the Second Hand of En'Kara, 10,176 Contasta Ar	Cinquième jour de la Deuxième Main d'En'Kara, 10 176 Contasta Ar
+1774830790087	utc	20 Ahn  18 Ehn  34 Ihn	First Day of the Third Hand of En'Kara, 10,176 Contasta Ar	Premier jour de la Troisième Main d'En'Kara, 10 176 Contasta Ar
+1774917371004	utc	20 Ahn  20 Ehn  08 Ihn	Second Day of the Third Hand of En'Kara, 10,176 Contasta Ar	Deuxième jour de la Troisième Main d'En'Kara, 10 176 Contasta Ar
+1775003951921	utc	20 Ahn  21 Ehn  62 Ihn	Third Day of the Third Hand of En'Kara, 10,176 Contasta Ar	Troisième jour de la Troisième Main d'En'Kara, 10 176 Contasta Ar
+1775090532838	utc	20 Ahn  23 Ehn  36 Ihn	Fourth Day of the Third Hand of En'Kara, 10,176 Contasta Ar	Quatrième jour de la Troisième Main d'En'Kara, 10 176 Contasta Ar
+1775177113755	utc	20 Ahn  25 Ehn  10 Ihn	Fifth Day of the Third Hand of En'Kara, 10,176 Contasta Ar	Cinquième jour de la Troisième Main d'En'Kara, 10 176 Contasta Ar
+1775263694672	utc	20 Ahn  26 Ehn  64 Ihn	First Day of the Fourth Hand of En'Kara, 10,176 Contasta Ar	Premier jour de la Quatrième Main d'En'Kara, 10 176 Contasta Ar
+1775350275589	utc	20 Ahn  28 Ehn  38 Ihn	Second Day of the Fourth Hand of En'Kara, 10,176 Contasta Ar	Deuxième jour de la Quatrième Main d'En'Kara, 10 176 Contasta Ar
+1775436856506	utc	20 Ahn  30 Ehn  12 Ihn	Third Day of the Fourth Hand of En'Kara, 10,176 Contasta Ar	Troisième jour de la Quatrième Main d'En'Kara, 10 176 Contasta Ar
+1775523437423	utc	20 Ahn  31 Ehn  66 Ihn	Fourth Day of the Fourth Hand of En'Kara, 10,176 Contasta Ar	Quatrième jour de la Quatrième Main d'En'Kara, 10 176 Contasta Ar
+1775610018340	utc	20 Ahn  33 Ehn  40 Ihn	Fifth Day of the Fourth Hand of En'Kara, 10,176 Contasta Ar	Cinquième jour de la Quatrième Main d'En'Kara, 10 176 Contasta Ar
+1775696599257	utc	20 Ahn  35 Ehn  14 Ihn	First Day of the Fifth Hand of En'Kara, 10,176 Contasta Ar	Premier jour de la Cinquième Main d'En'Kara, 10 176 Contasta Ar
+1775783180174	utc	20 Ahn  36 Ehn  68 Ihn	Second Day of the Fifth Hand of En'Kara, 10,176 Contasta Ar	Deuxième jour de la Cinquième Main d'En'Kara, 10 176 Contasta Ar
+1775869761091	utc	20 Ahn  38 Ehn  42 Ihn	Third Day of the Fifth Hand of En'Kara, 10,176 Contasta Ar	Troisième jour de la Cinquième Main d'En'Kara, 10 176 Contasta Ar
+1775956342008	utc	1 Ahn  00 Ehn  16 Ihn	Fourth Day of the Fifth Hand of En'Kara, 10,176 Contasta Ar	Quatrième jour de la Cinquième Main d'En'Kara, 10 176 Contasta Ar
+1776042922925	utc	1 Ahn  01 Ehn  70 Ihn	Fifth Day of the Fifth Hand of En'Kara, 10,176 Contasta Ar	Cinquième jour de la Cinquième Main d'En'Kara, 10 176 Contasta Ar
+1776129503842	utc	1 Ahn  03 Ehn  44 Ihn	First Day of the First Passage Hand, 10,176 Contasta Ar	Premier jour de la Première Main de Passage, 10 176 Contasta Ar
+1776216084759	utc	1 Ahn  05 Ehn  18 Ihn	Second Day of the First Passage Hand, 10,176 Contasta Ar	Deuxième jour de la Première Main de Passage, 10 176 Contasta Ar
+1776302665676	utc	1 Ahn  06 Ehn  72 Ihn	Third Day of the First Passage Hand, 10,176 Contasta Ar	Troisième jour de la Première Main de Passage, 10 176 Contasta Ar
+1776389246593	utc	1 Ahn  08 Ehn  46 Ihn	Fourth Day of the First Passage Hand, 10,176 Contasta Ar	Quatrième jour de la Première Main de Passage, 10 176 Contasta Ar
+1776475827510	utc	1 Ahn  10 Ehn  20 Ihn	Fifth Day of the First Passage Hand, 10,176 Contasta Ar	Cinquième jour de la Première Main de Passage, 10 176 Contasta Ar
+1776562408427	utc	1 Ahn  11 Ehn  74 Ihn	First Day of the First Hand of Hesius, 10,176 Contasta Ar	Premier jour de la Première Main de Hesius, 10 176 Contasta Ar
+1776648989344	utc	1 Ahn  13 Ehn  48 Ihn	Second Day of the First Hand of Hesius, 10,176 Contasta Ar	Deuxième jour de la Première Main de Hesius, 10 176 Contasta Ar
+1776735570261	utc	1 Ahn  15 Ehn  22 Ihn	Third Day of the First Hand of Hesius, 10,176 Contasta Ar	Troisième jour de la Première Main de Hesius, 10 176 Contasta Ar
+1776822151178	utc	1 Ahn  16 Ehn  76 Ihn	Fourth Day of the First Hand of Hesius, 10,176 Contasta Ar	Quatrième jour de la Première Main de Hesius, 10 176 Contasta Ar
+1776908732095	utc	1 Ahn  18 Ehn  50 Ihn	Fifth Day of the First Hand of Hesius, 10,176 Contasta Ar	Cinquième jour de la Première Main de Hesius, 10 176 Contasta Ar
+1776995313012	utc	1 Ahn  20 Ehn  24 Ihn	First Day of the Second Hand of Hesius, 10,176 Contasta Ar	Premier jour de la Deuxième Main de Hesius, 10 176 Contasta Ar
+1777081893929	utc	1 Ahn  21 Ehn  78 Ihn	Second Day of the Second Hand of Hesius, 10,176 Contasta Ar	Deuxième jour de la Deuxième Main de Hesius, 10 176 Contasta Ar
+1777168474846	utc	1 Ahn  23 Ehn  52 Ihn	Third Day of the Second Hand of Hesius, 10,176 Contasta Ar	Troisième jour de la Deuxième Main de Hesius, 10 176 Contasta Ar
+1777255055763	utc	1 Ahn  25 Ehn  26 Ihn	Fourth Day of the Second Hand of Hesius, 10,176 Contasta Ar	Quatrième jour de la Deuxième Main de Hesius, 10 176 Contasta Ar
+1777341636680	utc	1 Ahn  27 Ehn  00 Ihn	Fifth Day of the Second Hand of Hesius, 10,176 Contasta Ar	Cinquième jour de la Deuxième Main de Hesius, 10 176 Contasta Ar
+1777428217597	utc	1 Ahn  28 Ehn  54 Ihn	First Day of the Third Hand of Hesius, 10,176 Contasta Ar	Premier jour de la Troisième Main de Hesius, 10 176 Contasta Ar
+1777514798514	utc	1 Ahn  30 Ehn  28 Ihn	Second Day of the Third Hand of Hesius, 10,176 Contasta Ar	Deuxième jour de la Troisième Main de Hesius, 10 176 Contasta Ar
+1777601379431	utc	1 Ahn  32 Ehn  02 Ihn	Third Day of the Third Hand of Hesius, 10,176 Contasta Ar	Troisième jour de la Troisième Main de Hesius, 10 176 Contasta Ar
+1777687960348	utc	1 Ahn  33 Ehn  56 Ihn	Fourth Day of the Third Hand of Hesius, 10,176 Contasta Ar	Quatrième jour de la Troisième Main de Hesius, 10 176 Contasta Ar
+1777774541265	utc	1 Ahn  35 Ehn  30 Ihn	Fifth Day of the Third Hand of Hesius, 10,176 Contasta Ar	Cinquième jour de la Troisième Main de Hesius, 10 176 Contasta Ar
+1777861122182	utc	1 Ahn  37 Ehn  04 Ihn	First Day of the Fourth Hand of Hesius, 10,176 Contasta Ar	Premier jour de la Quatrième Main de Hesius, 10 176 Contasta Ar
+1777947703099	utc	1 Ahn  38 Ehn  58 Ihn	Second Day of the Fourth Hand of Hesius, 10,176 Contasta Ar	Deuxième jour de la Quatrième Main de Hesius, 10 176 Contasta Ar
+1778034284016	utc	2 Ahn  00 Ehn  32 Ihn	Third Day of the Fourth Hand of Hesius, 10,176 Contasta Ar	Troisième jour de la Quatrième Main de Hesius, 10 176 Contasta Ar
+1778120864933	utc	2 Ahn  02 Ehn  06 Ihn	Fourth Day of the Fourth Hand of Hesius, 10,176 Contasta Ar	Quatrième jour de la Quatrième Main de Hesius, 10 176 Contasta Ar
+1778207445850	utc	2 Ahn  03 Ehn  60 Ihn	Fifth Day of the Fourth Hand of Hesius, 10,176 Contasta Ar	Cinquième jour de la Quatrième Main de Hesius, 10 176 Contasta Ar
+1778294026767	utc	2 Ahn  05 Ehn  34 Ihn	First Day of the Fifth Hand of Hesius, 10,176 Contasta Ar	Premier jour de la Cinquième Main de Hesius, 10 176 Contasta Ar
+1778380607684	utc	2 Ahn  07 Ehn  08 Ihn	Second Day of the Fifth Hand of Hesius, 10,176 Contasta Ar	Deuxième jour de la Cinquième Main de Hesius, 10 176 Contasta Ar
+1778467188601	utc	2 Ahn  08 Ehn  62 Ihn	Third Day of the Fifth Hand of Hesius, 10,176 Contasta Ar	Troisième jour de la Cinquième Main de Hesius, 10 176 Contasta Ar
+1778553769518	utc	2 Ahn  10 Ehn  36 Ihn	Fourth Day of the Fifth Hand of Hesius, 10,176 Contasta Ar	Quatrième jour de la Cinquième Main de Hesius, 10 176 Contasta Ar
+1778640350435	utc	2 Ahn  12 Ehn  10 Ihn	Fifth Day of the Fifth Hand of Hesius, 10,176 Contasta Ar	Cinquième jour de la Cinquième Main de Hesius, 10 176 Contasta Ar
+1778726931352	utc	2 Ahn  13 Ehn  64 Ihn	First Day of the Second Passage Hand, 10,176 Contasta Ar	Premier jour de la Deuxième Main de Passage, 10 176 Contasta Ar
+1778813512269	utc	2 Ahn  15 Ehn  38 Ihn	Second Day of the Second Passage Hand, 10,176 Contasta Ar	Deuxième jour de la Deuxième Main de Passage, 10 176 Contasta Ar
+1778900093186	utc	2 Ahn  17 Ehn  12 Ihn	Third Day of the Second Passage Hand, 10,176 Contasta Ar	Troisième jour de la Deuxième Main de Passage, 10 176 Contasta Ar
+1778986674103	utc	2 Ahn  18 Ehn  66 Ihn	Fourth Day of the Second Passage Hand, 10,176 Contasta Ar	Quatrième jour de la Deuxième Main de Passage, 10 176 Contasta Ar
+1779073255020	utc	2 Ahn  20 Ehn  40 Ihn	Fifth Day of the Second Passage Hand, 10,176 Contasta Ar	Cinquième jour de la Deuxième Main de Passage, 10 176 Contasta Ar
+1779159835937	utc	2 Ahn  22 Ehn  14 Ihn	First Day of the First Hand of Camerius, 10,176 Contasta Ar	Premier jour de la Première Main de Camerius, 10 176 Contasta Ar
+1779246416854	utc	2 Ahn  23 Ehn  68 Ihn	Second Day of the First Hand of Camerius, 10,176 Contasta Ar	Deuxième jour de la Première Main de Camerius, 10 176 Contasta Ar
+1779332997771	utc	2 Ahn  25 Ehn  42 Ihn	Third Day of the First Hand of Camerius, 10,176 Contasta Ar	Troisième jour de la Première Main de Camerius, 10 176 Contasta Ar
+1779419578688	utc	2 Ahn  27 Ehn  16 Ihn	Fourth Day of the First Hand of Camerius, 10,176 Contasta Ar	Quatrième jour de la Première Main de Camerius, 10 176 Contasta Ar
+1779506159605	utc	2 Ahn  28 Ehn  70 Ihn	Fifth Day of the First Hand of Camerius, 10,176 Contasta Ar	Cinquième jour de la Première Main de Camerius, 10 176 Contasta Ar
+1779592740522	utc	2 Ahn  30 Ehn  44 Ihn	First Day of the Second Hand of Camerius, 10,176 Contasta Ar	Premier jour de la Deuxième Main de Camerius, 10 176 Contasta Ar
+1779679321439	utc	2 Ahn  32 Ehn  18 Ihn	Second Day of the Second Hand of Camerius, 10,176 Contasta Ar	Deuxième jour de la Deuxième Main de Camerius, 10 176 Contasta Ar
+1779765902356	utc	2 Ahn  33 Ehn  72 Ihn	Third Day of the Second Hand of Camerius, 10,176 Contasta Ar	Troisième jour de la Deuxième Main de Camerius, 10 176 Contasta Ar
+1779852483273	utc	2 Ahn  35 Ehn  46 Ihn	Fourth Day of the Second Hand of Camerius, 10,176 Contasta Ar	Quatrième jour de la Deuxième Main de Camerius, 10 176 Contasta Ar
+1779939064190	utc	2 Ahn  37 Ehn  20 Ihn	Fifth Day of the Second Hand of Camerius, 10,176 Contasta Ar	Cinquième jour de la Deuxième Main de Camerius, 10 176 Contasta Ar
+1780025645107	utc	2 Ahn  38 Ehn  74 Ihn	First Day of the Third Hand of Camerius, 10,176 Contasta Ar	Premier jour de la Troisième Main de Camerius, 10 176 Contasta Ar
+1780112226024	utc	3 Ahn  00 Ehn  48 Ihn	Second Day of the Third Hand of Camerius, 10,176 Contasta Ar	Deuxième jour de la Troisième Main de Camerius, 10 176 Contasta Ar
+1780198806941	utc	3 Ahn  02 Ehn  22 Ihn	Third Day of the Third Hand of Camerius, 10,176 Contasta Ar	Troisième jour de la Troisième Main de Camerius, 10 176 Contasta Ar
+1780285387858	utc	3 Ahn  03 Ehn  76 Ihn	Fourth Day of the Third Hand of Camerius, 10,176 Contasta Ar	Quatrième jour de la Troisième Main de Camerius, 10 176 Contasta Ar
+1780371968775	utc	3 Ahn  05 Ehn  50 Ihn	Fifth Day of the Third Hand of Camerius, 10,176 Contasta Ar	Cinquième jour de la Troisième Main de Camerius, 10 176 Contasta Ar
+1780458549692	utc	3 Ahn  07 Ehn  24 Ihn	First Day of the Fourth Hand of Camerius, 10,176 Contasta Ar	Premier jour de la Quatrième Main de Camerius, 10 176 Contasta Ar
+1780545130609	utc	3 Ahn  08 Ehn  78 Ihn	Second Day of the Fourth Hand of Camerius, 10,176 Contasta Ar	Deuxième jour de la Quatrième Main de Camerius, 10 176 Contasta Ar
+1780631711526	utc	3 Ahn  10 Ehn  52 Ihn	Third Day of the Fourth Hand of Camerius, 10,176 Contasta Ar	Troisième jour de la Quatrième Main de Camerius, 10 176 Contasta Ar
+1780718292443	utc	3 Ahn  12 Ehn  26 Ihn	Fourth Day of the Fourth Hand of Camerius, 10,176 Contasta Ar	Quatrième jour de la Quatrième Main de Camerius, 10 176 Contasta Ar
+1780804873360	utc	3 Ahn  14 Ehn  01 Ihn	Fifth Day of the Fourth Hand of Camerius, 10,176 Contasta Ar	Cinquième jour de la Quatrième Main de Camerius, 10 176 Contasta Ar
+1780891454277	utc	3 Ahn  15 Ehn  55 Ihn	First Day of the Fifth Hand of Camerius, 10,176 Contasta Ar	Premier jour de la Cinquième Main de Camerius, 10 176 Contasta Ar
+1780978035194	utc	3 Ahn  17 Ehn  29 Ihn	Second Day of the Fifth Hand of Camerius, 10,176 Contasta Ar	Deuxième jour de la Cinquième Main de Camerius, 10 176 Contasta Ar
+1781064616111	utc	3 Ahn  19 Ehn  03 Ihn	Third Day of the Fifth Hand of Camerius, 10,176 Contasta Ar	Troisième jour de la Cinquième Main de Camerius, 10 176 Contasta Ar
+1781151197028	utc	3 Ahn  20 Ehn  57 Ihn	Fourth Day of the Fifth Hand of Camerius, 10,176 Contasta Ar	Quatrième jour de la Cinquième Main de Camerius, 10 176 Contasta Ar
+1781237777945	utc	3 Ahn  22 Ehn  31 Ihn	Fifth Day of the Fifth Hand of Camerius, 10,176 Contasta Ar	Cinquième jour de la Cinquième Main de Camerius, 10 176 Contasta Ar
+1781324358862	utc	3 Ahn  24 Ehn  05 Ihn	First Day of the Third Passage Hand, 10,176 Contasta Ar	Premier jour de la Troisième Main de Passage, 10 176 Contasta Ar
+1781410939779	utc	3 Ahn  25 Ehn  59 Ihn	Second Day of the Third Passage Hand, 10,176 Contasta Ar	Deuxième jour de la Troisième Main de Passage, 10 176 Contasta Ar
+1781497520696	utc	3 Ahn  27 Ehn  33 Ihn	Third Day of the Third Passage Hand, 10,176 Contasta Ar	Troisième jour de la Troisième Main de Passage, 10 176 Contasta Ar
+1781584101613	utc	3 Ahn  29 Ehn  07 Ihn	Fourth Day of the Third Passage Hand, 10,176 Contasta Ar	Quatrième jour de la Troisième Main de Passage, 10 176 Contasta Ar
+1781670682530	utc	3 Ahn  30 Ehn  61 Ihn	Fifth Day of the Third Passage Hand, 10,176 Contasta Ar	Cinquième jour de la Troisième Main de Passage, 10 176 Contasta Ar
+1781757263447	utc	3 Ahn  32 Ehn  35 Ihn	First Day of the First Hand of En'Var, 10,176 Contasta Ar	Premier jour de la Première Main d'En'Var, 10 176 Contasta Ar
+1781843844364	utc	3 Ahn  34 Ehn  09 Ihn	Second Day of the First Hand of En'Var, 10,176 Contasta Ar	Deuxième jour de la Première Main d'En'Var, 10 176 Contasta Ar
+1781930425281	utc	3 Ahn  35 Ehn  63 Ihn	Third Day of the First Hand of En'Var, 10,176 Contasta Ar	Troisième jour de la Première Main d'En'Var, 10 176 Contasta Ar
+1782017006198	utc	3 Ahn  37 Ehn  37 Ihn	Fourth Day of the First Hand of En'Var, 10,176 Contasta Ar	Quatrième jour de la Première Main d'En'Var, 10 176 Contasta Ar
+1782103587115	utc	3 Ahn  39 Ehn  11 Ihn	Fifth Day of the First Hand of En'Var, 10,176 Contasta Ar	Cinquième jour de la Première Main d'En'Var, 10 176 Contasta Ar
+1782190168032	utc	4 Ahn  00 Ehn  65 Ihn	First Day of the Second Hand of En'Var, 10,176 Contasta Ar	Premier jour de la Deuxième Main d'En'Var, 10 176 Contasta Ar
+1782276748949	utc	4 Ahn  02 Ehn  39 Ihn	Second Day of the Second Hand of En'Var, 10,176 Contasta Ar	Deuxième jour de la Deuxième Main d'En'Var, 10 176 Contasta Ar
+1782363329866	utc	4 Ahn  04 Ehn  13 Ihn	Third Day of the Second Hand of En'Var, 10,176 Contasta Ar	Troisième jour de la Deuxième Main d'En'Var, 10 176 Contasta Ar
+1782449910783	utc	4 Ahn  05 Ehn  67 Ihn	Fourth Day of the Second Hand of En'Var, 10,176 Contasta Ar	Quatrième jour de la Deuxième Main d'En'Var, 10 176 Contasta Ar
+1782536491700	utc	4 Ahn  07 Ehn  41 Ihn	Fifth Day of the Second Hand of En'Var, 10,176 Contasta Ar	Cinquième jour de la Deuxième Main d'En'Var, 10 176 Contasta Ar
+1782623072617	utc	4 Ahn  09 Ehn  15 Ihn	First Day of the Third Hand of En'Var, 10,176 Contasta Ar	Premier jour de la Troisième Main d'En'Var, 10 176 Contasta Ar
+1782709653534	utc	4 Ahn  10 Ehn  69 Ihn	Second Day of the Third Hand of En'Var, 10,176 Contasta Ar	Deuxième jour de la Troisième Main d'En'Var, 10 176 Contasta Ar
+1782796234451	utc	4 Ahn  12 Ehn  43 Ihn	Third Day of the Third Hand of En'Var, 10,176 Contasta Ar	Troisième jour de la Troisième Main d'En'Var, 10 176 Contasta Ar
+1782882815368	utc	4 Ahn  14 Ehn  17 Ihn	Fourth Day of the Third Hand of En'Var, 10,176 Contasta Ar	Quatrième jour de la Troisième Main d'En'Var, 10 176 Contasta Ar
+1782969396285	utc	4 Ahn  15 Ehn  71 Ihn	Fifth Day of the Third Hand of En'Var, 10,176 Contasta Ar	Cinquième jour de la Troisième Main d'En'Var, 10 176 Contasta Ar
+1783055977202	utc	4 Ahn  17 Ehn  45 Ihn	First Day of the Fourth Hand of En'Var, 10,176 Contasta Ar	Premier jour de la Quatrième Main d'En'Var, 10 176 Contasta Ar
+1783142558119	utc	4 Ahn  19 Ehn  19 Ihn	Second Day of the Fourth Hand of En'Var, 10,176 Contasta Ar	Deuxième jour de la Quatrième Main d'En'Var, 10 176 Contasta Ar
+1783229139036	utc	4 Ahn  20 Ehn  73 Ihn	Third Day of the Fourth Hand of En'Var, 10,176 Contasta Ar	Troisième jour de la Quatrième Main d'En'Var, 10 176 Contasta Ar
+1783315719953	utc	4 Ahn  22 Ehn  47 Ihn	Fourth Day of the Fourth Hand of En'Var, 10,176 Contasta Ar	Quatrième jour de la Quatrième Main d'En'Var, 10 176 Contasta Ar
+1783402300870	utc	4 Ahn  24 Ehn  21 Ihn	Fifth Day of the Fourth Hand of En'Var, 10,176 Contasta Ar	Cinquième jour de la Quatrième Main d'En'Var, 10 176 Contasta Ar
+1783488881787	utc	4 Ahn  25 Ehn  75 Ihn	First Day of the Fifth Hand of En'Var, 10,176 Contasta Ar	Premier jour de la Cinquième Main d'En'Var, 10 176 Contasta Ar
+1783575462704	utc	4 Ahn  27 Ehn  49 Ihn	Second Day of the Fifth Hand of En'Var, 10,176 Contasta Ar	Deuxième jour de la Cinquième Main d'En'Var, 10 176 Contasta Ar
+1783662043621	utc	4 Ahn  29 Ehn  23 Ihn	Third Day of the Fifth Hand of En'Var, 10,176 Contasta Ar	Troisième jour de la Cinquième Main d'En'Var, 10 176 Contasta Ar
+1783748624538	utc	4 Ahn  30 Ehn  77 Ihn	Fourth Day of the Fifth Hand of En'Var, 10,176 Contasta Ar	Quatrième jour de la Cinquième Main d'En'Var, 10 176 Contasta Ar
+1783835205455	utc	4 Ahn  32 Ehn  51 Ihn	Fifth Day of the Fifth Hand of En'Var, 10,176 Contasta Ar	Cinquième jour de la Cinquième Main d'En'Var, 10 176 Contasta Ar
+1783921786372	utc	4 Ahn  34 Ehn  25 Ihn	First Day of the Fourth Passage Hand, 10,176 Contasta Ar	Premier jour de la Quatrième Main de Passage, 10 176 Contasta Ar
+1784008367289	utc	4 Ahn  35 Ehn  79 Ihn	Second Day of the Fourth Passage Hand, 10,176 Contasta Ar	Deuxième jour de la Quatrième Main de Passage, 10 176 Contasta Ar
+1784094948206	utc	4 Ahn  37 Ehn  53 Ihn	Third Day of the Fourth Passage Hand, 10,176 Contasta Ar	Troisième jour de la Quatrième Main de Passage, 10 176 Contasta Ar
+1784181529123	utc	4 Ahn  39 Ehn  27 Ihn	Fourth Day of the Fourth Passage Hand, 10,176 Contasta Ar	Quatrième jour de la Quatrième Main de Passage, 10 176 Contasta Ar
+1784268110040	utc	5 Ahn  01 Ehn  01 Ihn	Fifth Day of the Fourth Passage Hand, 10,176 Contasta Ar	Cinquième jour de la Quatrième Main de Passage, 10 176 Contasta Ar
+1784354690957	utc	5 Ahn  02 Ehn  55 Ihn	First Day of the First Hand of the Fifth Month, 10,176 Contasta Ar	Premier jour de la Première Main du Cinquième Mois, 10 176 Contasta Ar
+1784441271874	utc	5 Ahn  04 Ehn  29 Ihn	Second Day of the First Hand of the Fifth Month, 10,176 Contasta Ar	Deuxième jour de la Première Main du Cinquième Mois, 10 176 Contasta Ar
+1784527852791	utc	5 Ahn  06 Ehn  03 Ihn	Third Day of the First Hand of the Fifth Month, 10,176 Contasta Ar	Troisième jour de la Première Main du Cinquième Mois, 10 176 Contasta Ar
+1784614433708	utc	5 Ahn  07 Ehn  57 Ihn	Fourth Day of the First Hand of the Fifth Month, 10,176 Contasta Ar	Quatrième jour de la Première Main du Cinquième Mois, 10 176 Contasta Ar
+1784701014625	utc	5 Ahn  09 Ehn  31 Ihn	Fifth Day of the First Hand of the Fifth Month, 10,176 Contasta Ar	Cinquième jour de la Première Main du Cinquième Mois, 10 176 Contasta Ar
+1784787595542	utc	5 Ahn  11 Ehn  05 Ihn	First Day of the Second Hand of the Fifth Month, 10,176 Contasta Ar	Premier jour de la Deuxième Main du Cinquième Mois, 10 176 Contasta Ar
+1784874176459	utc	5 Ahn  12 Ehn  59 Ihn	Second Day of the Second Hand of the Fifth Month, 10,176 Contasta Ar	Deuxième jour de la Deuxième Main du Cinquième Mois, 10 176 Contasta Ar
+1784960757376	utc	5 Ahn  14 Ehn  33 Ihn	Third Day of the Second Hand of the Fifth Month, 10,176 Contasta Ar	Troisième jour de la Deuxième Main du Cinquième Mois, 10 176 Contasta Ar
+1785047338293	utc	5 Ahn  16 Ehn  07 Ihn	Fourth Day of the Second Hand of the Fifth Month, 10,176 Contasta Ar	Quatrième jour de la Deuxième Main du Cinquième Mois, 10 176 Contasta Ar
+1785133919210	utc	5 Ahn  17 Ehn  61 Ihn	Fifth Day of the Second Hand of the Fifth Month, 10,176 Contasta Ar	Cinquième jour de la Deuxième Main du Cinquième Mois, 10 176 Contasta Ar
+1785220500127	utc	5 Ahn  19 Ehn  35 Ihn	First Day of the Third Hand of the Fifth Month, 10,176 Contasta Ar	Premier jour de la Troisième Main du Cinquième Mois, 10 176 Contasta Ar
+1785307081044	utc	5 Ahn  21 Ehn  09 Ihn	Second Day of the Third Hand of the Fifth Month, 10,176 Contasta Ar	Deuxième jour de la Troisième Main du Cinquième Mois, 10 176 Contasta Ar
+1785393661961	utc	5 Ahn  22 Ehn  63 Ihn	Third Day of the Third Hand of the Fifth Month, 10,176 Contasta Ar	Troisième jour de la Troisième Main du Cinquième Mois, 10 176 Contasta Ar
+1785480242878	utc	5 Ahn  24 Ehn  37 Ihn	Fourth Day of the Third Hand of the Fifth Month, 10,176 Contasta Ar	Quatrième jour de la Troisième Main du Cinquième Mois, 10 176 Contasta Ar
+1785566823795	utc	5 Ahn  26 Ehn  11 Ihn	Fifth Day of the Third Hand of the Fifth Month, 10,176 Contasta Ar	Cinquième jour de la Troisième Main du Cinquième Mois, 10 176 Contasta Ar
+1785653404712	utc	5 Ahn  27 Ehn  65 Ihn	First Day of the Fourth Hand of the Fifth Month, 10,176 Contasta Ar	Premier jour de la Quatrième Main du Cinquième Mois, 10 176 Contasta Ar
+1785739985629	utc	5 Ahn  29 Ehn  39 Ihn	Second Day of the Fourth Hand of the Fifth Month, 10,176 Contasta Ar	Deuxième jour de la Quatrième Main du Cinquième Mois, 10 176 Contasta Ar
+1785826566546	utc	5 Ahn  31 Ehn  13 Ihn	Third Day of the Fourth Hand of the Fifth Month, 10,176 Contasta Ar	Troisième jour de la Quatrième Main du Cinquième Mois, 10 176 Contasta Ar
+1785913147463	utc	5 Ahn  32 Ehn  67 Ihn	Fourth Day of the Fourth Hand of the Fifth Month, 10,176 Contasta Ar	Quatrième jour de la Quatrième Main du Cinquième Mois, 10 176 Contasta Ar
+1785999728380	utc	5 Ahn  34 Ehn  41 Ihn	Fifth Day of the Fourth Hand of the Fifth Month, 10,176 Contasta Ar	Cinquième jour de la Quatrième Main du Cinquième Mois, 10 176 Contasta Ar
+1786086309297	utc	5 Ahn  36 Ehn  15 Ihn	First Day of the Fifth Hand of the Fifth Month, 10,176 Contasta Ar	Premier jour de la Cinquième Main du Cinquième Mois, 10 176 Contasta Ar
+1786172890214	utc	5 Ahn  37 Ehn  69 Ihn	Second Day of the Fifth Hand of the Fifth Month, 10,176 Contasta Ar	Deuxième jour de la Cinquième Main du Cinquième Mois, 10 176 Contasta Ar
+1786259471131	utc	5 Ahn  39 Ehn  43 Ihn	Third Day of the Fifth Hand of the Fifth Month, 10,176 Contasta Ar	Troisième jour de la Cinquième Main du Cinquième Mois, 10 176 Contasta Ar
+1786346052048	utc	6 Ahn  01 Ehn  17 Ihn	Fourth Day of the Fifth Hand of the Fifth Month, 10,176 Contasta Ar	Quatrième jour de la Cinquième Main du Cinquième Mois, 10 176 Contasta Ar
+1786432632965	utc	6 Ahn  02 Ehn  71 Ihn	Fifth Day of the Fifth Hand of the Fifth Month, 10,176 Contasta Ar	Cinquième jour de la Cinquième Main du Cinquième Mois, 10 176 Contasta Ar
+1786519213882	utc	6 Ahn  04 Ehn  45 Ihn	First Day of the Fifth Passage Hand, 10,176 Contasta Ar	Premier jour de la Cinquième Main de Passage, 10 176 Contasta Ar
+1786605794799	utc	6 Ahn  06 Ehn  19 Ihn	Second Day of the Fifth Passage Hand, 10,176 Contasta Ar	Deuxième jour de la Cinquième Main de Passage, 10 176 Contasta Ar
+1786692375716	utc	6 Ahn  07 Ehn  73 Ihn	Third Day of the Fifth Passage Hand, 10,176 Contasta Ar	Troisième jour de la Cinquième Main de Passage, 10 176 Contasta Ar
+1786778956633	utc	6 Ahn  09 Ehn  47 Ihn	Fourth Day of the Fifth Passage Hand, 10,176 Contasta Ar	Quatrième jour de la Cinquième Main de Passage, 10 176 Contasta Ar
+1786865537550	utc	6 Ahn  11 Ehn  21 Ihn	Fifth Day of the Fifth Passage Hand, 10,176 Contasta Ar	Cinquième jour de la Cinquième Main de Passage, 10 176 Contasta Ar
+1786952118467	utc	6 Ahn  12 Ehn  75 Ihn	First Day of the First Hand of the Sixth Month, 10,176 Contasta Ar	Premier jour de la Première Main du Sixième Mois, 10 176 Contasta Ar
+1787038699384	utc	6 Ahn  14 Ehn  49 Ihn	Second Day of the First Hand of the Sixth Month, 10,176 Contasta Ar	Deuxième jour de la Première Main du Sixième Mois, 10 176 Contasta Ar
+1787125280301	utc	6 Ahn  16 Ehn  23 Ihn	Third Day of the First Hand of the Sixth Month, 10,176 Contasta Ar	Troisième jour de la Première Main du Sixième Mois, 10 176 Contasta Ar
+1787211861218	utc	6 Ahn  17 Ehn  77 Ihn	Fourth Day of the First Hand of the Sixth Month, 10,176 Contasta Ar	Quatrième jour de la Première Main du Sixième Mois, 10 176 Contasta Ar
+1787298442135	utc	6 Ahn  19 Ehn  51 Ihn	Fifth Day of the First Hand of the Sixth Month, 10,176 Contasta Ar	Cinquième jour de la Première Main du Sixième Mois, 10 176 Contasta Ar
+1787385023052	utc	6 Ahn  21 Ehn  25 Ihn	First Day of the Second Hand of the Sixth Month, 10,176 Contasta Ar	Premier jour de la Deuxième Main du Sixième Mois, 10 176 Contasta Ar
+1787471603969	utc	6 Ahn  22 Ehn  79 Ihn	Second Day of the Second Hand of the Sixth Month, 10,176 Contasta Ar	Deuxième jour de la Deuxième Main du Sixième Mois, 10 176 Contasta Ar
+1787558184886	utc	6 Ahn  24 Ehn  53 Ihn	Third Day of the Second Hand of the Sixth Month, 10,176 Contasta Ar	Troisième jour de la Deuxième Main du Sixième Mois, 10 176 Contasta Ar
+1787644765803	utc	6 Ahn  26 Ehn  28 Ihn	Fourth Day of the Second Hand of the Sixth Month, 10,176 Contasta Ar	Quatrième jour de la Deuxième Main du Sixième Mois, 10 176 Contasta Ar
+1787731346720	utc	6 Ahn  28 Ehn  02 Ihn	Fifth Day of the Second Hand of the Sixth Month, 10,176 Contasta Ar	Cinquième jour de la Deuxième Main du Sixième Mois, 10 176 Contasta Ar
+1787817927637	utc	6 Ahn  29 Ehn  56 Ihn	First Day of the Third Hand of the Sixth Month, 10,176 Contasta Ar	Premier jour de la Troisième Main du Sixième Mois, 10 176 Contasta Ar
+1787904508554	utc	6 Ahn  31 Ehn  30 Ihn	Second Day of the Third Hand of the Sixth Month, 10,176 Contasta Ar	Deuxième jour de la Troisième Main du Sixième Mois, 10 176 Contasta Ar
+1787991089471	utc	6 Ahn  33 Ehn  04 Ihn	Third Day of the Third Hand of the Sixth Month, 10,176 Contasta Ar	Troisième jour de la Troisième Main du Sixième Mois, 10 176 Contasta Ar
+1788077670388	utc	6 Ahn  34 Ehn  58 Ihn	Fourth Day of the Third Hand of the Sixth Month, 10,176 Contasta Ar	Quatrième jour de la Troisième Main du Sixième Mois, 10 176 Contasta Ar
+1788164251305	utc	6 Ahn  36 Ehn  32 Ihn	Fifth Day of the Third Hand of the Sixth Month, 10,176 Contasta Ar	Cinquième jour de la Troisième Main du Sixième Mois, 10 176 Contasta Ar
+1788250832222	utc	6 Ahn  38 Ehn  06 Ihn	First Day of the Fourth Hand of the Sixth Month, 10,176 Contasta Ar	Premier jour de la Quatrième Main du Sixième Mois, 10 176 Contasta Ar
+1788337413139	utc	6 Ahn  39 Ehn  60 Ihn	Second Day of the Fourth Hand of the Sixth Month, 10,176 Contasta Ar	Deuxième jour de la Quatrième Main du Sixième Mois, 10 176 Contasta Ar
+1788423994056	utc	7 Ahn  01 Ehn  34 Ihn	Third Day of the Fourth Hand of the Sixth Month, 10,176 Contasta Ar	Troisième jour de la Quatrième Main du Sixième Mois, 10 176 Contasta Ar
+1788510574973	utc	7 Ahn  03 Ehn  08 Ihn	Fourth Day of the Fourth Hand of the Sixth Month, 10,176 Contasta Ar	Quatrième jour de la Quatrième Main du Sixième Mois, 10 176 Contasta Ar
+1788597155890	utc	7 Ahn  04 Ehn  62 Ihn	Fifth Day of the Fourth Hand of the Sixth Month, 10,176 Contasta Ar	Cinquième jour de la Quatrième Main du Sixième Mois, 10 176 Contasta Ar
+1788683736807	utc	7 Ahn  06 Ehn  36 Ihn	First Day of the Fifth Hand of the Sixth Month, 10,176 Contasta Ar	Premier jour de la Cinquième Main du Sixième Mois, 10 176 Contasta Ar
+1788770317724	utc	7 Ahn  08 Ehn  10 Ihn	Second Day of the Fifth Hand of the Sixth Month, 10,176 Contasta Ar	Deuxième jour de la Cinquième Main du Sixième Mois, 10 176 Contasta Ar
+1788856898641	utc	7 Ahn  09 Ehn  64 Ihn	Third Day of the Fifth Hand of the Sixth Month, 10,176 Contasta Ar	Troisième jour de la Cinquième Main du Sixième Mois, 10 176 Contasta Ar
+1788943479558	utc	7 Ahn  11 Ehn  38 Ihn	Fourth Day of the Fifth Hand of the Sixth Month, 10,176 Contasta Ar	Quatrième jour de la Cinquième Main du Sixième Mois, 10 176 Contasta Ar
+1789030060475	utc	7 Ahn  13 Ehn  12 Ihn	Fifth Day of the Fifth Hand of the Sixth Month, 10,176 Contasta Ar	Cinquième jour de la Cinquième Main du Sixième Mois, 10 176 Contasta Ar
+1789116641392	utc	7 Ahn  14 Ehn  66 Ihn	First Day of the Sixth Passage Hand, 10,176 Contasta Ar	Premier jour de la Sixième Main de Passage, 10 176 Contasta Ar
+1789203222309	utc	7 Ahn  16 Ehn  40 Ihn	Second Day of the Sixth Passage Hand, 10,176 Contasta Ar	Deuxième jour de la Sixième Main de Passage, 10 176 Contasta Ar
+1789289803226	utc	7 Ahn  18 Ehn  14 Ihn	Third Day of the Sixth Passage Hand, 10,176 Contasta Ar	Troisième jour de la Sixième Main de Passage, 10 176 Contasta Ar
+1789376384143	utc	7 Ahn  19 Ehn  68 Ihn	Fourth Day of the Sixth Passage Hand, 10,176 Contasta Ar	Quatrième jour de la Sixième Main de Passage, 10 176 Contasta Ar
+1789462965060	utc	7 Ahn  21 Ehn  42 Ihn	Fifth Day of the Sixth Passage Hand, 10,176 Contasta Ar	Cinquième jour de la Sixième Main de Passage, 10 176 Contasta Ar
+1789549545977	utc	7 Ahn  23 Ehn  16 Ihn	First Day of the First Hand of Se'Kara, 10,176 Contasta Ar	Premier jour de la Première Main de Se'Kara, 10 176 Contasta Ar
+1789636126894	utc	7 Ahn  24 Ehn  70 Ihn	Second Day of the First Hand of Se'Kara, 10,176 Contasta Ar	Deuxième jour de la Première Main de Se'Kara, 10 176 Contasta Ar
+1789722707811	utc	7 Ahn  26 Ehn  44 Ihn	Third Day of the First Hand of Se'Kara, 10,176 Contasta Ar	Troisième jour de la Première Main de Se'Kara, 10 176 Contasta Ar
+1789809288728	utc	7 Ahn  28 Ehn  18 Ihn	Fourth Day of the First Hand of Se'Kara, 10,176 Contasta Ar	Quatrième jour de la Première Main de Se'Kara, 10 176 Contasta Ar
+1789895869645	utc	7 Ahn  29 Ehn  72 Ihn	Fifth Day of the First Hand of Se'Kara, 10,176 Contasta Ar	Cinquième jour de la Première Main de Se'Kara, 10 176 Contasta Ar
+1789982450562	utc	7 Ahn  31 Ehn  46 Ihn	First Day of the Second Hand of Se'Kara, 10,176 Contasta Ar	Premier jour de la Deuxième Main de Se'Kara, 10 176 Contasta Ar
+1790069031479	utc	7 Ahn  33 Ehn  20 Ihn	Second Day of the Second Hand of Se'Kara, 10,176 Contasta Ar	Deuxième jour de la Deuxième Main de Se'Kara, 10 176 Contasta Ar
+1790155612396	utc	7 Ahn  34 Ehn  74 Ihn	Third Day of the Second Hand of Se'Kara, 10,176 Contasta Ar	Troisième jour de la Deuxième Main de Se'Kara, 10 176 Contasta Ar
+1790242193313	utc	7 Ahn  36 Ehn  48 Ihn	Fourth Day of the Second Hand of Se'Kara, 10,176 Contasta Ar	Quatrième jour de la Deuxième Main de Se'Kara, 10 176 Contasta Ar
+1790328774230	utc	7 Ahn  38 Ehn  22 Ihn	Fifth Day of the Second Hand of Se'Kara, 10,176 Contasta Ar	Cinquième jour de la Deuxième Main de Se'Kara, 10 176 Contasta Ar
+1790415355147	utc	7 Ahn  39 Ehn  76 Ihn	First Day of the Third Hand of Se'Kara, 10,176 Contasta Ar	Premier jour de la Troisième Main de Se'Kara, 10 176 Contasta Ar
+1790501936064	utc	8 Ahn  01 Ehn  50 Ihn	Second Day of the Third Hand of Se'Kara, 10,176 Contasta Ar	Deuxième jour de la Troisième Main de Se'Kara, 10 176 Contasta Ar
+1790588516981	utc	8 Ahn  03 Ehn  24 Ihn	Third Day of the Third Hand of Se'Kara, 10,176 Contasta Ar	Troisième jour de la Troisième Main de Se'Kara, 10 176 Contasta Ar
+1790675097898	utc	8 Ahn  04 Ehn  78 Ihn	Fourth Day of the Third Hand of Se'Kara, 10,176 Contasta Ar	Quatrième jour de la Troisième Main de Se'Kara, 10 176 Contasta Ar
+1790761678815	utc	8 Ahn  06 Ehn  52 Ihn	Fifth Day of the Third Hand of Se'Kara, 10,176 Contasta Ar	Cinquième jour de la Troisième Main de Se'Kara, 10 176 Contasta Ar
+1790848259732	utc	8 Ahn  08 Ehn  26 Ihn	First Day of the Fourth Hand of Se'Kara, 10,176 Contasta Ar	Premier jour de la Quatrième Main de Se'Kara, 10 176 Contasta Ar
+1790934840649	utc	8 Ahn  10 Ehn  00 Ihn	Second Day of the Fourth Hand of Se'Kara, 10,176 Contasta Ar	Deuxième jour de la Quatrième Main de Se'Kara, 10 176 Contasta Ar
+1791021421566	utc	8 Ahn  11 Ehn  54 Ihn	Third Day of the Fourth Hand of Se'Kara, 10,176 Contasta Ar	Troisième jour de la Quatrième Main de Se'Kara, 10 176 Contasta Ar
+1791108002483	utc	8 Ahn  13 Ehn  28 Ihn	Fourth Day of the Fourth Hand of Se'Kara, 10,176 Contasta Ar	Quatrième jour de la Quatrième Main de Se'Kara, 10 176 Contasta Ar
+1791194583400	utc	8 Ahn  15 Ehn  02 Ihn	Fifth Day of the Fourth Hand of Se'Kara, 10,176 Contasta Ar	Cinquième jour de la Quatrième Main de Se'Kara, 10 176 Contasta Ar
+1791281164317	utc	8 Ahn  16 Ehn  56 Ihn	First Day of the Fifth Hand of Se'Kara, 10,176 Contasta Ar	Premier jour de la Cinquième Main de Se'Kara, 10 176 Contasta Ar
+1791367745234	utc	8 Ahn  18 Ehn  30 Ihn	Second Day of the Fifth Hand of Se'Kara, 10,176 Contasta Ar	Deuxième jour de la Cinquième Main de Se'Kara, 10 176 Contasta Ar
+1791454326151	utc	8 Ahn  20 Ehn  04 Ihn	Third Day of the Fifth Hand of Se'Kara, 10,176 Contasta Ar	Troisième jour de la Cinquième Main de Se'Kara, 10 176 Contasta Ar
+1791540907068	utc	8 Ahn  21 Ehn  58 Ihn	Fourth Day of the Fifth Hand of Se'Kara, 10,176 Contasta Ar	Quatrième jour de la Cinquième Main de Se'Kara, 10 176 Contasta Ar
+1791627487985	utc	8 Ahn  23 Ehn  32 Ihn	Fifth Day of the Fifth Hand of Se'Kara, 10,176 Contasta Ar	Cinquième jour de la Cinquième Main de Se'Kara, 10 176 Contasta Ar
+1791714068902	utc	8 Ahn  25 Ehn  06 Ihn	First Day of the Seventh Passage Hand, 10,176 Contasta Ar	Premier jour de la Septième Main de Passage, 10 176 Contasta Ar
+1791800649819	utc	8 Ahn  26 Ehn  60 Ihn	Second Day of the Seventh Passage Hand, 10,176 Contasta Ar	Deuxième jour de la Septième Main de Passage, 10 176 Contasta Ar
+1791887230736	utc	8 Ahn  28 Ehn  34 Ihn	Third Day of the Seventh Passage Hand, 10,176 Contasta Ar	Troisième jour de la Septième Main de Passage, 10 176 Contasta Ar
+1791973811653	utc	8 Ahn  30 Ehn  08 Ihn	Fourth Day of the Seventh Passage Hand, 10,176 Contasta Ar	Quatrième jour de la Septième Main de Passage, 10 176 Contasta Ar
+1792060392570	utc	8 Ahn  31 Ehn  62 Ihn	Fifth Day of the Seventh Passage Hand, 10,176 Contasta Ar	Cinquième jour de la Septième Main de Passage, 10 176 Contasta Ar
+1792146973487	utc	8 Ahn  33 Ehn  36 Ihn	First Day of the First Hand of the Eighth Month, 10,176 Contasta Ar	Premier jour de la Première Main du Huitième Mois, 10 176 Contasta Ar
+1792233554404	utc	8 Ahn  35 Ehn  10 Ihn	Second Day of the First Hand of the Eighth Month, 10,176 Contasta Ar	Deuxième jour de la Première Main du Huitième Mois, 10 176 Contasta Ar
+1792320135321	utc	8 Ahn  36 Ehn  64 Ihn	Third Day of the First Hand of the Eighth Month, 10,176 Contasta Ar	Troisième jour de la Première Main du Huitième Mois, 10 176 Contasta Ar
+1792406716238	utc	8 Ahn  38 Ehn  38 Ihn	Fourth Day of the First Hand of the Eighth Month, 10,176 Contasta Ar	Quatrième jour de la Première Main du Huitième Mois, 10 176 Contasta Ar
+1792493297155	utc	9 Ahn  00 Ehn  12 Ihn	Fifth Day of the First Hand of the Eighth Month, 10,176 Contasta Ar	Cinquième jour de la Première Main du Huitième Mois, 10 176 Contasta Ar
+1792579878072	utc	9 Ahn  01 Ehn  66 Ihn	First Day of the Second Hand of the Eighth Month, 10,176 Contasta Ar	Premier jour de la Deuxième Main du Huitième Mois, 10 176 Contasta Ar
+1792666458989	utc	9 Ahn  03 Ehn  40 Ihn	Second Day of the Second Hand of the Eighth Month, 10,176 Contasta Ar	Deuxième jour de la Deuxième Main du Huitième Mois, 10 176 Contasta Ar
+1792753039906	utc	9 Ahn  05 Ehn  14 Ihn	Third Day of the Second Hand of the Eighth Month, 10,176 Contasta Ar	Troisième jour de la Deuxième Main du Huitième Mois, 10 176 Contasta Ar
+1792839620823	utc	9 Ahn  06 Ehn  68 Ihn	Fourth Day of the Second Hand of the Eighth Month, 10,176 Contasta Ar	Quatrième jour de la Deuxième Main du Huitième Mois, 10 176 Contasta Ar
+1792926201740	utc	9 Ahn  08 Ehn  42 Ihn	Fifth Day of the Second Hand of the Eighth Month, 10,176 Contasta Ar	Cinquième jour de la Deuxième Main du Huitième Mois, 10 176 Contasta Ar
+1793012782657	utc	9 Ahn  10 Ehn  16 Ihn	First Day of the Third Hand of the Eighth Month, 10,176 Contasta Ar	Premier jour de la Troisième Main du Huitième Mois, 10 176 Contasta Ar
+1793099363574	utc	9 Ahn  11 Ehn  70 Ihn	Second Day of the Third Hand of the Eighth Month, 10,176 Contasta Ar	Deuxième jour de la Troisième Main du Huitième Mois, 10 176 Contasta Ar
+1793185944491	utc	9 Ahn  13 Ehn  44 Ihn	Third Day of the Third Hand of the Eighth Month, 10,176 Contasta Ar	Troisième jour de la Troisième Main du Huitième Mois, 10 176 Contasta Ar
+1793272525408	utc	9 Ahn  15 Ehn  18 Ihn	Fourth Day of the Third Hand of the Eighth Month, 10,176 Contasta Ar	Quatrième jour de la Troisième Main du Huitième Mois, 10 176 Contasta Ar
+1793359106325	utc	9 Ahn  16 Ehn  72 Ihn	Fifth Day of the Third Hand of the Eighth Month, 10,176 Contasta Ar	Cinquième jour de la Troisième Main du Huitième Mois, 10 176 Contasta Ar
+1793445687242	utc	9 Ahn  18 Ehn  46 Ihn	First Day of the Fourth Hand of the Eighth Month, 10,176 Contasta Ar	Premier jour de la Quatrième Main du Huitième Mois, 10 176 Contasta Ar
+1793532268159	utc	9 Ahn  20 Ehn  20 Ihn	Second Day of the Fourth Hand of the Eighth Month, 10,176 Contasta Ar	Deuxième jour de la Quatrième Main du Huitième Mois, 10 176 Contasta Ar
+1793618849076	utc	9 Ahn  21 Ehn  74 Ihn	Third Day of the Fourth Hand of the Eighth Month, 10,176 Contasta Ar	Troisième jour de la Quatrième Main du Huitième Mois, 10 176 Contasta Ar
+1793705429993	utc	9 Ahn  23 Ehn  48 Ihn	Fourth Day of the Fourth Hand of the Eighth Month, 10,176 Contasta Ar	Quatrième jour de la Quatrième Main du Huitième Mois, 10 176 Contasta Ar
+1793792010910	utc	9 Ahn  25 Ehn  22 Ihn	Fifth Day of the Fourth Hand of the Eighth Month, 10,176 Contasta Ar	Cinquième jour de la Quatrième Main du Huitième Mois, 10 176 Contasta Ar
+1793878591827	utc	9 Ahn  26 Ehn  76 Ihn	First Day of the Fifth Hand of the Eighth Month, 10,176 Contasta Ar	Premier jour de la Cinquième Main du Huitième Mois, 10 176 Contasta Ar
+1793965172744	utc	9 Ahn  28 Ehn  50 Ihn	Second Day of the Fifth Hand of the Eighth Month, 10,176 Contasta Ar	Deuxième jour de la Cinquième Main du Huitième Mois, 10 176 Contasta Ar
+1794051753661	utc	9 Ahn  30 Ehn  24 Ihn	Third Day of the Fifth Hand of the Eighth Month, 10,176 Contasta Ar	Troisième jour de la Cinquième Main du Huitième Mois, 10 176 Contasta Ar
+1794138334578	utc	9 Ahn  31 Ehn  78 Ihn	Fourth Day of the Fifth Hand of the Eighth Month, 10,176 Contasta Ar	Quatrième jour de la Cinquième Main du Huitième Mois, 10 176 Contasta Ar
+1794224915495	utc	9 Ahn  33 Ehn  52 Ihn	Fifth Day of the Fifth Hand of the Eighth Month, 10,176 Contasta Ar	Cinquième jour de la Cinquième Main du Huitième Mois, 10 176 Contasta Ar
+1794311496412	utc	9 Ahn  35 Ehn  26 Ihn	First Day of the Eighth Passage Hand, 10,176 Contasta Ar	Premier jour de la Huitième Main de Passage, 10 176 Contasta Ar
+1794398077329	utc	9 Ahn  37 Ehn  00 Ihn	Second Day of the Eighth Passage Hand, 10,176 Contasta Ar	Deuxième jour de la Huitième Main de Passage, 10 176 Contasta Ar
+1794484658246	utc	9 Ahn  38 Ehn  54 Ihn	Third Day of the Eighth Passage Hand, 10,176 Contasta Ar	Troisième jour de la Huitième Main de Passage, 10 176 Contasta Ar
+1794571239163	utc	10 Ahn  00 Ehn  29 Ihn	Fourth Day of the Eighth Passage Hand, 10,176 Contasta Ar	Quatrième jour de la Huitième Main de Passage, 10 176 Contasta Ar
+1794657820080	utc	10 Ahn  02 Ehn  03 Ihn	Fifth Day of the Eighth Passage Hand, 10,176 Contasta Ar	Cinquième jour de la Huitième Main de Passage, 10 176 Contasta Ar
+1794744400997	utc	10 Ahn  03 Ehn  57 Ihn	First Day of the First Hand of the Ninth Month, 10,176 Contasta Ar	Premier jour de la Première Main du Neuvième Mois, 10 176 Contasta Ar
+1794830981914	utc	10 Ahn  05 Ehn  31 Ihn	Second Day of the First Hand of the Ninth Month, 10,176 Contasta Ar	Deuxième jour de la Première Main du Neuvième Mois, 10 176 Contasta Ar
+1794917562831	utc	10 Ahn  07 Ehn  05 Ihn	Third Day of the First Hand of the Ninth Month, 10,176 Contasta Ar	Troisième jour de la Première Main du Neuvième Mois, 10 176 Contasta Ar
+1795004143748	utc	10 Ahn  08 Ehn  59 Ihn	Fourth Day of the First Hand of the Ninth Month, 10,176 Contasta Ar	Quatrième jour de la Première Main du Neuvième Mois, 10 176 Contasta Ar
+1795090724665	utc	10 Ahn  10 Ehn  33 Ihn	Fifth Day of the First Hand of the Ninth Month, 10,176 Contasta Ar	Cinquième jour de la Première Main du Neuvième Mois, 10 176 Contasta Ar
+1795177305582	utc	10 Ahn  12 Ehn  07 Ihn	First Day of the Second Hand of the Ninth Month, 10,176 Contasta Ar	Premier jour de la Deuxième Main du Neuvième Mois, 10 176 Contasta Ar
+1795263886499	utc	10 Ahn  13 Ehn  61 Ihn	Second Day of the Second Hand of the Ninth Month, 10,176 Contasta Ar	Deuxième jour de la Deuxième Main du Neuvième Mois, 10 176 Contasta Ar
+1795350467416	utc	10 Ahn  15 Ehn  35 Ihn	Third Day of the Second Hand of the Ninth Month, 10,176 Contasta Ar	Troisième jour de la Deuxième Main du Neuvième Mois, 10 176 Contasta Ar
+1795437048333	utc	10 Ahn  17 Ehn  09 Ihn	Fourth Day of the Second Hand of the Ninth Month, 10,176 Contasta Ar	Quatrième jour de la Deuxième Main du Neuvième Mois, 10 176 Contasta Ar
+1795523629250	utc	10 Ahn  18 Ehn  63 Ihn	Fifth Day of the Second Hand of the Ninth Month, 10,176 Contasta Ar	Cinquième jour de la Deuxième Main du Neuvième Mois, 10 176 Contasta Ar
+1795610210167	utc	10 Ahn  20 Ehn  37 Ihn	First Day of the Third Hand of the Ninth Month, 10,176 Contasta Ar	Premier jour de la Troisième Main du Neuvième Mois, 10 176 Contasta Ar
+1795696791084	utc	10 Ahn  22 Ehn  11 Ihn	Second Day of the Third Hand of the Ninth Month, 10,176 Contasta Ar	Deuxième jour de la Troisième Main du Neuvième Mois, 10 176 Contasta Ar
+1795783372001	utc	10 Ahn  23 Ehn  65 Ihn	Third Day of the Third Hand of the Ninth Month, 10,176 Contasta Ar	Troisième jour de la Troisième Main du Neuvième Mois, 10 176 Contasta Ar
+1795869952918	utc	10 Ahn  25 Ehn  39 Ihn	Fourth Day of the Third Hand of the Ninth Month, 10,176 Contasta Ar	Quatrième jour de la Troisième Main du Neuvième Mois, 10 176 Contasta Ar
+1795956533835	utc	10 Ahn  27 Ehn  13 Ihn	Fifth Day of the Third Hand of the Ninth Month, 10,176 Contasta Ar	Cinquième jour de la Troisième Main du Neuvième Mois, 10 176 Contasta Ar
+1796043114752	utc	10 Ahn  28 Ehn  67 Ihn	First Day of the Fourth Hand of the Ninth Month, 10,176 Contasta Ar	Premier jour de la Quatrième Main du Neuvième Mois, 10 176 Contasta Ar
+1796129695669	utc	10 Ahn  30 Ehn  41 Ihn	Second Day of the Fourth Hand of the Ninth Month, 10,176 Contasta Ar	Deuxième jour de la Quatrième Main du Neuvième Mois, 10 176 Contasta Ar
+1796216276586	utc	10 Ahn  32 Ehn  15 Ihn	Third Day of the Fourth Hand of the Ninth Month, 10,176 Contasta Ar	Troisième jour de la Quatrième Main du Neuvième Mois, 10 176 Contasta Ar
+1796302857503	utc	10 Ahn  33 Ehn  69 Ihn	Fourth Day of the Fourth Hand of the Ninth Month, 10,176 Contasta Ar	Quatrième jour de la Quatrième Main du Neuvième Mois, 10 176 Contasta Ar
+1796389438420	utc	10 Ahn  35 Ehn  43 Ihn	Fifth Day of the Fourth Hand of the Ninth Month, 10,176 Contasta Ar	Cinquième jour de la Quatrième Main du Neuvième Mois, 10 176 Contasta Ar
+1796476019337	utc	10 Ahn  37 Ehn  17 Ihn	First Day of the Fifth Hand of the Ninth Month, 10,176 Contasta Ar	Premier jour de la Cinquième Main du Neuvième Mois, 10 176 Contasta Ar
+1796562600254	utc	10 Ahn  38 Ehn  71 Ihn	Second Day of the Fifth Hand of the Ninth Month, 10,176 Contasta Ar	Deuxième jour de la Cinquième Main du Neuvième Mois, 10 176 Contasta Ar
+1796649181171	utc	11 Ahn  00 Ehn  45 Ihn	Third Day of the Fifth Hand of the Ninth Month, 10,176 Contasta Ar	Troisième jour de la Cinquième Main du Neuvième Mois, 10 176 Contasta Ar
+1796735762088	utc	11 Ahn  02 Ehn  19 Ihn	Fourth Day of the Fifth Hand of the Ninth Month, 10,176 Contasta Ar	Quatrième jour de la Cinquième Main du Neuvième Mois, 10 176 Contasta Ar
+1796822343005	utc	11 Ahn  03 Ehn  73 Ihn	Fifth Day of the Fifth Hand of the Ninth Month, 10,176 Contasta Ar	Cinquième jour de la Cinquième Main du Neuvième Mois, 10 176 Contasta Ar
+1796908923922	utc	11 Ahn  05 Ehn  47 Ihn	First Day of the Ninth Passage Hand, 10,176 Contasta Ar	Premier jour de la Neuvième Main de Passage, 10 176 Contasta Ar
+1796995504839	utc	11 Ahn  07 Ehn  21 Ihn	Second Day of the Ninth Passage Hand, 10,176 Contasta Ar	Deuxième jour de la Neuvième Main de Passage, 10 176 Contasta Ar
+1797082085756	utc	11 Ahn  08 Ehn  75 Ihn	Third Day of the Ninth Passage Hand, 10,176 Contasta Ar	Troisième jour de la Neuvième Main de Passage, 10 176 Contasta Ar
+1797168666673	utc	11 Ahn  10 Ehn  49 Ihn	Fourth Day of the Ninth Passage Hand, 10,176 Contasta Ar	Quatrième jour de la Neuvième Main de Passage, 10 176 Contasta Ar
+1797255247590	utc	11 Ahn  12 Ehn  23 Ihn	Fifth Day of the Ninth Passage Hand, 10,176 Contasta Ar	Cinquième jour de la Neuvième Main de Passage, 10 176 Contasta Ar
+1797341828507	utc	11 Ahn  13 Ehn  77 Ihn	First Day of the First Hand of Se'Var, 10,176 Contasta Ar	Premier jour de la Première Main de Se'Var, 10 176 Contasta Ar
+1797428409424	utc	11 Ahn  15 Ehn  51 Ihn	Second Day of the First Hand of Se'Var, 10,176 Contasta Ar	Deuxième jour de la Première Main de Se'Var, 10 176 Contasta Ar
+1797514990341	utc	11 Ahn  17 Ehn  25 Ihn	Third Day of the First Hand of Se'Var, 10,176 Contasta Ar	Troisième jour de la Première Main de Se'Var, 10 176 Contasta Ar
+1797601571258	utc	11 Ahn  18 Ehn  79 Ihn	Fourth Day of the First Hand of Se'Var, 10,176 Contasta Ar	Quatrième jour de la Première Main de Se'Var, 10 176 Contasta Ar
+1797688152175	utc	11 Ahn  20 Ehn  53 Ihn	Fifth Day of the First Hand of Se'Var, 10,176 Contasta Ar	Cinquième jour de la Première Main de Se'Var, 10 176 Contasta Ar
+1797774733092	utc	11 Ahn  22 Ehn  27 Ihn	First Day of the Second Hand of Se'Var, 10,176 Contasta Ar	Premier jour de la Deuxième Main de Se'Var, 10 176 Contasta Ar
+1797861314009	utc	11 Ahn  24 Ehn  01 Ihn	Second Day of the Second Hand of Se'Var, 10,176 Contasta Ar	Deuxième jour de la Deuxième Main de Se'Var, 10 176 Contasta Ar
+1797947894926	utc	11 Ahn  25 Ehn  55 Ihn	Third Day of the Second Hand of Se'Var, 10,176 Contasta Ar	Troisième jour de la Deuxième Main de Se'Var, 10 176 Contasta Ar
+1798034475843	utc	11 Ahn  27 Ehn  29 Ihn	Fourth Day of the Second Hand of Se'Var, 10,176 Contasta Ar	Quatrième jour de la Deuxième Main de Se'Var, 10 176 Contasta Ar
+1798121056760	utc	11 Ahn  29 Ehn  03 Ihn	Fifth Day of the Second Hand of Se'Var, 10,176 Contasta Ar	Cinquième jour de la Deuxième Main de Se'Var, 10 176 Contasta Ar
+1798207637677	utc	11 Ahn  30 Ehn  57 Ihn	First Day of the Third Hand of Se'Var, 10,176 Contasta Ar	Premier jour de la Troisième Main de Se'Var, 10 176 Contasta Ar
+1798294218594	utc	11 Ahn  32 Ehn  31 Ihn	Second Day of the Third Hand of Se'Var, 10,176 Contasta Ar	Deuxième jour de la Troisième Main de Se'Var, 10 176 Contasta Ar
+1798380799511	utc	11 Ahn  34 Ehn  05 Ihn	Third Day of the Third Hand of Se'Var, 10,176 Contasta Ar	Troisième jour de la Troisième Main de Se'Var, 10 176 Contasta Ar
+1798467380428	utc	11 Ahn  35 Ehn  59 Ihn	Fourth Day of the Third Hand of Se'Var, 10,176 Contasta Ar	Quatrième jour de la Troisième Main de Se'Var, 10 176 Contasta Ar
+1798553961345	utc	11 Ahn  37 Ehn  33 Ihn	Fifth Day of the Third Hand of Se'Var, 10,176 Contasta Ar	Cinquième jour de la Troisième Main de Se'Var, 10 176 Contasta Ar
+1798640542262	utc	11 Ahn  39 Ehn  07 Ihn	First Day of the Fourth Hand of Se'Var, 10,176 Contasta Ar	Premier jour de la Quatrième Main de Se'Var, 10 176 Contasta Ar
+1798727123179	utc	12 Ahn  00 Ehn  61 Ihn	Second Day of the Fourth Hand of Se'Var, 10,176 Contasta Ar	Deuxième jour de la Quatrième Main de Se'Var, 10 176 Contasta Ar
+1798813704096	utc	12 Ahn  02 Ehn  35 Ihn	Third Day of the Fourth Hand of Se'Var, 10,176 Contasta Ar	Troisième jour de la Quatrième Main de Se'Var, 10 176 Contasta Ar
+1798900285013	utc	12 Ahn  04 Ehn  09 Ihn	Fourth Day of the Fourth Hand of Se'Var, 10,176 Contasta Ar	Quatrième jour de la Quatrième Main de Se'Var, 10 176 Contasta Ar
+1798986865930	utc	12 Ahn  05 Ehn  63 Ihn	Fifth Day of the Fourth Hand of Se'Var, 10,176 Contasta Ar	Cinquième jour de la Quatrième Main de Se'Var, 10 176 Contasta Ar
+1799073446847	utc	12 Ahn  07 Ehn  37 Ihn	First Day of the Fifth Hand of Se'Var, 10,176 Contasta Ar	Premier jour de la Cinquième Main de Se'Var, 10 176 Contasta Ar
+1799160027764	utc	12 Ahn  09 Ehn  11 Ihn	Second Day of the Fifth Hand of Se'Var, 10,176 Contasta Ar	Deuxième jour de la Cinquième Main de Se'Var, 10 176 Contasta Ar
+1799246608681	utc	12 Ahn  10 Ehn  65 Ihn	Third Day of the Fifth Hand of Se'Var, 10,176 Contasta Ar	Troisième jour de la Cinquième Main de Se'Var, 10 176 Contasta Ar
+1799333189598	utc	12 Ahn  12 Ehn  39 Ihn	Fourth Day of the Fifth Hand of Se'Var, 10,176 Contasta Ar	Quatrième jour de la Cinquième Main de Se'Var, 10 176 Contasta Ar
+1799419770515	utc	12 Ahn  14 Ehn  13 Ihn	Fifth Day of the Fifth Hand of Se'Var, 10,176 Contasta Ar	Cinquième jour de la Cinquième Main de Se'Var, 10 176 Contasta Ar
+1799506351432	utc	12 Ahn  15 Ehn  67 Ihn	First Day of the Tenth Passage Hand, 10,176 Contasta Ar	Premier jour de la Dixième Main de Passage, 10 176 Contasta Ar
+1799592932349	utc	12 Ahn  17 Ehn  41 Ihn	Second Day of the Tenth Passage Hand, 10,176 Contasta Ar	Deuxième jour de la Dixième Main de Passage, 10 176 Contasta Ar
+1799679513266	utc	12 Ahn  19 Ehn  15 Ihn	Third Day of the Tenth Passage Hand, 10,176 Contasta Ar	Troisième jour de la Dixième Main de Passage, 10 176 Contasta Ar
+1799766094183	utc	12 Ahn  20 Ehn  69 Ihn	Fourth Day of the Tenth Passage Hand, 10,176 Contasta Ar	Quatrième jour de la Dixième Main de Passage, 10 176 Contasta Ar
+1799852675100	utc	12 Ahn  22 Ehn  43 Ihn	Fifth Day of the Tenth Passage Hand, 10,176 Contasta Ar	Cinquième jour de la Dixième Main de Passage, 10 176 Contasta Ar
+1799939256017	utc	12 Ahn  24 Ehn  17 Ihn	First Day of the First Hand of the Eleventh Month, 10,176 Contasta Ar	Premier jour de la Première Main du Onzième Mois, 10 176 Contasta Ar
+1800025836934	utc	12 Ahn  25 Ehn  71 Ihn	Second Day of the First Hand of the Eleventh Month, 10,176 Contasta Ar	Deuxième jour de la Première Main du Onzième Mois, 10 176 Contasta Ar
+1800112417851	utc	12 Ahn  27 Ehn  45 Ihn	Third Day of the First Hand of the Eleventh Month, 10,176 Contasta Ar	Troisième jour de la Première Main du Onzième Mois, 10 176 Contasta Ar
+1800198998768	utc	12 Ahn  29 Ehn  19 Ihn	Fourth Day of the First Hand of the Eleventh Month, 10,176 Contasta Ar	Quatrième jour de la Première Main du Onzième Mois, 10 176 Contasta Ar
+1800285579685	utc	12 Ahn  30 Ehn  73 Ihn	Fifth Day of the First Hand of the Eleventh Month, 10,176 Contasta Ar	Cinquième jour de la Première Main du Onzième Mois, 10 176 Contasta Ar
+1800372160602	utc	12 Ahn  32 Ehn  47 Ihn	First Day of the Second Hand of the Eleventh Month, 10,176 Contasta Ar	Premier jour de la Deuxième Main du Onzième Mois, 10 176 Contasta Ar
+1800458741519	utc	12 Ahn  34 Ehn  21 Ihn	Second Day of the Second Hand of the Eleventh Month, 10,176 Contasta Ar	Deuxième jour de la Deuxième Main du Onzième Mois, 10 176 Contasta Ar
+1800545322436	utc	12 Ahn  35 Ehn  75 Ihn	Third Day of the Second Hand of the Eleventh Month, 10,176 Contasta Ar	Troisième jour de la Deuxième Main du Onzième Mois, 10 176 Contasta Ar
+1800631903353	utc	12 Ahn  37 Ehn  49 Ihn	Fourth Day of the Second Hand of the Eleventh Month, 10,176 Contasta Ar	Quatrième jour de la Deuxième Main du Onzième Mois, 10 176 Contasta Ar
+1800718484270	utc	12 Ahn  39 Ehn  23 Ihn	Fifth Day of the Second Hand of the Eleventh Month, 10,176 Contasta Ar	Cinquième jour de la Deuxième Main du Onzième Mois, 10 176 Contasta Ar
+1800805065187	utc	13 Ahn  00 Ehn  77 Ihn	First Day of the Third Hand of the Eleventh Month, 10,176 Contasta Ar	Premier jour de la Troisième Main du Onzième Mois, 10 176 Contasta Ar
+1800891646104	utc	13 Ahn  02 Ehn  51 Ihn	Second Day of the Third Hand of the Eleventh Month, 10,176 Contasta Ar	Deuxième jour de la Troisième Main du Onzième Mois, 10 176 Contasta Ar
+1800978227021	utc	13 Ahn  04 Ehn  25 Ihn	Third Day of the Third Hand of the Eleventh Month, 10,176 Contasta Ar	Troisième jour de la Troisième Main du Onzième Mois, 10 176 Contasta Ar
+1801064807938	utc	13 Ahn  05 Ehn  79 Ihn	Fourth Day of the Third Hand of the Eleventh Month, 10,176 Contasta Ar	Quatrième jour de la Troisième Main du Onzième Mois, 10 176 Contasta Ar
+1801151388855	utc	13 Ahn  07 Ehn  53 Ihn	Fifth Day of the Third Hand of the Eleventh Month, 10,176 Contasta Ar	Cinquième jour de la Troisième Main du Onzième Mois, 10 176 Contasta Ar
+1801237969772	utc	13 Ahn  09 Ehn  27 Ihn	First Day of the Fourth Hand of the Eleventh Month, 10,176 Contasta Ar	Premier jour de la Quatrième Main du Onzième Mois, 10 176 Contasta Ar
+1801324550689	utc	13 Ahn  11 Ehn  01 Ihn	Second Day of the Fourth Hand of the Eleventh Month, 10,176 Contasta Ar	Deuxième jour de la Quatrième Main du Onzième Mois, 10 176 Contasta Ar
+1801411131606	utc	13 Ahn  12 Ehn  56 Ihn	Third Day of the Fourth Hand of the Eleventh Month, 10,176 Contasta Ar	Troisième jour de la Quatrième Main du Onzième Mois, 10 176 Contasta Ar
+1801497712523	utc	13 Ahn  14 Ehn  30 Ihn	Fourth Day of the Fourth Hand of the Eleventh Month, 10,176 Contasta Ar	Quatrième jour de la Quatrième Main du Onzième Mois, 10 176 Contasta Ar
+1801584293440	utc	13 Ahn  16 Ehn  04 Ihn	Fifth Day of the Fourth Hand of the Eleventh Month, 10,176 Contasta Ar	Cinquième jour de la Quatrième Main du Onzième Mois, 10 176 Contasta Ar
+1801670874357	utc	13 Ahn  17 Ehn  58 Ihn	First Day of the Fifth Hand of the Eleventh Month, 10,176 Contasta Ar	Premier jour de la Cinquième Main du Onzième Mois, 10 176 Contasta Ar
+1801757455274	utc	13 Ahn  19 Ehn  32 Ihn	Second Day of the Fifth Hand of the Eleventh Month, 10,176 Contasta Ar	Deuxième jour de la Cinquième Main du Onzième Mois, 10 176 Contasta Ar
+1801844036191	utc	13 Ahn  21 Ehn  06 Ihn	Third Day of the Fifth Hand of the Eleventh Month, 10,176 Contasta Ar	Troisième jour de la Cinquième Main du Onzième Mois, 10 176 Contasta Ar
+1801930617108	utc	13 Ahn  22 Ehn  60 Ihn	Fourth Day of the Fifth Hand of the Eleventh Month, 10,176 Contasta Ar	Quatrième jour de la Cinquième Main du Onzième Mois, 10 176 Contasta Ar
+1802017198025	utc	13 Ahn  24 Ehn  34 Ihn	Fifth Day of the Fifth Hand of the Eleventh Month, 10,176 Contasta Ar	Cinquième jour de la Cinquième Main du Onzième Mois, 10 176 Contasta Ar
+1802103778942	utc	13 Ahn  26 Ehn  08 Ihn	First Day of the Eleventh Passage Hand, 10,176 Contasta Ar	Premier jour de la Onzième Main de Passage, 10 176 Contasta Ar
+1802190359859	utc	13 Ahn  27 Ehn  62 Ihn	Second Day of the Eleventh Passage Hand, 10,176 Contasta Ar	Deuxième jour de la Onzième Main de Passage, 10 176 Contasta Ar
+1802276940776	utc	13 Ahn  29 Ehn  36 Ihn	Third Day of the Eleventh Passage Hand, 10,176 Contasta Ar	Troisième jour de la Onzième Main de Passage, 10 176 Contasta Ar
+1802363521693	utc	13 Ahn  31 Ehn  10 Ihn	Fourth Day of the Eleventh Passage Hand, 10,176 Contasta Ar	Quatrième jour de la Onzième Main de Passage, 10 176 Contasta Ar
+1802450102610	utc	13 Ahn  32 Ehn  64 Ihn	Fifth Day of the Eleventh Passage Hand, 10,176 Contasta Ar	Cinquième jour de la Onzième Main de Passage, 10 176 Contasta Ar
+1802536683527	utc	13 Ahn  34 Ehn  38 Ihn	First Day of the First Hand of the Twelfth Month, 10,176 Contasta Ar	Premier jour de la Première Main du Douzième Mois, 10 176 Contasta Ar
+1802623264444	utc	13 Ahn  36 Ehn  12 Ihn	Second Day of the First Hand of the Twelfth Month, 10,176 Contasta Ar	Deuxième jour de la Première Main du Douzième Mois, 10 176 Contasta Ar
+1802709845361	utc	13 Ahn  37 Ehn  66 Ihn	Third Day of the First Hand of the Twelfth Month, 10,176 Contasta Ar	Troisième jour de la Première Main du Douzième Mois, 10 176 Contasta Ar
+1802796426278	utc	13 Ahn  39 Ehn  40 Ihn	Fourth Day of the First Hand of the Twelfth Month, 10,176 Contasta Ar	Quatrième jour de la Première Main du Douzième Mois, 10 176 Contasta Ar
+1802883007195	utc	14 Ahn  01 Ehn  14 Ihn	Fifth Day of the First Hand of the Twelfth Month, 10,176 Contasta Ar	Cinquième jour de la Première Main du Douzième Mois, 10 176 Contasta Ar
+1802969588112	utc	14 Ahn  02 Ehn  68 Ihn	First Day of the Second Hand of the Twelfth Month, 10,176 Contasta Ar	Premier jour de la Deuxième Main du Douzième Mois, 10 176 Contasta Ar
+1803056169029	utc	14 Ahn  04 Ehn  42 Ihn	Second Day of the Second Hand of the Twelfth Month, 10,176 Contasta Ar	Deuxième jour de la Deuxième Main du Douzième Mois, 10 176 Contasta Ar
+1803142749946	utc	14 Ahn  06 Ehn  16 Ihn	Third Day of the Second Hand of the Twelfth Month, 10,176 Contasta Ar	Troisième jour de la Deuxième Main du Douzième Mois, 10 176 Contasta Ar
+1803229330863	utc	14 Ahn  07 Ehn  70 Ihn	Fourth Day of the Second Hand of the Twelfth Month, 10,176 Contasta Ar	Quatrième jour de la Deuxième Main du Douzième Mois, 10 176 Contasta Ar
+1803315911780	utc	14 Ahn  09 Ehn  44 Ihn	Fifth Day of the Second Hand of the Twelfth Month, 10,176 Contasta Ar	Cinquième jour de la Deuxième Main du Douzième Mois, 10 176 Contasta Ar
+1803402492697	utc	14 Ahn  11 Ehn  18 Ihn	First Day of the Third Hand of the Twelfth Month, 10,176 Contasta Ar	Premier jour de la Troisième Main du Douzième Mois, 10 176 Contasta Ar
+1803489073614	utc	14 Ahn  12 Ehn  72 Ihn	Second Day of the Third Hand of the Twelfth Month, 10,176 Contasta Ar	Deuxième jour de la Troisième Main du Douzième Mois, 10 176 Contasta Ar
+1803575654531	utc	14 Ahn  14 Ehn  46 Ihn	Third Day of the Third Hand of the Twelfth Month, 10,176 Contasta Ar	Troisième jour de la Troisième Main du Douzième Mois, 10 176 Contasta Ar
+1803662235448	utc	14 Ahn  16 Ehn  20 Ihn	Fourth Day of the Third Hand of the Twelfth Month, 10,176 Contasta Ar	Quatrième jour de la Troisième Main du Douzième Mois, 10 176 Contasta Ar
+1803748816365	utc	14 Ahn  17 Ehn  74 Ihn	Fifth Day of the Third Hand of the Twelfth Month, 10,176 Contasta Ar	Cinquième jour de la Troisième Main du Douzième Mois, 10 176 Contasta Ar
+1803835397282	utc	14 Ahn  19 Ehn  48 Ihn	First Day of the Fourth Hand of the Twelfth Month, 10,176 Contasta Ar	Premier jour de la Quatrième Main du Douzième Mois, 10 176 Contasta Ar
+1803921978199	utc	14 Ahn  21 Ehn  22 Ihn	Second Day of the Fourth Hand of the Twelfth Month, 10,176 Contasta Ar	Deuxième jour de la Quatrième Main du Douzième Mois, 10 176 Contasta Ar
+1804008559116	utc	14 Ahn  22 Ehn  76 Ihn	Third Day of the Fourth Hand of the Twelfth Month, 10,176 Contasta Ar	Troisième jour de la Quatrième Main du Douzième Mois, 10 176 Contasta Ar
+1804095140033	utc	14 Ahn  24 Ehn  50 Ihn	Fourth Day of the Fourth Hand of the Twelfth Month, 10,176 Contasta Ar	Quatrième jour de la Quatrième Main du Douzième Mois, 10 176 Contasta Ar
+1804181720950	utc	14 Ahn  26 Ehn  24 Ihn	Fifth Day of the Fourth Hand of the Twelfth Month, 10,176 Contasta Ar	Cinquième jour de la Quatrième Main du Douzième Mois, 10 176 Contasta Ar
+1804268301867	utc	14 Ahn  27 Ehn  78 Ihn	First Day of the Fifth Hand of the Twelfth Month, 10,176 Contasta Ar	Premier jour de la Cinquième Main du Douzième Mois, 10 176 Contasta Ar
+1804354882784	utc	14 Ahn  29 Ehn  52 Ihn	Second Day of the Fifth Hand of the Twelfth Month, 10,176 Contasta Ar	Deuxième jour de la Cinquième Main du Douzième Mois, 10 176 Contasta Ar
+1804441463701	utc	14 Ahn  31 Ehn  26 Ihn	Third Day of the Fifth Hand of the Twelfth Month, 10,176 Contasta Ar	Troisième jour de la Cinquième Main du Douzième Mois, 10 176 Contasta Ar
+1804528044618	utc	14 Ahn  33 Ehn  00 Ihn	Fourth Day of the Fifth Hand of the Twelfth Month, 10,176 Contasta Ar	Quatrième jour de la Cinquième Main du Douzième Mois, 10 176 Contasta Ar
+1804614625535	utc	14 Ahn  34 Ehn  54 Ihn	Fifth Day of the Fifth Hand of the Twelfth Month, 10,176 Contasta Ar	Cinquième jour de la Cinquième Main du Douzième Mois, 10 176 Contasta Ar
+1804701206452	utc	14 Ahn  36 Ehn  28 Ihn	First Day of the Twelfth Passage Hand, 10,176 Contasta Ar	Premier jour de la Douzième Main de Passage, 10 176 Contasta Ar
+1804787787369	utc	14 Ahn  38 Ehn  02 Ihn	Second Day of the Twelfth Passage Hand, 10,176 Contasta Ar	Deuxième jour de la Douzième Main de Passage, 10 176 Contasta Ar
+1804874368286	utc	14 Ahn  39 Ehn  56 Ihn	Third Day of the Twelfth Passage Hand, 10,176 Contasta Ar	Troisième jour de la Douzième Main de Passage, 10 176 Contasta Ar
+1804960949203	utc	15 Ahn  01 Ehn  30 Ihn	Fourth Day of the Twelfth Passage Hand, 10,176 Contasta Ar	Quatrième jour de la Douzième Main de Passage, 10 176 Contasta Ar
+1805047530120	utc	15 Ahn  03 Ehn  04 Ihn	Fifth Day of the Twelfth Passage Hand, 10,176 Contasta Ar	Cinquième jour de la Douzième Main de Passage, 10 176 Contasta Ar
+1805134111037	utc	15 Ahn  04 Ehn  58 Ihn	First Day of the Waiting Hand, 10,176 Contasta Ar	Premier jour de la Main d'Attente, 10 176 Contasta Ar
+1805220691954	utc	15 Ahn  06 Ehn  32 Ihn	Second Day of the Waiting Hand, 10,176 Contasta Ar	Deuxième jour de la Main d'Attente, 10 176 Contasta Ar
+1805307272871	utc	15 Ahn  08 Ehn  06 Ihn	Third Day of the Waiting Hand, 10,176 Contasta Ar	Troisième jour de la Main d'Attente, 10 176 Contasta Ar
+1805393853788	utc	15 Ahn  09 Ehn  60 Ihn	Fourth Day of the Waiting Hand, 10,176 Contasta Ar	Quatrième jour de la Main d'Attente, 10 176 Contasta Ar
+1805480434705	utc	15 Ahn  11 Ehn  34 Ihn	Fifth Day of the Waiting Hand, 10,176 Contasta Ar	Cinquième jour de la Main d'Attente, 10 176 Contasta Ar
+1805567015622	utc	15 Ahn  13 Ehn  08 Ihn	First Day of the First Hand of En'Kara, 10,177 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 177 Contasta Ar
+1805653596539	utc	15 Ahn  14 Ehn  62 Ihn	Second Day of the First Hand of En'Kara, 10,177 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 177 Contasta Ar
+1805740177456	utc	15 Ahn  16 Ehn  36 Ihn	Third Day of the First Hand of En'Kara, 10,177 Contasta Ar	Troisième jour de la Première Main d'En'Kara, 10 177 Contasta Ar
+1805826758373	utc	15 Ahn  18 Ehn  10 Ihn	Fourth Day of the First Hand of En'Kara, 10,177 Contasta Ar	Quatrième jour de la Première Main d'En'Kara, 10 177 Contasta Ar
+1584568200000	utc	18 Ahn  07 Ehn  62 Ihn	Fifth Day of the Waiting Hand, 10,169 Contasta Ar	Cinquième jour de la Main d'Attente, 10 169 Contasta Ar
+1584568200000	zone:Asia/Tokyo	5 Ahn  27 Ehn  62 Ihn	Fifth Day of the Waiting Hand, 10,169 Contasta Ar	Cinquième jour de la Main d'Attente, 10 169 Contasta Ar
+1584568200000	zone:America/Toronto	14 Ahn  34 Ehn  35 Ihn	Fifth Day of the Waiting Hand, 10,169 Contasta Ar	Cinquième jour de la Main d'Attente, 10 169 Contasta Ar
+1584568200000	sun:-73.56	13 Ahn  39 Ehn  79 Ihn	Fifth Day of the Waiting Hand, 10,169 Contasta Ar	Cinquième jour de la Main d'Attente, 10 169 Contasta Ar
+1584568200000	sun:151.2	6 Ahn  19 Ehn  36 Ihn	Fifth Day of the Waiting Hand, 10,169 Contasta Ar	Cinquième jour de la Main d'Attente, 10 169 Contasta Ar
+1584629400000	utc	12 Ahn  14 Ehn  35 Ihn	Sixth Day of the Waiting Hand, 10,169 Contasta Ar	Sixième jour de la Main d'Attente, 10 169 Contasta Ar
+1584629400000	zone:Asia/Tokyo	19 Ahn  34 Ehn  35 Ihn	Fifth Day of the Waiting Hand, 10,169 Contasta Ar	Cinquième jour de la Main d'Attente, 10 169 Contasta Ar
+1584629400000	zone:America/Toronto	9 Ahn  01 Ehn  08 Ihn	First Day of the First Hand of En'Kara, 10,170 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 170 Contasta Ar
+1584629400000	sun:-73.56	8 Ahn  06 Ehn  62 Ihn	First Day of the First Hand of En'Kara, 10,170 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 170 Contasta Ar
+1584629400000	sun:151.2	20 Ahn  26 Ehn  19 Ihn	First Day of the First Hand of En'Kara, 10,170 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 170 Contasta Ar
+1584676200000	utc	3 Ahn  07 Ehn  62 Ihn	First Day of the First Hand of En'Kara, 10,170 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 170 Contasta Ar
+1584676200000	zone:Asia/Tokyo	10 Ahn  27 Ehn  62 Ihn	First Day of the First Hand of En'Kara, 10,170 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 170 Contasta Ar
+1584676200000	zone:America/Toronto	19 Ahn  34 Ehn  35 Ihn	First Day of the First Hand of En'Kara, 10,170 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 170 Contasta Ar
+1584676200000	sun:-73.56	19 Ahn  00 Ehn  15 Ihn	First Day of the First Hand of En'Kara, 10,170 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 170 Contasta Ar
+1584676200000	sun:151.2	11 Ahn  19 Ehn  53 Ihn	First Day of the First Hand of En'Kara, 10,170 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 170 Contasta Ar
+1584723000000	utc	14 Ahn  01 Ehn  08 Ihn	First Day of the First Hand of En'Kara, 10,170 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 170 Contasta Ar
+1584723000000	zone:Asia/Tokyo	1 Ahn  21 Ehn  08 Ihn	Second Day of the First Hand of En'Kara, 10,170 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 170 Contasta Ar
+1584723000000	zone:America/Toronto	10 Ahn  27 Ehn  62 Ihn	Second Day of the First Hand of En'Kara, 10,170 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 170 Contasta Ar
+1584723000000	sun:-73.56	9 Ahn  33 Ehn  49 Ihn	Second Day of the First Hand of En'Kara, 10,170 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 170 Contasta Ar
+1584723000000	sun:151.2	2 Ahn  13 Ehn  06 Ihn	Second Day of the First Hand of En'Kara, 10,170 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 170 Contasta Ar
+1584784200000	utc	8 Ahn  07 Ehn  62 Ihn	Second Day of the First Hand of En'Kara, 10,170 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 170 Contasta Ar
+1584784200000	zone:Asia/Tokyo	15 Ahn  27 Ehn  62 Ihn	Second Day of the First Hand of En'Kara, 10,170 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 170 Contasta Ar
+1584784200000	zone:America/Toronto	4 Ahn  34 Ehn  35 Ihn	Third Day of the First Hand of En'Kara, 10,170 Contasta Ar	Troisième jour de la Première Main d'En'Kara, 10 170 Contasta Ar
+1584784200000	sun:-73.56	4 Ahn  00 Ehn  32 Ihn	Third Day of the First Hand of En'Kara, 10,170 Contasta Ar	Troisième jour de la Première Main d'En'Kara, 10 170 Contasta Ar
+1584784200000	sun:151.2	16 Ahn  19 Ehn  69 Ihn	Second Day of the First Hand of En'Kara, 10,170 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 170 Contasta Ar
+1616125052000	utc	3 Ahn  00 Ehn  68 Ihn	Fifth Day of the Waiting Hand, 10,170 Contasta Ar	Cinquième jour de la Main d'Attente, 10 170 Contasta Ar
+1616125052000	zone:Asia/Tokyo	10 Ahn  20 Ehn  68 Ihn	Fifth Day of the Waiting Hand, 10,170 Contasta Ar	Cinquième jour de la Main d'Attente, 10 170 Contasta Ar
+1616125052000	zone:America/Toronto	19 Ahn  27 Ehn  41 Ihn	Fifth Day of the Waiting Hand, 10,170 Contasta Ar	Cinquième jour de la Main d'Attente, 10 170 Contasta Ar
+1616125052000	sun:-73.56	18 Ahn  33 Ehn  05 Ihn	Fifth Day of the Waiting Hand, 10,170 Contasta Ar	Cinquième jour de la Main d'Attente, 10 170 Contasta Ar
+1616125052000	sun:151.2	11 Ahn  12 Ehn  42 Ihn	Fifth Day of the Waiting Hand, 10,170 Contasta Ar	Cinquième jour de la Main d'Attente, 10 170 Contasta Ar
+1616186252000	utc	17 Ahn  07 Ehn  41 Ihn	Fifth Day of the Waiting Hand, 10,170 Contasta Ar	Cinquième jour de la Main d'Attente, 10 170 Contasta Ar
+1616186252000	zone:Asia/Tokyo	4 Ahn  27 Ehn  41 Ihn	First Day of the First Hand of En'Kara, 10,171 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 171 Contasta Ar
+1616186252000	zone:America/Toronto	13 Ahn  34 Ehn  14 Ihn	Sixth Day of the Waiting Hand, 10,170 Contasta Ar	Sixième jour de la Main d'Attente, 10 170 Contasta Ar
+1616186252000	sun:-73.56	12 Ahn  39 Ehn  67 Ihn	Sixth Day of the Waiting Hand, 10,170 Contasta Ar	Sixième jour de la Main d'Attente, 10 170 Contasta Ar
+1616186252000	sun:151.2	5 Ahn  19 Ehn  25 Ihn	First Day of the First Hand of En'Kara, 10,171 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 171 Contasta Ar
+1616233052000	utc	8 Ahn  00 Ehn  68 Ihn	First Day of the First Hand of En'Kara, 10,171 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 171 Contasta Ar
+1616233052000	zone:Asia/Tokyo	15 Ahn  20 Ehn  68 Ihn	First Day of the First Hand of En'Kara, 10,171 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 171 Contasta Ar
+1616233052000	zone:America/Toronto	4 Ahn  27 Ehn  41 Ihn	First Day of the First Hand of En'Kara, 10,171 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 171 Contasta Ar
+1616233052000	sun:-73.56	3 Ahn  33 Ehn  21 Ihn	First Day of the First Hand of En'Kara, 10,171 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 171 Contasta Ar
+1616233052000	sun:151.2	16 Ahn  12 Ehn  59 Ihn	First Day of the First Hand of En'Kara, 10,171 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 171 Contasta Ar
+1616279852000	utc	18 Ahn  34 Ehn  14 Ihn	First Day of the First Hand of En'Kara, 10,171 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 171 Contasta Ar
+1616279852000	zone:Asia/Tokyo	6 Ahn  14 Ehn  14 Ihn	Second Day of the First Hand of En'Kara, 10,171 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 171 Contasta Ar
+1616279852000	zone:America/Toronto	15 Ahn  20 Ehn  68 Ihn	First Day of the First Hand of En'Kara, 10,171 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 171 Contasta Ar
+1616279852000	sun:-73.56	14 Ahn  26 Ehn  55 Ihn	First Day of the First Hand of En'Kara, 10,171 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 171 Contasta Ar
+1616279852000	sun:151.2	7 Ahn  06 Ehn  12 Ihn	Second Day of the First Hand of En'Kara, 10,171 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 171 Contasta Ar
+1616341052000	utc	13 Ahn  00 Ehn  68 Ihn	Second Day of the First Hand of En'Kara, 10,171 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 171 Contasta Ar
+1616341052000	zone:Asia/Tokyo	20 Ahn  20 Ehn  68 Ihn	Third Day of the First Hand of En'Kara, 10,171 Contasta Ar	Troisième jour de la Première Main d'En'Kara, 10 171 Contasta Ar
+1616341052000	zone:America/Toronto	9 Ahn  27 Ehn  41 Ihn	Second Day of the First Hand of En'Kara, 10,171 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 171 Contasta Ar
+1616341052000	sun:-73.56	8 Ahn  33 Ehn  38 Ihn	Second Day of the First Hand of En'Kara, 10,171 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 171 Contasta Ar
+1616341052000	sun:151.2	1 Ahn  12 Ehn  75 Ihn	Third Day of the First Hand of En'Kara, 10,171 Contasta Ar	Troisième jour de la Première Main d'En'Kara, 10 171 Contasta Ar
+1647682402000	utc	7 Ahn  38 Ehn  42 Ihn	Fifth Day of the Waiting Hand, 10,171 Contasta Ar	Cinquième jour de la Main d'Attente, 10 171 Contasta Ar
+1647682402000	zone:Asia/Tokyo	15 Ahn  18 Ehn  42 Ihn	Fifth Day of the Waiting Hand, 10,171 Contasta Ar	Cinquième jour de la Main d'Attente, 10 171 Contasta Ar
+1647682402000	zone:America/Toronto	4 Ahn  25 Ehn  16 Ihn	Fifth Day of the Waiting Hand, 10,171 Contasta Ar	Cinquième jour de la Main d'Attente, 10 171 Contasta Ar
+1647682402000	sun:-73.56	3 Ahn  30 Ehn  60 Ihn	Fifth Day of the Waiting Hand, 10,171 Contasta Ar	Cinquième jour de la Main d'Attente, 10 171 Contasta Ar
+1647682402000	sun:151.2	16 Ahn  10 Ehn  17 Ihn	Fifth Day of the Waiting Hand, 10,171 Contasta Ar	Cinquième jour de la Main d'Attente, 10 171 Contasta Ar
+1647743602000	utc	2 Ahn  05 Ehn  16 Ihn	First Day of the First Hand of En'Kara, 10,172 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 172 Contasta Ar
+1647743602000	zone:Asia/Tokyo	9 Ahn  25 Ehn  16 Ihn	Sixth Day of the Waiting Hand, 10,171 Contasta Ar	Sixième jour de la Main d'Attente, 10 171 Contasta Ar
+1647743602000	zone:America/Toronto	18 Ahn  31 Ehn  69 Ihn	Fifth Day of the Waiting Hand, 10,171 Contasta Ar	Cinquième jour de la Main d'Attente, 10 171 Contasta Ar
+1647743602000	sun:-73.56	17 Ahn  37 Ehn  42 Ihn	Fifth Day of the Waiting Hand, 10,171 Contasta Ar	Cinquième jour de la Main d'Attente, 10 171 Contasta Ar
+1647743602000	sun:151.2	10 Ahn  17 Ehn  00 Ihn	Sixth Day of the Waiting Hand, 10,171 Contasta Ar	Sixième jour de la Main d'Attente, 10 171 Contasta Ar
+1647790402000	utc	12 Ahn  38 Ehn  42 Ihn	First Day of the First Hand of En'Kara, 10,172 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 172 Contasta Ar
+1647790402000	zone:Asia/Tokyo	20 Ahn  18 Ehn  42 Ihn	First Day of the First Hand of En'Kara, 10,172 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 172 Contasta Ar
+1647790402000	zone:America/Toronto	9 Ahn  25 Ehn  16 Ihn	First Day of the First Hand of En'Kara, 10,172 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 172 Contasta Ar
+1647790402000	sun:-73.56	8 Ahn  30 Ehn  76 Ihn	First Day of the First Hand of En'Kara, 10,172 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 172 Contasta Ar
+1647790402000	sun:151.2	1 Ahn  10 Ehn  34 Ihn	First Day of the First Hand of En'Kara, 10,172 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 172 Contasta Ar
+1647837202000	utc	3 Ahn  31 Ehn  69 Ihn	Second Day of the First Hand of En'Kara, 10,172 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 172 Contasta Ar
+1647837202000	zone:Asia/Tokyo	11 Ahn  11 Ehn  69 Ihn	First Day of the First Hand of En'Kara, 10,172 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 172 Contasta Ar
+1647837202000	zone:America/Toronto	20 Ahn  18 Ehn  42 Ihn	Second Day of the First Hand of En'Kara, 10,172 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 172 Contasta Ar
+1647837202000	sun:-73.56	19 Ahn  24 Ehn  30 Ihn	First Day of the First Hand of En'Kara, 10,172 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 172 Contasta Ar
+1647837202000	sun:151.2	12 Ahn  03 Ehn  67 Ihn	First Day of the First Hand of En'Kara, 10,172 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 172 Contasta Ar
+1647898402000	utc	17 Ahn  38 Ehn  42 Ihn	Second Day of the First Hand of En'Kara, 10,172 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 172 Contasta Ar
+1647898402000	zone:Asia/Tokyo	5 Ahn  18 Ehn  42 Ihn	Second Day of the First Hand of En'Kara, 10,172 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 172 Contasta Ar
+1647898402000	zone:America/Toronto	14 Ahn  25 Ehn  16 Ihn	Second Day of the First Hand of En'Kara, 10,172 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 172 Contasta Ar
+1647898402000	sun:-73.56	13 Ahn  31 Ehn  13 Ihn	Second Day of the First Hand of En'Kara, 10,172 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 172 Contasta Ar
+1647898402000	sun:151.2	6 Ahn  10 Ehn  50 Ihn	Second Day of the First Hand of En'Kara, 10,172 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 172 Contasta Ar
+1679239485000	utc	12 Ahn  33 Ehn  60 Ihn	Fifth Day of the Waiting Hand, 10,172 Contasta Ar	Cinquième jour de la Main d'Attente, 10 172 Contasta Ar
+1679239485000	zone:Asia/Tokyo	20 Ahn  13 Ehn  60 Ihn	Fifth Day of the Waiting Hand, 10,172 Contasta Ar	Cinquième jour de la Main d'Attente, 10 172 Contasta Ar
+1679239485000	zone:America/Toronto	9 Ahn  20 Ehn  33 Ihn	Fifth Day of the Waiting Hand, 10,172 Contasta Ar	Cinquième jour de la Main d'Attente, 10 172 Contasta Ar
+1679239485000	sun:-73.56	8 Ahn  25 Ehn  77 Ihn	Fifth Day of the Waiting Hand, 10,172 Contasta Ar	Cinquième jour de la Main d'Attente, 10 172 Contasta Ar
+1679239485000	sun:151.2	1 Ahn  05 Ehn  34 Ihn	Fifth Day of the Waiting Hand, 10,172 Contasta Ar	Cinquième jour de la Main d'Attente, 10 172 Contasta Ar
+1679300685000	utc	7 Ahn  00 Ehn  33 Ihn	First Day of the First Hand of En'Kara, 10,173 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 173 Contasta Ar
+1679300685000	zone:Asia/Tokyo	14 Ahn  20 Ehn  33 Ihn	Fifth Day of the Waiting Hand, 10,172 Contasta Ar	Cinquième jour de la Main d'Attente, 10 172 Contasta Ar
+1679300685000	zone:America/Toronto	3 Ahn  27 Ehn  06 Ihn	First Day of the First Hand of En'Kara, 10,173 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 173 Contasta Ar
+1679300685000	sun:-73.56	2 Ahn  32 Ehn  59 Ihn	First Day of the First Hand of En'Kara, 10,173 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 173 Contasta Ar
+1679300685000	sun:151.2	15 Ahn  12 Ehn  17 Ihn	Fifth Day of the Waiting Hand, 10,172 Contasta Ar	Cinquième jour de la Main d'Attente, 10 172 Contasta Ar
+1679347485000	utc	17 Ahn  33 Ehn  60 Ihn	First Day of the First Hand of En'Kara, 10,173 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 173 Contasta Ar
+1679347485000	zone:Asia/Tokyo	5 Ahn  13 Ehn  60 Ihn	First Day of the First Hand of En'Kara, 10,173 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 173 Contasta Ar
+1679347485000	zone:America/Toronto	14 Ahn  20 Ehn  33 Ihn	First Day of the First Hand of En'Kara, 10,173 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 173 Contasta Ar
+1679347485000	sun:-73.56	13 Ahn  26 Ehn  13 Ihn	First Day of the First Hand of En'Kara, 10,173 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 173 Contasta Ar
+1679347485000	sun:151.2	6 Ahn  05 Ehn  51 Ihn	First Day of the First Hand of En'Kara, 10,173 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 173 Contasta Ar
+1679394285000	utc	8 Ahn  27 Ehn  06 Ihn	Second Day of the First Hand of En'Kara, 10,173 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 173 Contasta Ar
+1679394285000	zone:Asia/Tokyo	16 Ahn  07 Ehn  06 Ihn	First Day of the First Hand of En'Kara, 10,173 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 173 Contasta Ar
+1679394285000	zone:America/Toronto	5 Ahn  13 Ehn  60 Ihn	Second Day of the First Hand of En'Kara, 10,173 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 173 Contasta Ar
+1679394285000	sun:-73.56	4 Ahn  19 Ehn  47 Ihn	Second Day of the First Hand of En'Kara, 10,173 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 173 Contasta Ar
+1679394285000	sun:151.2	16 Ahn  39 Ehn  04 Ihn	First Day of the First Hand of En'Kara, 10,173 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 173 Contasta Ar
+1679455485000	utc	2 Ahn  33 Ehn  60 Ihn	Third Day of the First Hand of En'Kara, 10,173 Contasta Ar	Troisième jour de la Première Main d'En'Kara, 10 173 Contasta Ar
+1679455485000	zone:Asia/Tokyo	10 Ahn  13 Ehn  60 Ihn	Second Day of the First Hand of En'Kara, 10,173 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 173 Contasta Ar
+1679455485000	zone:America/Toronto	19 Ahn  20 Ehn  33 Ihn	Second Day of the First Hand of En'Kara, 10,173 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 173 Contasta Ar
+1679455485000	sun:-73.56	18 Ahn  26 Ehn  30 Ihn	Second Day of the First Hand of En'Kara, 10,173 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 173 Contasta Ar
+1679455485000	sun:151.2	11 Ahn  05 Ehn  67 Ihn	Second Day of the First Hand of En'Kara, 10,173 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 173 Contasta Ar
+1710795995000	utc	17 Ahn  23 Ehn  52 Ihn	Fifth Day of the Waiting Hand, 10,173 Contasta Ar	Cinquième jour de la Main d'Attente, 10 173 Contasta Ar
+1710795995000	zone:Asia/Tokyo	5 Ahn  03 Ehn  52 Ihn	Fifth Day of the Waiting Hand, 10,173 Contasta Ar	Cinquième jour de la Main d'Attente, 10 173 Contasta Ar
+1710795995000	zone:America/Toronto	14 Ahn  10 Ehn  25 Ihn	Fifth Day of the Waiting Hand, 10,173 Contasta Ar	Cinquième jour de la Main d'Attente, 10 173 Contasta Ar
+1710795995000	sun:-73.56	13 Ahn  15 Ehn  69 Ihn	Fifth Day of the Waiting Hand, 10,173 Contasta Ar	Cinquième jour de la Main d'Attente, 10 173 Contasta Ar
+1710795995000	sun:151.2	5 Ahn  35 Ehn  27 Ihn	Fifth Day of the Waiting Hand, 10,173 Contasta Ar	Cinquième jour de la Main d'Attente, 10 173 Contasta Ar
+1710857195000	utc	11 Ahn  30 Ehn  25 Ihn	Sixth Day of the Waiting Hand, 10,173 Contasta Ar	Sixième jour de la Main d'Attente, 10 173 Contasta Ar
+1710857195000	zone:Asia/Tokyo	19 Ahn  10 Ehn  25 Ihn	Fifth Day of the Waiting Hand, 10,173 Contasta Ar	Cinquième jour de la Main d'Attente, 10 173 Contasta Ar
+1710857195000	zone:America/Toronto	8 Ahn  16 Ehn  79 Ihn	First Day of the First Hand of En'Kara, 10,174 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 174 Contasta Ar
+1710857195000	sun:-73.56	7 Ahn  22 Ehn  52 Ihn	First Day of the First Hand of En'Kara, 10,174 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 174 Contasta Ar
+1710857195000	sun:151.2	20 Ahn  02 Ehn  09 Ihn	First Day of the First Hand of En'Kara, 10,174 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 174 Contasta Ar
+1710903995000	utc	2 Ahn  23 Ehn  52 Ihn	First Day of the First Hand of En'Kara, 10,174 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 174 Contasta Ar
+1710903995000	zone:Asia/Tokyo	10 Ahn  03 Ehn  52 Ihn	First Day of the First Hand of En'Kara, 10,174 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 174 Contasta Ar
+1710903995000	zone:America/Toronto	19 Ahn  10 Ehn  25 Ihn	First Day of the First Hand of En'Kara, 10,174 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 174 Contasta Ar
+1710903995000	sun:-73.56	18 Ahn  16 Ehn  06 Ihn	First Day of the First Hand of En'Kara, 10,174 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 174 Contasta Ar
+1710903995000	sun:151.2	10 Ahn  35 Ehn  43 Ihn	First Day of the First Hand of En'Kara, 10,174 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 174 Contasta Ar
+1710950795000	utc	13 Ahn  16 Ehn  79 Ihn	First Day of the First Hand of En'Kara, 10,174 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 174 Contasta Ar
+1710950795000	zone:Asia/Tokyo	20 Ahn  36 Ehn  79 Ihn	Second Day of the First Hand of En'Kara, 10,174 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 174 Contasta Ar
+1710950795000	zone:America/Toronto	10 Ahn  03 Ehn  52 Ihn	Second Day of the First Hand of En'Kara, 10,174 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 174 Contasta Ar
+1710950795000	sun:-73.56	9 Ahn  09 Ehn  40 Ihn	Second Day of the First Hand of En'Kara, 10,174 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 174 Contasta Ar
+1710950795000	sun:151.2	1 Ahn  28 Ehn  77 Ihn	Second Day of the First Hand of En'Kara, 10,174 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 174 Contasta Ar
+1711011995000	utc	7 Ahn  23 Ehn  52 Ihn	Second Day of the First Hand of En'Kara, 10,174 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 174 Contasta Ar
+1711011995000	zone:Asia/Tokyo	15 Ahn  03 Ehn  52 Ihn	Second Day of the First Hand of En'Kara, 10,174 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 174 Contasta Ar
+1711011995000	zone:America/Toronto	4 Ahn  10 Ehn  25 Ihn	Third Day of the First Hand of En'Kara, 10,174 Contasta Ar	Troisième jour de la Première Main d'En'Kara, 10 174 Contasta Ar
+1711011995000	sun:-73.56	3 Ahn  16 Ehn  22 Ihn	Third Day of the First Hand of En'Kara, 10,174 Contasta Ar	Troisième jour de la Première Main d'En'Kara, 10 174 Contasta Ar
+1711011995000	sun:151.2	15 Ahn  35 Ehn  60 Ihn	Second Day of the First Hand of En'Kara, 10,174 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 174 Contasta Ar
+1742353297000	utc	2 Ahn  20 Ehn  71 Ihn	Fifth Day of the Waiting Hand, 10,174 Contasta Ar	Cinquième jour de la Main d'Attente, 10 174 Contasta Ar
+1742353297000	zone:Asia/Tokyo	10 Ahn  00 Ehn  71 Ihn	Fifth Day of the Waiting Hand, 10,174 Contasta Ar	Cinquième jour de la Main d'Attente, 10 174 Contasta Ar
+1742353297000	zone:America/Toronto	19 Ahn  07 Ehn  45 Ihn	Fifth Day of the Waiting Hand, 10,174 Contasta Ar	Cinquième jour de la Main d'Attente, 10 174 Contasta Ar
+1742353297000	sun:-73.56	18 Ahn  13 Ehn  09 Ihn	Fifth Day of the Waiting Hand, 10,174 Contasta Ar	Cinquième jour de la Main d'Attente, 10 174 Contasta Ar
+1742353297000	sun:151.2	10 Ahn  32 Ehn  46 Ihn	Fifth Day of the Waiting Hand, 10,174 Contasta Ar	Cinquième jour de la Main d'Attente, 10 174 Contasta Ar
+1742414497000	utc	16 Ahn  27 Ehn  45 Ihn	Fifth Day of the Waiting Hand, 10,174 Contasta Ar	Cinquième jour de la Main d'Attente, 10 174 Contasta Ar
+1742414497000	zone:Asia/Tokyo	4 Ahn  07 Ehn  45 Ihn	First Day of the First Hand of En'Kara, 10,175 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 175 Contasta Ar
+1742414497000	zone:America/Toronto	13 Ahn  14 Ehn  18 Ihn	Sixth Day of the Waiting Hand, 10,174 Contasta Ar	Sixième jour de la Main d'Attente, 10 174 Contasta Ar
+1742414497000	sun:-73.56	12 Ahn  19 Ehn  71 Ihn	Sixth Day of the Waiting Hand, 10,174 Contasta Ar	Sixième jour de la Main d'Attente, 10 174 Contasta Ar
+1742414497000	sun:151.2	4 Ahn  39 Ehn  29 Ihn	First Day of the First Hand of En'Kara, 10,175 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 175 Contasta Ar
+1742461297000	utc	7 Ahn  20 Ehn  71 Ihn	First Day of the First Hand of En'Kara, 10,175 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 175 Contasta Ar
+1742461297000	zone:Asia/Tokyo	15 Ahn  00 Ehn  71 Ihn	First Day of the First Hand of En'Kara, 10,175 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 175 Contasta Ar
+1742461297000	zone:America/Toronto	4 Ahn  07 Ehn  45 Ihn	First Day of the First Hand of En'Kara, 10,175 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 175 Contasta Ar
+1742461297000	sun:-73.56	3 Ahn  13 Ehn  25 Ihn	First Day of the First Hand of En'Kara, 10,175 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 175 Contasta Ar
+1742461297000	sun:151.2	15 Ahn  32 Ehn  63 Ihn	First Day of the First Hand of En'Kara, 10,175 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 175 Contasta Ar
+1742508097000	utc	18 Ahn  14 Ehn  18 Ihn	First Day of the First Hand of En'Kara, 10,175 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 175 Contasta Ar
+1742508097000	zone:Asia/Tokyo	5 Ahn  34 Ehn  18 Ihn	Second Day of the First Hand of En'Kara, 10,175 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 175 Contasta Ar
+1742508097000	zone:America/Toronto	15 Ahn  00 Ehn  71 Ihn	First Day of the First Hand of En'Kara, 10,175 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 175 Contasta Ar
+1742508097000	sun:-73.56	14 Ahn  06 Ehn  59 Ihn	First Day of the First Hand of En'Kara, 10,175 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 175 Contasta Ar
+1742508097000	sun:151.2	6 Ahn  26 Ehn  16 Ihn	Second Day of the First Hand of En'Kara, 10,175 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 175 Contasta Ar
+1742569297000	utc	12 Ahn  20 Ehn  71 Ihn	Second Day of the First Hand of En'Kara, 10,175 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 175 Contasta Ar
+1742569297000	zone:Asia/Tokyo	20 Ahn  00 Ehn  71 Ihn	Third Day of the First Hand of En'Kara, 10,175 Contasta Ar	Troisième jour de la Première Main d'En'Kara, 10 175 Contasta Ar
+1742569297000	zone:America/Toronto	9 Ahn  07 Ehn  45 Ihn	Second Day of the First Hand of En'Kara, 10,175 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 175 Contasta Ar
+1742569297000	sun:-73.56	8 Ahn  13 Ehn  42 Ihn	Second Day of the First Hand of En'Kara, 10,175 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 175 Contasta Ar
+1742569297000	sun:151.2	20 Ahn  32 Ehn  79 Ihn	Third Day of the First Hand of En'Kara, 10,175 Contasta Ar	Troisième jour de la Première Main d'En'Kara, 10 175 Contasta Ar
+1773909936000	utc	7 Ahn  12 Ehn  00 Ihn	Fifth Day of the Waiting Hand, 10,175 Contasta Ar	Cinquième jour de la Main d'Attente, 10 175 Contasta Ar
+1773909936000	zone:Asia/Tokyo	14 Ahn  32 Ehn  00 Ihn	Fifth Day of the Waiting Hand, 10,175 Contasta Ar	Cinquième jour de la Main d'Attente, 10 175 Contasta Ar
+1773909936000	zone:America/Toronto	3 Ahn  38 Ehn  53 Ihn	Fifth Day of the Waiting Hand, 10,175 Contasta Ar	Cinquième jour de la Main d'Attente, 10 175 Contasta Ar
+1773909936000	sun:-73.56	3 Ahn  04 Ehn  17 Ihn	Fifth Day of the Waiting Hand, 10,175 Contasta Ar	Cinquième jour de la Main d'Attente, 10 175 Contasta Ar
+1773909936000	sun:151.2	15 Ahn  23 Ehn  54 Ihn	Fifth Day of the Waiting Hand, 10,175 Contasta Ar	Cinquième jour de la Main d'Attente, 10 175 Contasta Ar
+1773971136000	utc	1 Ahn  18 Ehn  53 Ihn	First Day of the First Hand of En'Kara, 10,176 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 176 Contasta Ar
+1773971136000	zone:Asia/Tokyo	8 Ahn  38 Ehn  53 Ihn	First Day of the First Hand of En'Kara, 10,176 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 176 Contasta Ar
+1773971136000	zone:America/Toronto	18 Ahn  05 Ehn  26 Ihn	Fifth Day of the Waiting Hand, 10,175 Contasta Ar	Cinquième jour de la Main d'Attente, 10 175 Contasta Ar
+1773971136000	sun:-73.56	17 Ahn  11 Ehn  00 Ihn	Fifth Day of the Waiting Hand, 10,175 Contasta Ar	Cinquième jour de la Main d'Attente, 10 175 Contasta Ar
+1773971136000	sun:151.2	9 Ahn  30 Ehn  37 Ihn	Sixth Day of the Waiting Hand, 10,175 Contasta Ar	Sixième jour de la Main d'Attente, 10 175 Contasta Ar
+1774017936000	utc	12 Ahn  12 Ehn  00 Ihn	First Day of the First Hand of En'Kara, 10,176 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 176 Contasta Ar
+1774017936000	zone:Asia/Tokyo	19 Ahn  32 Ehn  00 Ihn	First Day of the First Hand of En'Kara, 10,176 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 176 Contasta Ar
+1774017936000	zone:America/Toronto	8 Ahn  38 Ehn  53 Ihn	First Day of the First Hand of En'Kara, 10,176 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 176 Contasta Ar
+1774017936000	sun:-73.56	8 Ahn  04 Ehn  33 Ihn	First Day of the First Hand of En'Kara, 10,176 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 176 Contasta Ar
+1774017936000	sun:151.2	20 Ahn  23 Ehn  71 Ihn	First Day of the First Hand of En'Kara, 10,176 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 176 Contasta Ar
+1774064736000	utc	3 Ahn  05 Ehn  26 Ihn	Second Day of the First Hand of En'Kara, 10,176 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 176 Contasta Ar
+1774064736000	zone:Asia/Tokyo	10 Ahn  25 Ehn  26 Ihn	Second Day of the First Hand of En'Kara, 10,176 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 176 Contasta Ar
+1774064736000	zone:America/Toronto	19 Ahn  32 Ehn  00 Ihn	First Day of the First Hand of En'Kara, 10,176 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 176 Contasta Ar
+1774064736000	sun:-73.56	18 Ahn  37 Ehn  67 Ihn	First Day of the First Hand of En'Kara, 10,176 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 176 Contasta Ar
+1774064736000	sun:151.2	11 Ahn  17 Ehn  24 Ihn	First Day of the First Hand of En'Kara, 10,176 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 176 Contasta Ar
+1774125936000	utc	17 Ahn  12 Ehn  00 Ihn	Second Day of the First Hand of En'Kara, 10,176 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 176 Contasta Ar
+1774125936000	zone:Asia/Tokyo	4 Ahn  32 Ehn  00 Ihn	Third Day of the First Hand of En'Kara, 10,176 Contasta Ar	Troisième jour de la Première Main d'En'Kara, 10 176 Contasta Ar
+1774125936000	zone:America/Toronto	13 Ahn  38 Ehn  53 Ihn	Second Day of the First Hand of En'Kara, 10,176 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 176 Contasta Ar
+1774125936000	sun:-73.56	13 Ahn  04 Ehn  50 Ihn	Second Day of the First Hand of En'Kara, 10,176 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 176 Contasta Ar
+1774125936000	sun:151.2	5 Ahn  24 Ehn  07 Ihn	Second Day of the First Hand of En'Kara, 10,176 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 176 Contasta Ar
+1805466295000	utc	12 Ahn  00 Ehn  40 Ihn	Fifth Day of the Waiting Hand, 10,176 Contasta Ar	Cinquième jour de la Main d'Attente, 10 176 Contasta Ar
+1805466295000	zone:Asia/Tokyo	19 Ahn  20 Ehn  40 Ihn	Fifth Day of the Waiting Hand, 10,176 Contasta Ar	Cinquième jour de la Main d'Attente, 10 176 Contasta Ar
+1805466295000	zone:America/Toronto	8 Ahn  27 Ehn  14 Ihn	Fifth Day of the Waiting Hand, 10,176 Contasta Ar	Cinquième jour de la Main d'Attente, 10 176 Contasta Ar
+1805466295000	sun:-73.56	7 Ahn  32 Ehn  58 Ihn	Fifth Day of the Waiting Hand, 10,176 Contasta Ar	Cinquième jour de la Main d'Attente, 10 176 Contasta Ar
+1805466295000	sun:151.2	20 Ahn  12 Ehn  15 Ihn	Fifth Day of the Waiting Hand, 10,176 Contasta Ar	Cinquième jour de la Main d'Attente, 10 176 Contasta Ar
+1805527495000	utc	6 Ahn  07 Ehn  14 Ihn	First Day of the First Hand of En'Kara, 10,177 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 177 Contasta Ar
+1805527495000	zone:Asia/Tokyo	13 Ahn  27 Ehn  14 Ihn	Sixth Day of the Waiting Hand, 10,176 Contasta Ar	Sixième jour de la Main d'Attente, 10 176 Contasta Ar
+1805527495000	zone:America/Toronto	2 Ahn  33 Ehn  67 Ihn	First Day of the First Hand of En'Kara, 10,177 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 177 Contasta Ar
+1805527495000	sun:-73.56	1 Ahn  39 Ehn  40 Ihn	First Day of the First Hand of En'Kara, 10,177 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 177 Contasta Ar
+1805527495000	sun:151.2	14 Ahn  18 Ehn  78 Ihn	Fifth Day of the Waiting Hand, 10,176 Contasta Ar	Cinquième jour de la Main d'Attente, 10 176 Contasta Ar
+1805574295000	utc	17 Ahn  00 Ehn  40 Ihn	First Day of the First Hand of En'Kara, 10,177 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 177 Contasta Ar
+1805574295000	zone:Asia/Tokyo	4 Ahn  20 Ehn  40 Ihn	First Day of the First Hand of En'Kara, 10,177 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 177 Contasta Ar
+1805574295000	zone:America/Toronto	13 Ahn  27 Ehn  14 Ihn	First Day of the First Hand of En'Kara, 10,177 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 177 Contasta Ar
+1805574295000	sun:-73.56	12 Ahn  32 Ehn  74 Ihn	First Day of the First Hand of En'Kara, 10,177 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 177 Contasta Ar
+1805574295000	sun:151.2	5 Ahn  12 Ehn  31 Ihn	First Day of the First Hand of En'Kara, 10,177 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 177 Contasta Ar
+1805621095000	utc	7 Ahn  33 Ehn  67 Ihn	Second Day of the First Hand of En'Kara, 10,177 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 177 Contasta Ar
+1805621095000	zone:Asia/Tokyo	15 Ahn  13 Ehn  67 Ihn	First Day of the First Hand of En'Kara, 10,177 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 177 Contasta Ar
+1805621095000	zone:America/Toronto	4 Ahn  20 Ehn  40 Ihn	Second Day of the First Hand of En'Kara, 10,177 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 177 Contasta Ar
+1805621095000	sun:-73.56	3 Ahn  26 Ehn  28 Ihn	Second Day of the First Hand of En'Kara, 10,177 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 177 Contasta Ar
+1805621095000	sun:151.2	16 Ahn  05 Ehn  65 Ihn	First Day of the First Hand of En'Kara, 10,177 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 177 Contasta Ar
+1805682295000	utc	2 Ahn  00 Ehn  40 Ihn	Third Day of the First Hand of En'Kara, 10,177 Contasta Ar	Troisième jour de la Première Main d'En'Kara, 10 177 Contasta Ar
+1805682295000	zone:Asia/Tokyo	9 Ahn  20 Ehn  40 Ihn	Second Day of the First Hand of En'Kara, 10,177 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 177 Contasta Ar
+1805682295000	zone:America/Toronto	18 Ahn  27 Ehn  14 Ihn	Second Day of the First Hand of En'Kara, 10,177 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 177 Contasta Ar
+1805682295000	sun:-73.56	17 Ahn  33 Ehn  11 Ihn	Second Day of the First Hand of En'Kara, 10,177 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 177 Contasta Ar
+1805682295000	sun:151.2	10 Ahn  12 Ehn  48 Ihn	Second Day of the First Hand of En'Kara, 10,177 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 177 Contasta Ar
+1837023429000	utc	16 Ahn  36 Ehn  15 Ihn	Fifth Day of the Waiting Hand, 10,177 Contasta Ar	Cinquième jour de la Main d'Attente, 10 177 Contasta Ar
+1837023429000	zone:Asia/Tokyo	4 Ahn  16 Ehn  15 Ihn	Fifth Day of the Waiting Hand, 10,177 Contasta Ar	Cinquième jour de la Main d'Attente, 10 177 Contasta Ar
+1837023429000	zone:America/Toronto	13 Ahn  22 Ehn  68 Ihn	Fifth Day of the Waiting Hand, 10,177 Contasta Ar	Cinquième jour de la Main d'Attente, 10 177 Contasta Ar
+1837023429000	sun:-73.56	12 Ahn  28 Ehn  33 Ihn	Fifth Day of the Waiting Hand, 10,177 Contasta Ar	Cinquième jour de la Main d'Attente, 10 177 Contasta Ar
+1837023429000	sun:151.2	5 Ahn  07 Ehn  70 Ihn	Fifth Day of the Waiting Hand, 10,177 Contasta Ar	Cinquième jour de la Main d'Attente, 10 177 Contasta Ar
+1837084629000	utc	11 Ahn  02 Ehn  68 Ihn	Sixth Day of the Waiting Hand, 10,177 Contasta Ar	Sixième jour de la Main d'Attente, 10 177 Contasta Ar
+1837084629000	zone:Asia/Tokyo	18 Ahn  22 Ehn  68 Ihn	Fifth Day of the Waiting Hand, 10,177 Contasta Ar	Cinquième jour de la Main d'Attente, 10 177 Contasta Ar
+1837084629000	zone:America/Toronto	7 Ahn  29 Ehn  42 Ihn	First Day of the First Hand of En'Kara, 10,178 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 178 Contasta Ar
+1837084629000	sun:-73.56	6 Ahn  35 Ehn  15 Ihn	First Day of the First Hand of En'Kara, 10,178 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 178 Contasta Ar
+1837084629000	sun:151.2	19 Ahn  14 Ehn  52 Ihn	Fifth Day of the Waiting Hand, 10,177 Contasta Ar	Cinquième jour de la Main d'Attente, 10 177 Contasta Ar
+1837131429000	utc	1 Ahn  36 Ehn  15 Ihn	First Day of the First Hand of En'Kara, 10,178 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 178 Contasta Ar
+1837131429000	zone:Asia/Tokyo	9 Ahn  16 Ehn  15 Ihn	First Day of the First Hand of En'Kara, 10,178 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 178 Contasta Ar
+1837131429000	zone:America/Toronto	18 Ahn  22 Ehn  68 Ihn	First Day of the First Hand of En'Kara, 10,178 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 178 Contasta Ar
+1837131429000	sun:-73.56	17 Ahn  28 Ehn  49 Ihn	First Day of the First Hand of En'Kara, 10,178 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 178 Contasta Ar
+1837131429000	sun:151.2	10 Ahn  08 Ehn  06 Ihn	First Day of the First Hand of En'Kara, 10,178 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 178 Contasta Ar
+1837178229000	utc	12 Ahn  29 Ehn  42 Ihn	First Day of the First Hand of En'Kara, 10,178 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 178 Contasta Ar
+1837178229000	zone:Asia/Tokyo	20 Ahn  09 Ehn  42 Ihn	Second Day of the First Hand of En'Kara, 10,178 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 178 Contasta Ar
+1837178229000	zone:America/Toronto	9 Ahn  16 Ehn  15 Ihn	Second Day of the First Hand of En'Kara, 10,178 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 178 Contasta Ar
+1837178229000	sun:-73.56	8 Ahn  22 Ehn  03 Ihn	Second Day of the First Hand of En'Kara, 10,178 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 178 Contasta Ar
+1837178229000	sun:151.2	1 Ahn  01 Ehn  40 Ihn	Second Day of the First Hand of En'Kara, 10,178 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 178 Contasta Ar
+1837239429000	utc	6 Ahn  36 Ehn  15 Ihn	Second Day of the First Hand of En'Kara, 10,178 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 178 Contasta Ar
+1837239429000	zone:Asia/Tokyo	14 Ahn  16 Ehn  15 Ihn	Second Day of the First Hand of En'Kara, 10,178 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 178 Contasta Ar
+1837239429000	zone:America/Toronto	3 Ahn  22 Ehn  68 Ihn	Third Day of the First Hand of En'Kara, 10,178 Contasta Ar	Troisième jour de la Première Main d'En'Kara, 10 178 Contasta Ar
+1837239429000	sun:-73.56	2 Ahn  28 Ehn  65 Ihn	Third Day of the First Hand of En'Kara, 10,178 Contasta Ar	Troisième jour de la Première Main d'En'Kara, 10 178 Contasta Ar
+1837239429000	sun:151.2	15 Ahn  08 Ehn  23 Ihn	Second Day of the First Hand of En'Kara, 10,178 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 178 Contasta Ar
+1868580103000	utc	1 Ahn  27 Ehn  49 Ihn	Fifth Day of the Waiting Hand, 10,178 Contasta Ar	Cinquième jour de la Main d'Attente, 10 178 Contasta Ar
+1868580103000	zone:Asia/Tokyo	9 Ahn  07 Ehn  49 Ihn	Fifth Day of the Waiting Hand, 10,178 Contasta Ar	Cinquième jour de la Main d'Attente, 10 178 Contasta Ar
+1868580103000	zone:America/Toronto	18 Ahn  14 Ehn  22 Ihn	Fifth Day of the Waiting Hand, 10,178 Contasta Ar	Cinquième jour de la Main d'Attente, 10 178 Contasta Ar
+1868580103000	sun:-73.56	17 Ahn  19 Ehn  67 Ihn	Fifth Day of the Waiting Hand, 10,178 Contasta Ar	Cinquième jour de la Main d'Attente, 10 178 Contasta Ar
+1868580103000	sun:151.2	9 Ahn  39 Ehn  24 Ihn	Fifth Day of the Waiting Hand, 10,178 Contasta Ar	Cinquième jour de la Main d'Attente, 10 178 Contasta Ar
+1868641303000	utc	15 Ahn  34 Ehn  22 Ihn	Fifth Day of the Waiting Hand, 10,178 Contasta Ar	Cinquième jour de la Main d'Attente, 10 178 Contasta Ar
+1868641303000	zone:Asia/Tokyo	3 Ahn  14 Ehn  22 Ihn	First Day of the First Hand of En'Kara, 10,179 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 179 Contasta Ar
+1868641303000	zone:America/Toronto	12 Ahn  20 Ehn  76 Ihn	Sixth Day of the Waiting Hand, 10,178 Contasta Ar	Sixième jour de la Main d'Attente, 10 178 Contasta Ar
+1868641303000	sun:-73.56	11 Ahn  26 Ehn  49 Ihn	Sixth Day of the Waiting Hand, 10,178 Contasta Ar	Sixième jour de la Main d'Attente, 10 178 Contasta Ar
+1868641303000	sun:151.2	4 Ahn  06 Ehn  07 Ihn	First Day of the First Hand of En'Kara, 10,179 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 179 Contasta Ar
+1868688103000	utc	6 Ahn  27 Ehn  49 Ihn	First Day of the First Hand of En'Kara, 10,179 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 179 Contasta Ar
+1868688103000	zone:Asia/Tokyo	14 Ahn  07 Ehn  49 Ihn	First Day of the First Hand of En'Kara, 10,179 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 179 Contasta Ar
+1868688103000	zone:America/Toronto	3 Ahn  14 Ehn  22 Ihn	First Day of the First Hand of En'Kara, 10,179 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 179 Contasta Ar
+1868688103000	sun:-73.56	2 Ahn  20 Ehn  03 Ihn	First Day of the First Hand of En'Kara, 10,179 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 179 Contasta Ar
+1868688103000	sun:151.2	14 Ahn  39 Ehn  40 Ihn	First Day of the First Hand of En'Kara, 10,179 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 179 Contasta Ar
+1868734903000	utc	17 Ahn  20 Ehn  76 Ihn	First Day of the First Hand of En'Kara, 10,179 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 179 Contasta Ar
+1868734903000	zone:Asia/Tokyo	5 Ahn  00 Ehn  76 Ihn	Second Day of the First Hand of En'Kara, 10,179 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 179 Contasta Ar
+1868734903000	zone:America/Toronto	14 Ahn  07 Ehn  49 Ihn	First Day of the First Hand of En'Kara, 10,179 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 179 Contasta Ar
+1868734903000	sun:-73.56	13 Ahn  13 Ehn  37 Ihn	First Day of the First Hand of En'Kara, 10,179 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 179 Contasta Ar
+1868734903000	sun:151.2	5 Ahn  32 Ehn  74 Ihn	Second Day of the First Hand of En'Kara, 10,179 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 179 Contasta Ar
+1868796103000	utc	11 Ahn  27 Ehn  49 Ihn	Second Day of the First Hand of En'Kara, 10,179 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 179 Contasta Ar
+1868796103000	zone:Asia/Tokyo	19 Ahn  07 Ehn  49 Ihn	Second Day of the First Hand of En'Kara, 10,179 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 179 Contasta Ar
+1868796103000	zone:America/Toronto	8 Ahn  14 Ehn  22 Ihn	Second Day of the First Hand of En'Kara, 10,179 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 179 Contasta Ar
+1868796103000	sun:-73.56	7 Ahn  20 Ehn  19 Ihn	Second Day of the First Hand of En'Kara, 10,179 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 179 Contasta Ar
+1868796103000	sun:151.2	19 Ahn  39 Ehn  57 Ihn	Second Day of the First Hand of En'Kara, 10,179 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 179 Contasta Ar
+1900137115000	utc	6 Ahn  22 Ehn  14 Ihn	Fifth Day of the Waiting Hand, 10,179 Contasta Ar	Cinquième jour de la Main d'Attente, 10 179 Contasta Ar
+1900137115000	zone:Asia/Tokyo	14 Ahn  02 Ehn  14 Ihn	Fifth Day of the Waiting Hand, 10,179 Contasta Ar	Cinquième jour de la Main d'Attente, 10 179 Contasta Ar
+1900137115000	zone:America/Toronto	3 Ahn  08 Ehn  67 Ihn	Fifth Day of the Waiting Hand, 10,179 Contasta Ar	Cinquième jour de la Main d'Attente, 10 179 Contasta Ar
+1900137115000	sun:-73.56	2 Ahn  14 Ehn  31 Ihn	Fifth Day of the Waiting Hand, 10,179 Contasta Ar	Cinquième jour de la Main d'Attente, 10 179 Contasta Ar
+1900137115000	sun:151.2	14 Ahn  33 Ehn  68 Ihn	Fifth Day of the Waiting Hand, 10,179 Contasta Ar	Cinquième jour de la Main d'Attente, 10 179 Contasta Ar
+1900198315000	utc	20 Ahn  28 Ehn  67 Ihn	First Day of the First Hand of En'Kara, 10,180 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 180 Contasta Ar
+1900198315000	zone:Asia/Tokyo	8 Ahn  08 Ehn  67 Ihn	First Day of the First Hand of En'Kara, 10,180 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 180 Contasta Ar
+1900198315000	zone:America/Toronto	17 Ahn  15 Ehn  40 Ihn	Fifth Day of the Waiting Hand, 10,179 Contasta Ar	Cinquième jour de la Main d'Attente, 10 179 Contasta Ar
+1900198315000	sun:-73.56	16 Ahn  21 Ehn  14 Ihn	Fifth Day of the Waiting Hand, 10,179 Contasta Ar	Cinquième jour de la Main d'Attente, 10 179 Contasta Ar
+1900198315000	sun:151.2	9 Ahn  00 Ehn  51 Ihn	First Day of the First Hand of En'Kara, 10,180 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 180 Contasta Ar
+1900245115000	utc	11 Ahn  22 Ehn  14 Ihn	First Day of the First Hand of En'Kara, 10,180 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 180 Contasta Ar
+1900245115000	zone:Asia/Tokyo	19 Ahn  02 Ehn  14 Ihn	First Day of the First Hand of En'Kara, 10,180 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 180 Contasta Ar
+1900245115000	zone:America/Toronto	8 Ahn  08 Ehn  67 Ihn	First Day of the First Hand of En'Kara, 10,180 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 180 Contasta Ar
+1900245115000	sun:-73.56	7 Ahn  14 Ehn  47 Ihn	First Day of the First Hand of En'Kara, 10,180 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 180 Contasta Ar
+1900245115000	sun:151.2	19 Ahn  34 Ehn  05 Ihn	First Day of the First Hand of En'Kara, 10,180 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 180 Contasta Ar
+1900291915000	utc	2 Ahn  15 Ehn  40 Ihn	Second Day of the First Hand of En'Kara, 10,180 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 180 Contasta Ar
+1900291915000	zone:Asia/Tokyo	9 Ahn  35 Ehn  40 Ihn	Second Day of the First Hand of En'Kara, 10,180 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 180 Contasta Ar
+1900291915000	zone:America/Toronto	19 Ahn  02 Ehn  14 Ihn	First Day of the First Hand of En'Kara, 10,180 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 180 Contasta Ar
+1900291915000	sun:-73.56	18 Ahn  08 Ehn  01 Ihn	First Day of the First Hand of En'Kara, 10,180 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 180 Contasta Ar
+1900291915000	sun:151.2	10 Ahn  27 Ehn  39 Ihn	Second Day of the First Hand of En'Kara, 10,180 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 180 Contasta Ar
+1900353115000	utc	16 Ahn  22 Ehn  14 Ihn	Second Day of the First Hand of En'Kara, 10,180 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 180 Contasta Ar
+1900353115000	zone:Asia/Tokyo	4 Ahn  02 Ehn  14 Ihn	Third Day of the First Hand of En'Kara, 10,180 Contasta Ar	Troisième jour de la Première Main d'En'Kara, 10 180 Contasta Ar
+1900353115000	zone:America/Toronto	13 Ahn  08 Ehn  67 Ihn	Second Day of the First Hand of En'Kara, 10,180 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 180 Contasta Ar
+1900353115000	sun:-73.56	12 Ahn  14 Ehn  64 Ihn	Second Day of the First Hand of En'Kara, 10,180 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 180 Contasta Ar
+1900353115000	sun:151.2	4 Ahn  34 Ehn  21 Ihn	Third Day of the First Hand of En'Kara, 10,180 Contasta Ar	Troisième jour de la Première Main d'En'Kara, 10 180 Contasta Ar
+1931694068000	utc	11 Ahn  16 Ehn  14 Ihn	Fifth Day of the Waiting Hand, 10,180 Contasta Ar	Cinquième jour de la Main d'Attente, 10 180 Contasta Ar
+1931694068000	zone:Asia/Tokyo	18 Ahn  36 Ehn  14 Ihn	Fifth Day of the Waiting Hand, 10,180 Contasta Ar	Cinquième jour de la Main d'Attente, 10 180 Contasta Ar
+1931694068000	zone:America/Toronto	8 Ahn  02 Ehn  68 Ihn	Fifth Day of the Waiting Hand, 10,180 Contasta Ar	Cinquième jour de la Main d'Attente, 10 180 Contasta Ar
+1931694068000	sun:-73.56	7 Ahn  08 Ehn  32 Ihn	Fifth Day of the Waiting Hand, 10,180 Contasta Ar	Cinquième jour de la Main d'Attente, 10 180 Contasta Ar
+1931694068000	sun:151.2	19 Ahn  27 Ehn  69 Ihn	Fifth Day of the Waiting Hand, 10,180 Contasta Ar	Cinquième jour de la Main d'Attente, 10 180 Contasta Ar
+1931755268000	utc	5 Ahn  22 Ehn  68 Ihn	First Day of the First Hand of En'Kara, 10,181 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 181 Contasta Ar
+1931755268000	zone:Asia/Tokyo	13 Ahn  02 Ehn  68 Ihn	Sixth Day of the Waiting Hand, 10,180 Contasta Ar	Sixième jour de la Main d'Attente, 10 180 Contasta Ar
+1931755268000	zone:America/Toronto	2 Ahn  09 Ehn  41 Ihn	First Day of the First Hand of En'Kara, 10,181 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 181 Contasta Ar
+1931755268000	sun:-73.56	1 Ahn  15 Ehn  14 Ihn	First Day of the First Hand of En'Kara, 10,181 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 181 Contasta Ar
+1931755268000	sun:151.2	13 Ahn  34 Ehn  52 Ihn	Sixth Day of the Waiting Hand, 10,180 Contasta Ar	Sixième jour de la Main d'Attente, 10 180 Contasta Ar
+1931802068000	utc	16 Ahn  16 Ehn  14 Ihn	First Day of the First Hand of En'Kara, 10,181 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 181 Contasta Ar
+1931802068000	zone:Asia/Tokyo	3 Ahn  36 Ehn  14 Ihn	First Day of the First Hand of En'Kara, 10,181 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 181 Contasta Ar
+1931802068000	zone:America/Toronto	13 Ahn  02 Ehn  68 Ihn	First Day of the First Hand of En'Kara, 10,181 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 181 Contasta Ar
+1931802068000	sun:-73.56	12 Ahn  08 Ehn  48 Ihn	First Day of the First Hand of En'Kara, 10,181 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 181 Contasta Ar
+1931802068000	sun:151.2	4 Ahn  28 Ehn  06 Ihn	First Day of the First Hand of En'Kara, 10,181 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 181 Contasta Ar
+1931848868000	utc	7 Ahn  09 Ehn  41 Ihn	Second Day of the First Hand of En'Kara, 10,181 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 181 Contasta Ar
+1931848868000	zone:Asia/Tokyo	14 Ahn  29 Ehn  41 Ihn	First Day of the First Hand of En'Kara, 10,181 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 181 Contasta Ar
+1931848868000	zone:America/Toronto	3 Ahn  36 Ehn  14 Ihn	Second Day of the First Hand of En'Kara, 10,181 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 181 Contasta Ar
+1931848868000	sun:-73.56	3 Ahn  02 Ehn  02 Ihn	Second Day of the First Hand of En'Kara, 10,181 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 181 Contasta Ar
+1931848868000	sun:151.2	15 Ahn  21 Ehn  39 Ihn	First Day of the First Hand of En'Kara, 10,181 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 181 Contasta Ar
+1931910068000	utc	1 Ahn  16 Ehn  14 Ihn	Third Day of the First Hand of En'Kara, 10,181 Contasta Ar	Troisième jour de la Première Main d'En'Kara, 10 181 Contasta Ar
+1931910068000	zone:Asia/Tokyo	8 Ahn  36 Ehn  14 Ihn	Second Day of the First Hand of En'Kara, 10,181 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 181 Contasta Ar
+1931910068000	zone:America/Toronto	18 Ahn  02 Ehn  68 Ihn	Second Day of the First Hand of En'Kara, 10,181 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 181 Contasta Ar
+1931910068000	sun:-73.56	17 Ahn  08 Ehn  65 Ihn	Second Day of the First Hand of En'Kara, 10,181 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 181 Contasta Ar
+1931910068000	sun:151.2	9 Ahn  28 Ehn  22 Ihn	Second Day of the First Hand of En'Kara, 10,181 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 181 Contasta Ar
+1963250534000	utc	16 Ahn  05 Ehn  54 Ihn	Fifth Day of the Waiting Hand, 10,181 Contasta Ar	Cinquième jour de la Main d'Attente, 10 181 Contasta Ar
+1963250534000	zone:Asia/Tokyo	3 Ahn  25 Ehn  54 Ihn	Fifth Day of the Waiting Hand, 10,181 Contasta Ar	Cinquième jour de la Main d'Attente, 10 181 Contasta Ar
+1963250534000	zone:America/Toronto	12 Ahn  32 Ehn  28 Ihn	Fifth Day of the Waiting Hand, 10,181 Contasta Ar	Cinquième jour de la Main d'Attente, 10 181 Contasta Ar
+1963250534000	sun:-73.56	11 Ahn  37 Ehn  72 Ihn	Fifth Day of the Waiting Hand, 10,181 Contasta Ar	Cinquième jour de la Main d'Attente, 10 181 Contasta Ar
+1963250534000	sun:151.2	4 Ahn  17 Ehn  29 Ihn	Fifth Day of the Waiting Hand, 10,181 Contasta Ar	Cinquième jour de la Main d'Attente, 10 181 Contasta Ar
+1963311734000	utc	10 Ahn  12 Ehn  28 Ihn	Sixth Day of the Waiting Hand, 10,181 Contasta Ar	Sixième jour de la Main d'Attente, 10 181 Contasta Ar
+1963311734000	zone:Asia/Tokyo	17 Ahn  32 Ehn  28 Ihn	Fifth Day of the Waiting Hand, 10,181 Contasta Ar	Cinquième jour de la Main d'Attente, 10 181 Contasta Ar
+1963311734000	zone:America/Toronto	6 Ahn  39 Ehn  01 Ihn	First Day of the First Hand of En'Kara, 10,182 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 182 Contasta Ar
+1963311734000	sun:-73.56	6 Ahn  04 Ehn  54 Ihn	First Day of the First Hand of En'Kara, 10,182 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 182 Contasta Ar
+1963311734000	sun:151.2	18 Ahn  24 Ehn  12 Ihn	Fifth Day of the Waiting Hand, 10,181 Contasta Ar	Cinquième jour de la Main d'Attente, 10 181 Contasta Ar
+1963358534000	utc	1 Ahn  05 Ehn  54 Ihn	First Day of the First Hand of En'Kara, 10,182 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 182 Contasta Ar
+1963358534000	zone:Asia/Tokyo	8 Ahn  25 Ehn  54 Ihn	First Day of the First Hand of En'Kara, 10,182 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 182 Contasta Ar
+1963358534000	zone:America/Toronto	17 Ahn  32 Ehn  28 Ihn	First Day of the First Hand of En'Kara, 10,182 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 182 Contasta Ar
+1963358534000	sun:-73.56	16 Ahn  38 Ehn  08 Ihn	First Day of the First Hand of En'Kara, 10,182 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 182 Contasta Ar
+1963358534000	sun:151.2	9 Ahn  17 Ehn  46 Ihn	First Day of the First Hand of En'Kara, 10,182 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 182 Contasta Ar
+1963405334000	utc	11 Ahn  39 Ehn  01 Ihn	First Day of the First Hand of En'Kara, 10,182 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 182 Contasta Ar
+1963405334000	zone:Asia/Tokyo	19 Ahn  19 Ehn  01 Ihn	First Day of the First Hand of En'Kara, 10,182 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 182 Contasta Ar
+1963405334000	zone:America/Toronto	8 Ahn  25 Ehn  54 Ihn	Second Day of the First Hand of En'Kara, 10,182 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 182 Contasta Ar
+1963405334000	sun:-73.56	7 Ahn  31 Ehn  42 Ihn	Second Day of the First Hand of En'Kara, 10,182 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 182 Contasta Ar
+1963405334000	sun:151.2	20 Ahn  10 Ehn  79 Ihn	Second Day of the First Hand of En'Kara, 10,182 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 182 Contasta Ar
+1963466534000	utc	6 Ahn  05 Ehn  54 Ihn	Second Day of the First Hand of En'Kara, 10,182 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 182 Contasta Ar
+1963466534000	zone:Asia/Tokyo	13 Ahn  25 Ehn  54 Ihn	Second Day of the First Hand of En'Kara, 10,182 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 182 Contasta Ar
+1963466534000	zone:America/Toronto	2 Ahn  32 Ehn  28 Ihn	Third Day of the First Hand of En'Kara, 10,182 Contasta Ar	Troisième jour de la Première Main d'En'Kara, 10 182 Contasta Ar
+1963466534000	sun:-73.56	1 Ahn  38 Ehn  25 Ihn	Third Day of the First Hand of En'Kara, 10,182 Contasta Ar	Troisième jour de la Première Main d'En'Kara, 10 182 Contasta Ar
+1963466534000	sun:151.2	14 Ahn  17 Ehn  62 Ihn	Second Day of the First Hand of En'Kara, 10,182 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 182 Contasta Ar
+1994808184000	utc	1 Ahn  06 Ehn  11 Ihn	Fifth Day of the Waiting Hand, 10,182 Contasta Ar	Cinquième jour de la Main d'Attente, 10 182 Contasta Ar
+1994808184000	zone:Asia/Tokyo	8 Ahn  26 Ehn  11 Ihn	Fifth Day of the Waiting Hand, 10,182 Contasta Ar	Cinquième jour de la Main d'Attente, 10 182 Contasta Ar
+1994808184000	zone:America/Toronto	17 Ahn  32 Ehn  65 Ihn	Fifth Day of the Waiting Hand, 10,182 Contasta Ar	Cinquième jour de la Main d'Attente, 10 182 Contasta Ar
+1994808184000	sun:-73.56	16 Ahn  38 Ehn  29 Ihn	Fifth Day of the Waiting Hand, 10,182 Contasta Ar	Cinquième jour de la Main d'Attente, 10 182 Contasta Ar
+1994808184000	sun:151.2	9 Ahn  17 Ehn  66 Ihn	Fifth Day of the Waiting Hand, 10,182 Contasta Ar	Cinquième jour de la Main d'Attente, 10 182 Contasta Ar
+1994869384000	utc	15 Ahn  12 Ehn  65 Ihn	Fifth Day of the Waiting Hand, 10,182 Contasta Ar	Cinquième jour de la Main d'Attente, 10 182 Contasta Ar
+1994869384000	zone:Asia/Tokyo	2 Ahn  32 Ehn  65 Ihn	First Day of the First Hand of En'Kara, 10,183 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 183 Contasta Ar
+1994869384000	zone:America/Toronto	11 Ahn  39 Ehn  38 Ihn	Sixth Day of the Waiting Hand, 10,182 Contasta Ar	Sixième jour de la Main d'Attente, 10 182 Contasta Ar
+1994869384000	sun:-73.56	11 Ahn  05 Ehn  12 Ihn	Sixth Day of the Waiting Hand, 10,182 Contasta Ar	Sixième jour de la Main d'Attente, 10 182 Contasta Ar
+1994869384000	sun:151.2	3 Ahn  24 Ehn  49 Ihn	First Day of the First Hand of En'Kara, 10,183 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 183 Contasta Ar
+1994916184000	utc	6 Ahn  06 Ehn  11 Ihn	First Day of the First Hand of En'Kara, 10,183 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 183 Contasta Ar
+1994916184000	zone:Asia/Tokyo	13 Ahn  26 Ehn  11 Ihn	First Day of the First Hand of En'Kara, 10,183 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 183 Contasta Ar
+1994916184000	zone:America/Toronto	2 Ahn  32 Ehn  65 Ihn	First Day of the First Hand of En'Kara, 10,183 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 183 Contasta Ar
+1994916184000	sun:-73.56	1 Ahn  38 Ehn  45 Ihn	First Day of the First Hand of En'Kara, 10,183 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 183 Contasta Ar
+1994916184000	sun:151.2	14 Ahn  18 Ehn  03 Ihn	First Day of the First Hand of En'Kara, 10,183 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 183 Contasta Ar
+1994962984000	utc	16 Ahn  39 Ehn  38 Ihn	First Day of the First Hand of En'Kara, 10,183 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 183 Contasta Ar
+1994962984000	zone:Asia/Tokyo	4 Ahn  19 Ehn  38 Ihn	Second Day of the First Hand of En'Kara, 10,183 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 183 Contasta Ar
+1994962984000	zone:America/Toronto	13 Ahn  26 Ehn  11 Ihn	First Day of the First Hand of En'Kara, 10,183 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 183 Contasta Ar
+1994962984000	sun:-73.56	12 Ahn  31 Ehn  79 Ihn	First Day of the First Hand of En'Kara, 10,183 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 183 Contasta Ar
+1994962984000	sun:151.2	5 Ahn  11 Ehn  36 Ihn	Second Day of the First Hand of En'Kara, 10,183 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 183 Contasta Ar
+1995024184000	utc	11 Ahn  06 Ehn  11 Ihn	Second Day of the First Hand of En'Kara, 10,183 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 183 Contasta Ar
+1995024184000	zone:Asia/Tokyo	18 Ahn  26 Ehn  11 Ihn	Second Day of the First Hand of En'Kara, 10,183 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 183 Contasta Ar
+1995024184000	zone:America/Toronto	7 Ahn  32 Ehn  65 Ihn	Second Day of the First Hand of En'Kara, 10,183 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 183 Contasta Ar
+1995024184000	sun:-73.56	6 Ahn  38 Ehn  62 Ihn	Second Day of the First Hand of En'Kara, 10,183 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 183 Contasta Ar
+1995024184000	sun:151.2	19 Ahn  18 Ehn  19 Ihn	Second Day of the First Hand of En'Kara, 10,183 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 183 Contasta Ar
+2026365460000	utc	6 Ahn  03 Ehn  11 Ihn	Fifth Day of the Waiting Hand, 10,183 Contasta Ar	Cinquième jour de la Main d'Attente, 10 183 Contasta Ar
+2026365460000	zone:Asia/Tokyo	13 Ahn  23 Ehn  11 Ihn	Fifth Day of the Waiting Hand, 10,183 Contasta Ar	Cinquième jour de la Main d'Attente, 10 183 Contasta Ar
+2026365460000	zone:America/Toronto	2 Ahn  29 Ehn  65 Ihn	Fifth Day of the Waiting Hand, 10,183 Contasta Ar	Cinquième jour de la Main d'Attente, 10 183 Contasta Ar
+2026365460000	sun:-73.56	1 Ahn  35 Ehn  29 Ihn	Fifth Day of the Waiting Hand, 10,183 Contasta Ar	Cinquième jour de la Main d'Attente, 10 183 Contasta Ar
+2026365460000	sun:151.2	14 Ahn  14 Ehn  66 Ihn	Fifth Day of the Waiting Hand, 10,183 Contasta Ar	Cinquième jour de la Main d'Attente, 10 183 Contasta Ar
+2026426660000	utc	20 Ahn  09 Ehn  65 Ihn	First Day of the First Hand of En'Kara, 10,184 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 184 Contasta Ar
+2026426660000	zone:Asia/Tokyo	7 Ahn  29 Ehn  65 Ihn	First Day of the First Hand of En'Kara, 10,184 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 184 Contasta Ar
+2026426660000	zone:America/Toronto	16 Ahn  36 Ehn  38 Ihn	Fifth Day of the Waiting Hand, 10,183 Contasta Ar	Cinquième jour de la Main d'Attente, 10 183 Contasta Ar
+2026426660000	sun:-73.56	16 Ahn  02 Ehn  12 Ihn	Fifth Day of the Waiting Hand, 10,183 Contasta Ar	Cinquième jour de la Main d'Attente, 10 183 Contasta Ar
+2026426660000	sun:151.2	8 Ahn  21 Ehn  49 Ihn	First Day of the First Hand of En'Kara, 10,184 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 184 Contasta Ar
+2026473460000	utc	11 Ahn  03 Ehn  11 Ihn	First Day of the First Hand of En'Kara, 10,184 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 184 Contasta Ar
+2026473460000	zone:Asia/Tokyo	18 Ahn  23 Ehn  11 Ihn	First Day of the First Hand of En'Kara, 10,184 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 184 Contasta Ar
+2026473460000	zone:America/Toronto	7 Ahn  29 Ehn  65 Ihn	First Day of the First Hand of En'Kara, 10,184 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 184 Contasta Ar
+2026473460000	sun:-73.56	6 Ahn  35 Ehn  45 Ihn	First Day of the First Hand of En'Kara, 10,184 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 184 Contasta Ar
+2026473460000	sun:151.2	19 Ahn  15 Ehn  03 Ihn	First Day of the First Hand of En'Kara, 10,184 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 184 Contasta Ar
+2026520260000	utc	1 Ahn  36 Ehn  38 Ihn	Second Day of the First Hand of En'Kara, 10,184 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 184 Contasta Ar
+2026520260000	zone:Asia/Tokyo	9 Ahn  16 Ehn  38 Ihn	Second Day of the First Hand of En'Kara, 10,184 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 184 Contasta Ar
+2026520260000	zone:America/Toronto	18 Ahn  23 Ehn  11 Ihn	First Day of the First Hand of En'Kara, 10,184 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 184 Contasta Ar
+2026520260000	sun:-73.56	17 Ahn  28 Ehn  79 Ihn	First Day of the First Hand of En'Kara, 10,184 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 184 Contasta Ar
+2026520260000	sun:151.2	10 Ahn  08 Ehn  37 Ihn	Second Day of the First Hand of En'Kara, 10,184 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 184 Contasta Ar
+2026581460000	utc	16 Ahn  03 Ehn  11 Ihn	Second Day of the First Hand of En'Kara, 10,184 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 184 Contasta Ar
+2026581460000	zone:Asia/Tokyo	3 Ahn  23 Ehn  11 Ihn	Third Day of the First Hand of En'Kara, 10,184 Contasta Ar	Troisième jour de la Première Main d'En'Kara, 10 184 Contasta Ar
+2026581460000	zone:America/Toronto	12 Ahn  29 Ehn  65 Ihn	Second Day of the First Hand of En'Kara, 10,184 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 184 Contasta Ar
+2026581460000	sun:-73.56	11 Ahn  35 Ehn  62 Ihn	Second Day of the First Hand of En'Kara, 10,184 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 184 Contasta Ar
+2026581460000	sun:151.2	4 Ahn  15 Ehn  19 Ihn	Third Day of the First Hand of En'Kara, 10,184 Contasta Ar	Troisième jour de la Première Main d'En'Kara, 10 184 Contasta Ar
+2057922210000	utc	10 Ahn  35 Ehn  22 Ihn	Fifth Day of the Waiting Hand, 10,184 Contasta Ar	Cinquième jour de la Main d'Attente, 10 184 Contasta Ar
+2057922210000	zone:Asia/Tokyo	18 Ahn  15 Ehn  22 Ihn	Fifth Day of the Waiting Hand, 10,184 Contasta Ar	Cinquième jour de la Main d'Attente, 10 184 Contasta Ar
+2057922210000	zone:America/Toronto	7 Ahn  21 Ehn  75 Ihn	Fifth Day of the Waiting Hand, 10,184 Contasta Ar	Cinquième jour de la Main d'Attente, 10 184 Contasta Ar
+2057922210000	sun:-73.56	6 Ahn  27 Ehn  39 Ihn	Fifth Day of the Waiting Hand, 10,184 Contasta Ar	Cinquième jour de la Main d'Attente, 10 184 Contasta Ar
+2057922210000	sun:151.2	19 Ahn  06 Ehn  77 Ihn	Fifth Day of the Waiting Hand, 10,184 Contasta Ar	Cinquième jour de la Main d'Attente, 10 184 Contasta Ar
+2057983410000	utc	5 Ahn  01 Ehn  75 Ihn	First Day of the First Hand of En'Kara, 10,185 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 185 Contasta Ar
+2057983410000	zone:Asia/Tokyo	12 Ahn  21 Ehn  75 Ihn	Sixth Day of the Waiting Hand, 10,184 Contasta Ar	Sixième jour de la Main d'Attente, 10 184 Contasta Ar
+2057983410000	zone:America/Toronto	1 Ahn  28 Ehn  48 Ihn	First Day of the First Hand of En'Kara, 10,185 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 185 Contasta Ar
+2057983410000	sun:-73.56	20 Ahn  34 Ehn  22 Ihn	First Day of the First Hand of En'Kara, 10,185 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 185 Contasta Ar
+2057983410000	sun:151.2	13 Ahn  13 Ehn  59 Ihn	Sixth Day of the Waiting Hand, 10,184 Contasta Ar	Sixième jour de la Main d'Attente, 10 184 Contasta Ar
+2058030210000	utc	15 Ahn  35 Ehn  22 Ihn	First Day of the First Hand of En'Kara, 10,185 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 185 Contasta Ar
+2058030210000	zone:Asia/Tokyo	3 Ahn  15 Ehn  22 Ihn	First Day of the First Hand of En'Kara, 10,185 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 185 Contasta Ar
+2058030210000	zone:America/Toronto	12 Ahn  21 Ehn  75 Ihn	First Day of the First Hand of En'Kara, 10,185 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 185 Contasta Ar
+2058030210000	sun:-73.56	11 Ahn  27 Ehn  56 Ihn	First Day of the First Hand of En'Kara, 10,185 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 185 Contasta Ar
+2058030210000	sun:151.2	4 Ahn  07 Ehn  13 Ihn	First Day of the First Hand of En'Kara, 10,185 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 185 Contasta Ar
+2058077010000	utc	6 Ahn  28 Ehn  48 Ihn	Second Day of the First Hand of En'Kara, 10,185 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 185 Contasta Ar
+2058077010000	zone:Asia/Tokyo	14 Ahn  08 Ehn  48 Ihn	First Day of the First Hand of En'Kara, 10,185 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 185 Contasta Ar
+2058077010000	zone:America/Toronto	3 Ahn  15 Ehn  22 Ihn	Second Day of the First Hand of En'Kara, 10,185 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 185 Contasta Ar
+2058077010000	sun:-73.56	2 Ahn  21 Ehn  10 Ihn	Second Day of the First Hand of En'Kara, 10,185 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 185 Contasta Ar
+2058077010000	sun:151.2	15 Ahn  00 Ehn  47 Ihn	First Day of the First Hand of En'Kara, 10,185 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 185 Contasta Ar
+2058138210000	utc	20 Ahn  35 Ehn  22 Ihn	Third Day of the First Hand of En'Kara, 10,185 Contasta Ar	Troisième jour de la Première Main d'En'Kara, 10 185 Contasta Ar
+2058138210000	zone:Asia/Tokyo	8 Ahn  15 Ehn  22 Ihn	Second Day of the First Hand of En'Kara, 10,185 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 185 Contasta Ar
+2058138210000	zone:America/Toronto	17 Ahn  21 Ehn  75 Ihn	Second Day of the First Hand of En'Kara, 10,185 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 185 Contasta Ar
+2058138210000	sun:-73.56	16 Ahn  27 Ehn  72 Ihn	Second Day of the First Hand of En'Kara, 10,185 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 185 Contasta Ar
+2058138210000	sun:151.2	9 Ahn  07 Ehn  30 Ihn	Second Day of the First Hand of En'Kara, 10,185 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 185 Contasta Ar
+2089479769000	utc	15 Ahn  34 Ehn  71 Ihn	Fifth Day of the Waiting Hand, 10,185 Contasta Ar	Cinquième jour de la Main d'Attente, 10 185 Contasta Ar
+2089479769000	zone:Asia/Tokyo	3 Ahn  14 Ehn  71 Ihn	Fifth Day of the Waiting Hand, 10,185 Contasta Ar	Cinquième jour de la Main d'Attente, 10 185 Contasta Ar
+2089479769000	zone:America/Toronto	12 Ahn  21 Ehn  45 Ihn	Fifth Day of the Waiting Hand, 10,185 Contasta Ar	Cinquième jour de la Main d'Attente, 10 185 Contasta Ar
+2089479769000	sun:-73.56	11 Ahn  27 Ehn  09 Ihn	Fifth Day of the Waiting Hand, 10,185 Contasta Ar	Cinquième jour de la Main d'Attente, 10 185 Contasta Ar
+2089479769000	sun:151.2	4 Ahn  06 Ehn  47 Ihn	Fifth Day of the Waiting Hand, 10,185 Contasta Ar	Cinquième jour de la Main d'Attente, 10 185 Contasta Ar
+2089540969000	utc	10 Ahn  01 Ehn  45 Ihn	Sixth Day of the Waiting Hand, 10,185 Contasta Ar	Sixième jour de la Main d'Attente, 10 185 Contasta Ar
+2089540969000	zone:Asia/Tokyo	17 Ahn  21 Ehn  45 Ihn	Fifth Day of the Waiting Hand, 10,185 Contasta Ar	Cinquième jour de la Main d'Attente, 10 185 Contasta Ar
+2089540969000	zone:America/Toronto	6 Ahn  28 Ehn  18 Ihn	First Day of the First Hand of En'Kara, 10,186 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 186 Contasta Ar
+2089540969000	sun:-73.56	5 Ahn  33 Ehn  72 Ihn	First Day of the First Hand of En'Kara, 10,186 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 186 Contasta Ar
+2089540969000	sun:151.2	18 Ahn  13 Ehn  29 Ihn	Fifth Day of the Waiting Hand, 10,185 Contasta Ar	Cinquième jour de la Main d'Attente, 10 185 Contasta Ar
+2089587769000	utc	20 Ahn  34 Ehn  71 Ihn	First Day of the First Hand of En'Kara, 10,186 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 186 Contasta Ar
+2089587769000	zone:Asia/Tokyo	8 Ahn  14 Ehn  71 Ihn	First Day of the First Hand of En'Kara, 10,186 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 186 Contasta Ar
+2089587769000	zone:America/Toronto	17 Ahn  21 Ehn  45 Ihn	First Day of the First Hand of En'Kara, 10,186 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 186 Contasta Ar
+2089587769000	sun:-73.56	16 Ahn  27 Ehn  26 Ihn	First Day of the First Hand of En'Kara, 10,186 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 186 Contasta Ar
+2089587769000	sun:151.2	9 Ahn  06 Ehn  63 Ihn	First Day of the First Hand of En'Kara, 10,186 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 186 Contasta Ar
+2089634569000	utc	11 Ahn  28 Ehn  18 Ihn	First Day of the First Hand of En'Kara, 10,186 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 186 Contasta Ar
+2089634569000	zone:Asia/Tokyo	19 Ahn  08 Ehn  18 Ihn	First Day of the First Hand of En'Kara, 10,186 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 186 Contasta Ar
+2089634569000	zone:America/Toronto	8 Ahn  14 Ehn  71 Ihn	Second Day of the First Hand of En'Kara, 10,186 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 186 Contasta Ar
+2089634569000	sun:-73.56	7 Ahn  20 Ehn  59 Ihn	Second Day of the First Hand of En'Kara, 10,186 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 186 Contasta Ar
+2089634569000	sun:151.2	20 Ahn  00 Ehn  17 Ihn	Second Day of the First Hand of En'Kara, 10,186 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 186 Contasta Ar
+2089695769000	utc	5 Ahn  34 Ehn  71 Ihn	Second Day of the First Hand of En'Kara, 10,186 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 186 Contasta Ar
+2089695769000	zone:Asia/Tokyo	13 Ahn  14 Ehn  71 Ihn	Second Day of the First Hand of En'Kara, 10,186 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 186 Contasta Ar
+2089695769000	zone:America/Toronto	2 Ahn  21 Ehn  45 Ihn	Third Day of the First Hand of En'Kara, 10,186 Contasta Ar	Troisième jour de la Première Main d'En'Kara, 10 186 Contasta Ar
+2089695769000	sun:-73.56	1 Ahn  27 Ehn  42 Ihn	Third Day of the First Hand of En'Kara, 10,186 Contasta Ar	Troisième jour de la Première Main d'En'Kara, 10 186 Contasta Ar
+2089695769000	sun:151.2	14 Ahn  06 Ehn  79 Ihn	Second Day of the First Hand of En'Kara, 10,186 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 186 Contasta Ar
+2121036593000	utc	20 Ahn  27 Ehn  57 Ihn	Fifth Day of the Waiting Hand, 10,186 Contasta Ar	Cinquième jour de la Main d'Attente, 10 186 Contasta Ar
+2121036593000	zone:Asia/Tokyo	8 Ahn  07 Ehn  57 Ihn	Fifth Day of the Waiting Hand, 10,186 Contasta Ar	Cinquième jour de la Main d'Attente, 10 186 Contasta Ar
+2121036593000	zone:America/Toronto	17 Ahn  14 Ehn  30 Ihn	Fifth Day of the Waiting Hand, 10,186 Contasta Ar	Cinquième jour de la Main d'Attente, 10 186 Contasta Ar
+2121036593000	sun:-73.56	16 Ahn  19 Ehn  74 Ihn	Fifth Day of the Waiting Hand, 10,186 Contasta Ar	Cinquième jour de la Main d'Attente, 10 186 Contasta Ar
+2121036593000	sun:151.2	8 Ahn  39 Ehn  32 Ihn	Fifth Day of the Waiting Hand, 10,186 Contasta Ar	Cinquième jour de la Main d'Attente, 10 186 Contasta Ar
+2121097793000	utc	14 Ahn  34 Ehn  30 Ihn	Fifth Day of the Waiting Hand, 10,186 Contasta Ar	Cinquième jour de la Main d'Attente, 10 186 Contasta Ar
+2121097793000	zone:Asia/Tokyo	2 Ahn  14 Ehn  30 Ihn	First Day of the First Hand of En'Kara, 10,187 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 187 Contasta Ar
+2121097793000	zone:America/Toronto	11 Ahn  21 Ehn  03 Ihn	Sixth Day of the Waiting Hand, 10,186 Contasta Ar	Sixième jour de la Main d'Attente, 10 186 Contasta Ar
+2121097793000	sun:-73.56	10 Ahn  26 Ehn  57 Ihn	Sixth Day of the Waiting Hand, 10,186 Contasta Ar	Sixième jour de la Main d'Attente, 10 186 Contasta Ar
+2121097793000	sun:151.2	3 Ahn  06 Ehn  14 Ihn	First Day of the First Hand of En'Kara, 10,187 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 187 Contasta Ar
+2121144593000	utc	5 Ahn  27 Ehn  57 Ihn	First Day of the First Hand of En'Kara, 10,187 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 187 Contasta Ar
+2121144593000	zone:Asia/Tokyo	13 Ahn  07 Ehn  57 Ihn	First Day of the First Hand of En'Kara, 10,187 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 187 Contasta Ar
+2121144593000	zone:America/Toronto	2 Ahn  14 Ehn  30 Ihn	First Day of the First Hand of En'Kara, 10,187 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 187 Contasta Ar
+2121144593000	sun:-73.56	1 Ahn  20 Ehn  11 Ihn	First Day of the First Hand of En'Kara, 10,187 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 187 Contasta Ar
+2121144593000	sun:151.2	13 Ahn  39 Ehn  48 Ihn	First Day of the First Hand of En'Kara, 10,187 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 187 Contasta Ar
+2121191393000	utc	16 Ahn  21 Ehn  03 Ihn	First Day of the First Hand of En'Kara, 10,187 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 187 Contasta Ar
+2121191393000	zone:Asia/Tokyo	4 Ahn  01 Ehn  03 Ihn	Second Day of the First Hand of En'Kara, 10,187 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 187 Contasta Ar
+2121191393000	zone:America/Toronto	13 Ahn  07 Ehn  57 Ihn	First Day of the First Hand of En'Kara, 10,187 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 187 Contasta Ar
+2121191393000	sun:-73.56	12 Ahn  13 Ehn  45 Ihn	First Day of the First Hand of En'Kara, 10,187 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 187 Contasta Ar
+2121191393000	sun:151.2	4 Ahn  33 Ehn  02 Ihn	Second Day of the First Hand of En'Kara, 10,187 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 187 Contasta Ar
+2121252593000	utc	10 Ahn  27 Ehn  57 Ihn	Second Day of the First Hand of En'Kara, 10,187 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 187 Contasta Ar
+2121252593000	zone:Asia/Tokyo	18 Ahn  07 Ehn  57 Ihn	Second Day of the First Hand of En'Kara, 10,187 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 187 Contasta Ar
+2121252593000	zone:America/Toronto	7 Ahn  14 Ehn  30 Ihn	Second Day of the First Hand of En'Kara, 10,187 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 187 Contasta Ar
+2121252593000	sun:-73.56	6 Ahn  20 Ehn  27 Ihn	Second Day of the First Hand of En'Kara, 10,187 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 187 Contasta Ar
+2121252593000	sun:151.2	18 Ahn  39 Ehn  65 Ihn	Second Day of the First Hand of En'Kara, 10,187 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 187 Contasta Ar
+2152593641000	utc	5 Ahn  22 Ehn  48 Ihn	Fifth Day of the Waiting Hand, 10,187 Contasta Ar	Cinquième jour de la Main d'Attente, 10 187 Contasta Ar
+2152593641000	zone:Asia/Tokyo	13 Ahn  02 Ehn  48 Ihn	Fifth Day of the Waiting Hand, 10,187 Contasta Ar	Cinquième jour de la Main d'Attente, 10 187 Contasta Ar
+2152593641000	zone:America/Toronto	2 Ahn  09 Ehn  21 Ihn	Fifth Day of the Waiting Hand, 10,187 Contasta Ar	Cinquième jour de la Main d'Attente, 10 187 Contasta Ar
+2152593641000	sun:-73.56	1 Ahn  14 Ehn  66 Ihn	Fifth Day of the Waiting Hand, 10,187 Contasta Ar	Cinquième jour de la Main d'Attente, 10 187 Contasta Ar
+2152593641000	sun:151.2	13 Ahn  34 Ehn  23 Ihn	Fifth Day of the Waiting Hand, 10,187 Contasta Ar	Cinquième jour de la Main d'Attente, 10 187 Contasta Ar
+2152654841000	utc	19 Ahn  29 Ehn  21 Ihn	Fifth Day of the Waiting Hand, 10,187 Contasta Ar	Cinquième jour de la Main d'Attente, 10 187 Contasta Ar
+2152654841000	zone:Asia/Tokyo	7 Ahn  09 Ehn  21 Ihn	First Day of the First Hand of En'Kara, 10,188 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 188 Contasta Ar
+2152654841000	zone:America/Toronto	16 Ahn  15 Ehn  74 Ihn	Fifth Day of the Waiting Hand, 10,187 Contasta Ar	Cinquième jour de la Main d'Attente, 10 187 Contasta Ar
+2152654841000	sun:-73.56	15 Ahn  21 Ehn  48 Ihn	Fifth Day of the Waiting Hand, 10,187 Contasta Ar	Cinquième jour de la Main d'Attente, 10 187 Contasta Ar
+2152654841000	sun:151.2	8 Ahn  01 Ehn  05 Ihn	First Day of the First Hand of En'Kara, 10,188 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 188 Contasta Ar
+2152701641000	utc	10 Ahn  22 Ehn  48 Ihn	First Day of the First Hand of En'Kara, 10,188 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 188 Contasta Ar
+2152701641000	zone:Asia/Tokyo	18 Ahn  02 Ehn  48 Ihn	First Day of the First Hand of En'Kara, 10,188 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 188 Contasta Ar
+2152701641000	zone:America/Toronto	7 Ahn  09 Ehn  21 Ihn	First Day of the First Hand of En'Kara, 10,188 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 188 Contasta Ar
+2152701641000	sun:-73.56	6 Ahn  15 Ehn  02 Ihn	First Day of the First Hand of En'Kara, 10,188 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 188 Contasta Ar
+2152701641000	sun:151.2	18 Ahn  34 Ehn  39 Ihn	First Day of the First Hand of En'Kara, 10,188 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 188 Contasta Ar
+2152748441000	utc	1 Ahn  15 Ehn  74 Ihn	Second Day of the First Hand of En'Kara, 10,188 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 188 Contasta Ar
+2152748441000	zone:Asia/Tokyo	8 Ahn  35 Ehn  74 Ihn	Second Day of the First Hand of En'Kara, 10,188 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 188 Contasta Ar
+2152748441000	zone:America/Toronto	18 Ahn  02 Ehn  48 Ihn	First Day of the First Hand of En'Kara, 10,188 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 188 Contasta Ar
+2152748441000	sun:-73.56	17 Ahn  08 Ehn  36 Ihn	First Day of the First Hand of En'Kara, 10,188 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 188 Contasta Ar
+2152748441000	sun:151.2	9 Ahn  27 Ehn  73 Ihn	Second Day of the First Hand of En'Kara, 10,188 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 188 Contasta Ar
+2152809641000	utc	15 Ahn  22 Ehn  48 Ihn	Second Day of the First Hand of En'Kara, 10,188 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 188 Contasta Ar
+2152809641000	zone:Asia/Tokyo	3 Ahn  02 Ehn  48 Ihn	Third Day of the First Hand of En'Kara, 10,188 Contasta Ar	Troisième jour de la Première Main d'En'Kara, 10 188 Contasta Ar
+2152809641000	zone:America/Toronto	12 Ahn  09 Ehn  21 Ihn	Second Day of the First Hand of En'Kara, 10,188 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 188 Contasta Ar
+2152809641000	sun:-73.56	11 Ahn  15 Ehn  18 Ihn	Second Day of the First Hand of En'Kara, 10,188 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 188 Contasta Ar
+2152809641000	sun:151.2	3 Ahn  34 Ehn  56 Ihn	Third Day of the First Hand of En'Kara, 10,188 Contasta Ar	Troisième jour de la Première Main d'En'Kara, 10 188 Contasta Ar
+2184150735000	utc	10 Ahn  17 Ehn  73 Ihn	Fifth Day of the Waiting Hand, 10,188 Contasta Ar	Cinquième jour de la Main d'Attente, 10 188 Contasta Ar
+2184150735000	zone:Asia/Tokyo	17 Ahn  37 Ehn  73 Ihn	Fifth Day of the Waiting Hand, 10,188 Contasta Ar	Cinquième jour de la Main d'Attente, 10 188 Contasta Ar
+2184150735000	zone:America/Toronto	7 Ahn  04 Ehn  46 Ihn	Fifth Day of the Waiting Hand, 10,188 Contasta Ar	Cinquième jour de la Main d'Attente, 10 188 Contasta Ar
+2184150735000	sun:-73.56	6 Ahn  10 Ehn  11 Ihn	Fifth Day of the Waiting Hand, 10,188 Contasta Ar	Cinquième jour de la Main d'Attente, 10 188 Contasta Ar
+2184150735000	sun:151.2	18 Ahn  29 Ehn  48 Ihn	Fifth Day of the Waiting Hand, 10,188 Contasta Ar	Cinquième jour de la Main d'Attente, 10 188 Contasta Ar
+2184211935000	utc	4 Ahn  24 Ehn  46 Ihn	First Day of the First Hand of En'Kara, 10,189 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 189 Contasta Ar
+2184211935000	zone:Asia/Tokyo	12 Ahn  04 Ehn  46 Ihn	Sixth Day of the Waiting Hand, 10,188 Contasta Ar	Sixième jour de la Main d'Attente, 10 188 Contasta Ar
+2184211935000	zone:America/Toronto	1 Ahn  11 Ehn  20 Ihn	First Day of the First Hand of En'Kara, 10,189 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 189 Contasta Ar
+2184211935000	sun:-73.56	20 Ahn  16 Ehn  73 Ihn	First Day of the First Hand of En'Kara, 10,189 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 189 Contasta Ar
+2184211935000	sun:151.2	12 Ahn  36 Ehn  31 Ihn	Sixth Day of the Waiting Hand, 10,188 Contasta Ar	Sixième jour de la Main d'Attente, 10 188 Contasta Ar
+2184258735000	utc	15 Ahn  17 Ehn  73 Ihn	First Day of the First Hand of En'Kara, 10,189 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 189 Contasta Ar
+2184258735000	zone:Asia/Tokyo	2 Ahn  37 Ehn  73 Ihn	First Day of the First Hand of En'Kara, 10,189 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 189 Contasta Ar
+2184258735000	zone:America/Toronto	12 Ahn  04 Ehn  46 Ihn	First Day of the First Hand of En'Kara, 10,189 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 189 Contasta Ar
+2184258735000	sun:-73.56	11 Ahn  10 Ehn  27 Ihn	First Day of the First Hand of En'Kara, 10,189 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 189 Contasta Ar
+2184258735000	sun:151.2	3 Ahn  29 Ehn  65 Ihn	First Day of the First Hand of En'Kara, 10,189 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 189 Contasta Ar
+2184305535000	utc	6 Ahn  11 Ehn  20 Ihn	Second Day of the First Hand of En'Kara, 10,189 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 189 Contasta Ar
+2184305535000	zone:Asia/Tokyo	13 Ahn  31 Ehn  20 Ihn	First Day of the First Hand of En'Kara, 10,189 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 189 Contasta Ar
+2184305535000	zone:America/Toronto	2 Ahn  37 Ehn  73 Ihn	Second Day of the First Hand of En'Kara, 10,189 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 189 Contasta Ar
+2184305535000	sun:-73.56	2 Ahn  03 Ehn  61 Ihn	Second Day of the First Hand of En'Kara, 10,189 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 189 Contasta Ar
+2184305535000	sun:151.2	14 Ahn  23 Ehn  18 Ihn	First Day of the First Hand of En'Kara, 10,189 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 189 Contasta Ar
+2184366735000	utc	20 Ahn  17 Ehn  73 Ihn	Third Day of the First Hand of En'Kara, 10,189 Contasta Ar	Troisième jour de la Première Main d'En'Kara, 10 189 Contasta Ar
+2184366735000	zone:Asia/Tokyo	7 Ahn  37 Ehn  73 Ihn	Second Day of the First Hand of En'Kara, 10,189 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 189 Contasta Ar
+2184366735000	zone:America/Toronto	17 Ahn  04 Ehn  46 Ihn	Second Day of the First Hand of En'Kara, 10,189 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 189 Contasta Ar
+2184366735000	sun:-73.56	16 Ahn  10 Ehn  44 Ihn	Second Day of the First Hand of En'Kara, 10,189 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 189 Contasta Ar
+2184366735000	sun:151.2	8 Ahn  30 Ehn  01 Ihn	Second Day of the First Hand of En'Kara, 10,189 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 189 Contasta Ar
+2215707107000	utc	15 Ahn  06 Ehn  43 Ihn	Fifth Day of the Waiting Hand, 10,189 Contasta Ar	Cinquième jour de la Main d'Attente, 10 189 Contasta Ar
+2215707107000	zone:Asia/Tokyo	2 Ahn  26 Ehn  43 Ihn	Fifth Day of the Waiting Hand, 10,189 Contasta Ar	Cinquième jour de la Main d'Attente, 10 189 Contasta Ar
+2215707107000	zone:America/Toronto	11 Ahn  33 Ehn  17 Ihn	Fifth Day of the Waiting Hand, 10,189 Contasta Ar	Cinquième jour de la Main d'Attente, 10 189 Contasta Ar
+2215707107000	sun:-73.56	10 Ahn  38 Ehn  61 Ihn	Fifth Day of the Waiting Hand, 10,189 Contasta Ar	Cinquième jour de la Main d'Attente, 10 189 Contasta Ar
+2215707107000	sun:151.2	3 Ahn  18 Ehn  18 Ihn	Fifth Day of the Waiting Hand, 10,189 Contasta Ar	Cinquième jour de la Main d'Attente, 10 189 Contasta Ar
+2215768307000	utc	9 Ahn  13 Ehn  17 Ihn	Sixth Day of the Waiting Hand, 10,189 Contasta Ar	Sixième jour de la Main d'Attente, 10 189 Contasta Ar
+2215768307000	zone:Asia/Tokyo	16 Ahn  33 Ehn  17 Ihn	Fifth Day of the Waiting Hand, 10,189 Contasta Ar	Cinquième jour de la Main d'Attente, 10 189 Contasta Ar
+2215768307000	zone:America/Toronto	5 Ahn  39 Ehn  70 Ihn	First Day of the First Hand of En'Kara, 10,190 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 190 Contasta Ar
+2215768307000	sun:-73.56	5 Ahn  05 Ehn  44 Ihn	First Day of the First Hand of En'Kara, 10,190 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 190 Contasta Ar
+2215768307000	sun:151.2	17 Ahn  25 Ehn  01 Ihn	Fifth Day of the Waiting Hand, 10,189 Contasta Ar	Cinquième jour de la Main d'Attente, 10 189 Contasta Ar
+2215815107000	utc	20 Ahn  06 Ehn  43 Ihn	First Day of the First Hand of En'Kara, 10,190 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 190 Contasta Ar
+2215815107000	zone:Asia/Tokyo	7 Ahn  26 Ehn  43 Ihn	First Day of the First Hand of En'Kara, 10,190 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 190 Contasta Ar
+2215815107000	zone:America/Toronto	16 Ahn  33 Ehn  17 Ihn	First Day of the First Hand of En'Kara, 10,190 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 190 Contasta Ar
+2215815107000	sun:-73.56	15 Ahn  38 Ehn  77 Ihn	First Day of the First Hand of En'Kara, 10,190 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 190 Contasta Ar
+2215815107000	sun:151.2	8 Ahn  18 Ehn  35 Ihn	First Day of the First Hand of En'Kara, 10,190 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 190 Contasta Ar
+2215861907000	utc	10 Ahn  39 Ehn  70 Ihn	First Day of the First Hand of En'Kara, 10,190 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 190 Contasta Ar
+2215861907000	zone:Asia/Tokyo	18 Ahn  19 Ehn  70 Ihn	First Day of the First Hand of En'Kara, 10,190 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 190 Contasta Ar
+2215861907000	zone:America/Toronto	7 Ahn  26 Ehn  43 Ihn	Second Day of the First Hand of En'Kara, 10,190 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 190 Contasta Ar
+2215861907000	sun:-73.56	6 Ahn  32 Ehn  31 Ihn	Second Day of the First Hand of En'Kara, 10,190 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 190 Contasta Ar
+2215861907000	sun:151.2	19 Ahn  11 Ehn  69 Ihn	First Day of the First Hand of En'Kara, 10,190 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 190 Contasta Ar
+2215923107000	utc	5 Ahn  06 Ehn  43 Ihn	Second Day of the First Hand of En'Kara, 10,190 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 190 Contasta Ar
+2215923107000	zone:Asia/Tokyo	12 Ahn  26 Ehn  43 Ihn	Second Day of the First Hand of En'Kara, 10,190 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 190 Contasta Ar
+2215923107000	zone:America/Toronto	1 Ahn  33 Ehn  17 Ihn	Third Day of the First Hand of En'Kara, 10,190 Contasta Ar	Troisième jour de la Première Main d'En'Kara, 10 190 Contasta Ar
+2215923107000	sun:-73.56	20 Ahn  39 Ehn  14 Ihn	Third Day of the First Hand of En'Kara, 10,190 Contasta Ar	Troisième jour de la Première Main d'En'Kara, 10 190 Contasta Ar
+2215923107000	sun:151.2	13 Ahn  18 Ehn  51 Ihn	Second Day of the First Hand of En'Kara, 10,190 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 190 Contasta Ar
+2247264421000	utc	20 Ahn  03 Ehn  71 Ihn	Fifth Day of the Waiting Hand, 10,190 Contasta Ar	Cinquième jour de la Main d'Attente, 10 190 Contasta Ar
+2247264421000	zone:Asia/Tokyo	7 Ahn  23 Ehn  71 Ihn	Fifth Day of the Waiting Hand, 10,190 Contasta Ar	Cinquième jour de la Main d'Attente, 10 190 Contasta Ar
+2247264421000	zone:America/Toronto	16 Ahn  30 Ehn  45 Ihn	Fifth Day of the Waiting Hand, 10,190 Contasta Ar	Cinquième jour de la Main d'Attente, 10 190 Contasta Ar
+2247264421000	sun:-73.56	15 Ahn  36 Ehn  09 Ihn	Fifth Day of the Waiting Hand, 10,190 Contasta Ar	Cinquième jour de la Main d'Attente, 10 190 Contasta Ar
+2247264421000	sun:151.2	8 Ahn  15 Ehn  47 Ihn	Fifth Day of the Waiting Hand, 10,190 Contasta Ar	Cinquième jour de la Main d'Attente, 10 190 Contasta Ar
+2247325621000	utc	14 Ahn  10 Ehn  45 Ihn	Fifth Day of the Waiting Hand, 10,190 Contasta Ar	Cinquième jour de la Main d'Attente, 10 190 Contasta Ar
+2247325621000	zone:Asia/Tokyo	1 Ahn  30 Ehn  45 Ihn	First Day of the First Hand of En'Kara, 10,191 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 191 Contasta Ar
+2247325621000	zone:America/Toronto	10 Ahn  37 Ehn  18 Ihn	Sixth Day of the Waiting Hand, 10,190 Contasta Ar	Sixième jour de la Main d'Attente, 10 190 Contasta Ar
+2247325621000	sun:-73.56	10 Ahn  02 Ehn  72 Ihn	Sixth Day of the Waiting Hand, 10,190 Contasta Ar	Sixième jour de la Main d'Attente, 10 190 Contasta Ar
+2247325621000	sun:151.2	2 Ahn  22 Ehn  29 Ihn	First Day of the First Hand of En'Kara, 10,191 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 191 Contasta Ar
+2247372421000	utc	5 Ahn  03 Ehn  71 Ihn	First Day of the First Hand of En'Kara, 10,191 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 191 Contasta Ar
+2247372421000	zone:Asia/Tokyo	12 Ahn  23 Ehn  71 Ihn	First Day of the First Hand of En'Kara, 10,191 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 191 Contasta Ar
+2247372421000	zone:America/Toronto	1 Ahn  30 Ehn  45 Ihn	First Day of the First Hand of En'Kara, 10,191 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 191 Contasta Ar
+2247372421000	sun:-73.56	20 Ahn  36 Ehn  26 Ihn	First Day of the First Hand of En'Kara, 10,191 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 191 Contasta Ar
+2247372421000	sun:151.2	13 Ahn  15 Ehn  63 Ihn	First Day of the First Hand of En'Kara, 10,191 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 191 Contasta Ar
+2247419221000	utc	15 Ahn  37 Ehn  18 Ihn	First Day of the First Hand of En'Kara, 10,191 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 191 Contasta Ar
+2247419221000	zone:Asia/Tokyo	3 Ahn  17 Ehn  18 Ihn	Second Day of the First Hand of En'Kara, 10,191 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 191 Contasta Ar
+2247419221000	zone:America/Toronto	12 Ahn  23 Ehn  71 Ihn	First Day of the First Hand of En'Kara, 10,191 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 191 Contasta Ar
+2247419221000	sun:-73.56	11 Ahn  29 Ehn  60 Ihn	First Day of the First Hand of En'Kara, 10,191 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 191 Contasta Ar
+2247419221000	sun:151.2	4 Ahn  09 Ehn  17 Ihn	Second Day of the First Hand of En'Kara, 10,191 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 191 Contasta Ar
+2247480421000	utc	10 Ahn  03 Ehn  71 Ihn	Second Day of the First Hand of En'Kara, 10,191 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 191 Contasta Ar
+2247480421000	zone:Asia/Tokyo	17 Ahn  23 Ehn  71 Ihn	Second Day of the First Hand of En'Kara, 10,191 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 191 Contasta Ar
+2247480421000	zone:America/Toronto	6 Ahn  30 Ehn  45 Ihn	Second Day of the First Hand of En'Kara, 10,191 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 191 Contasta Ar
+2247480421000	sun:-73.56	5 Ahn  36 Ehn  42 Ihn	Second Day of the First Hand of En'Kara, 10,191 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 191 Contasta Ar
+2247480421000	sun:151.2	18 Ahn  16 Ehn  00 Ihn	Second Day of the First Hand of En'Kara, 10,191 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 191 Contasta Ar
+2278821194000	utc	4 Ahn  36 Ehn  19 Ihn	Fifth Day of the Waiting Hand, 10,191 Contasta Ar	Cinquième jour de la Main d'Attente, 10 191 Contasta Ar
+2278821194000	zone:Asia/Tokyo	12 Ahn  16 Ehn  19 Ihn	Fifth Day of the Waiting Hand, 10,191 Contasta Ar	Cinquième jour de la Main d'Attente, 10 191 Contasta Ar
+2278821194000	zone:America/Toronto	1 Ahn  22 Ehn  72 Ihn	Fifth Day of the Waiting Hand, 10,191 Contasta Ar	Cinquième jour de la Main d'Attente, 10 191 Contasta Ar
+2278821194000	sun:-73.56	20 Ahn  28 Ehn  37 Ihn	Fifth Day of the Waiting Hand, 10,191 Contasta Ar	Cinquième jour de la Main d'Attente, 10 191 Contasta Ar
+2278821194000	sun:151.2	13 Ahn  07 Ehn  74 Ihn	Fifth Day of the Waiting Hand, 10,191 Contasta Ar	Cinquième jour de la Main d'Attente, 10 191 Contasta Ar
+2278882394000	utc	19 Ahn  02 Ehn  72 Ihn	Fifth Day of the Waiting Hand, 10,191 Contasta Ar	Cinquième jour de la Main d'Attente, 10 191 Contasta Ar
+2278882394000	zone:Asia/Tokyo	6 Ahn  22 Ehn  72 Ihn	First Day of the First Hand of En'Kara, 10,192 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 192 Contasta Ar
+2278882394000	zone:America/Toronto	15 Ahn  29 Ehn  45 Ihn	Fifth Day of the Waiting Hand, 10,191 Contasta Ar	Cinquième jour de la Main d'Attente, 10 191 Contasta Ar
+2278882394000	sun:-73.56	14 Ahn  35 Ehn  19 Ihn	Fifth Day of the Waiting Hand, 10,191 Contasta Ar	Cinquième jour de la Main d'Attente, 10 191 Contasta Ar
+2278882394000	sun:151.2	7 Ahn  14 Ehn  57 Ihn	First Day of the First Hand of En'Kara, 10,192 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 192 Contasta Ar
+2278929194000	utc	9 Ahn  36 Ehn  19 Ihn	First Day of the First Hand of En'Kara, 10,192 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 192 Contasta Ar
+2278929194000	zone:Asia/Tokyo	17 Ahn  16 Ehn  19 Ihn	First Day of the First Hand of En'Kara, 10,192 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 192 Contasta Ar
+2278929194000	zone:America/Toronto	6 Ahn  22 Ehn  72 Ihn	First Day of the First Hand of En'Kara, 10,192 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 192 Contasta Ar
+2278929194000	sun:-73.56	5 Ahn  28 Ehn  53 Ihn	First Day of the First Hand of En'Kara, 10,192 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 192 Contasta Ar
+2278929194000	sun:151.2	18 Ahn  08 Ehn  10 Ihn	First Day of the First Hand of En'Kara, 10,192 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 192 Contasta Ar
+2278975994000	utc	20 Ahn  29 Ehn  45 Ihn	Second Day of the First Hand of En'Kara, 10,192 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 192 Contasta Ar
+2278975994000	zone:Asia/Tokyo	8 Ahn  09 Ehn  45 Ihn	Second Day of the First Hand of En'Kara, 10,192 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 192 Contasta Ar
+2278975994000	zone:America/Toronto	17 Ahn  16 Ehn  19 Ihn	First Day of the First Hand of En'Kara, 10,192 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 192 Contasta Ar
+2278975994000	sun:-73.56	16 Ahn  22 Ehn  07 Ihn	First Day of the First Hand of En'Kara, 10,192 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 192 Contasta Ar
+2278975994000	sun:151.2	9 Ahn  01 Ehn  44 Ihn	Second Day of the First Hand of En'Kara, 10,192 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 192 Contasta Ar
+2279037194000	utc	14 Ahn  36 Ehn  19 Ihn	Second Day of the First Hand of En'Kara, 10,192 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 192 Contasta Ar
+2279037194000	zone:Asia/Tokyo	2 Ahn  16 Ehn  19 Ihn	Third Day of the First Hand of En'Kara, 10,192 Contasta Ar	Troisième jour de la Première Main d'En'Kara, 10 192 Contasta Ar
+2279037194000	zone:America/Toronto	11 Ahn  22 Ehn  72 Ihn	Second Day of the First Hand of En'Kara, 10,192 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 192 Contasta Ar
+2279037194000	sun:-73.56	10 Ahn  28 Ehn  70 Ihn	Second Day of the First Hand of En'Kara, 10,192 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 192 Contasta Ar
+2279037194000	sun:151.2	3 Ahn  08 Ehn  27 Ihn	Third Day of the First Hand of En'Kara, 10,192 Contasta Ar	Troisième jour de la Première Main d'En'Kara, 10 192 Contasta Ar
+2310377283000	utc	9 Ahn  22 Ehn  20 Ihn	Fifth Day of the Waiting Hand, 10,192 Contasta Ar	Cinquième jour de la Main d'Attente, 10 192 Contasta Ar
+2310377283000	zone:Asia/Tokyo	17 Ahn  02 Ehn  20 Ihn	Fifth Day of the Waiting Hand, 10,192 Contasta Ar	Cinquième jour de la Main d'Attente, 10 192 Contasta Ar
+2310377283000	zone:America/Toronto	6 Ahn  08 Ehn  73 Ihn	Fifth Day of the Waiting Hand, 10,192 Contasta Ar	Cinquième jour de la Main d'Attente, 10 192 Contasta Ar
+2310377283000	sun:-73.56	5 Ahn  14 Ehn  37 Ihn	Fifth Day of the Waiting Hand, 10,192 Contasta Ar	Cinquième jour de la Main d'Attente, 10 192 Contasta Ar
+2310377283000	sun:151.2	17 Ahn  33 Ehn  75 Ihn	Fifth Day of the Waiting Hand, 10,192 Contasta Ar	Cinquième jour de la Main d'Attente, 10 192 Contasta Ar
+2310438483000	utc	3 Ahn  28 Ehn  73 Ihn	First Day of the First Hand of En'Kara, 10,193 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 193 Contasta Ar
+2310438483000	zone:Asia/Tokyo	11 Ahn  08 Ehn  73 Ihn	Sixth Day of the Waiting Hand, 10,192 Contasta Ar	Sixième jour de la Main d'Attente, 10 192 Contasta Ar
+2310438483000	zone:America/Toronto	20 Ahn  15 Ehn  46 Ihn	First Day of the First Hand of En'Kara, 10,193 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 193 Contasta Ar
+2310438483000	sun:-73.56	19 Ahn  21 Ehn  20 Ihn	Fifth Day of the Waiting Hand, 10,192 Contasta Ar	Cinquième jour de la Main d'Attente, 10 192 Contasta Ar
+2310438483000	sun:151.2	12 Ahn  00 Ehn  57 Ihn	Sixth Day of the Waiting Hand, 10,192 Contasta Ar	Sixième jour de la Main d'Attente, 10 192 Contasta Ar
+2310485283000	utc	14 Ahn  22 Ehn  20 Ihn	First Day of the First Hand of En'Kara, 10,193 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 193 Contasta Ar
+2310485283000	zone:Asia/Tokyo	2 Ahn  02 Ehn  20 Ihn	First Day of the First Hand of En'Kara, 10,193 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 193 Contasta Ar
+2310485283000	zone:America/Toronto	11 Ahn  08 Ehn  73 Ihn	First Day of the First Hand of En'Kara, 10,193 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 193 Contasta Ar
+2310485283000	sun:-73.56	10 Ahn  14 Ehn  54 Ihn	First Day of the First Hand of En'Kara, 10,193 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 193 Contasta Ar
+2310485283000	sun:151.2	2 Ahn  34 Ehn  11 Ihn	First Day of the First Hand of En'Kara, 10,193 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 193 Contasta Ar
+2310532083000	utc	5 Ahn  15 Ehn  46 Ihn	Second Day of the First Hand of En'Kara, 10,193 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 193 Contasta Ar
+2310532083000	zone:Asia/Tokyo	12 Ahn  35 Ehn  46 Ihn	First Day of the First Hand of En'Kara, 10,193 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 193 Contasta Ar
+2310532083000	zone:America/Toronto	2 Ahn  02 Ehn  20 Ihn	Second Day of the First Hand of En'Kara, 10,193 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 193 Contasta Ar
+2310532083000	sun:-73.56	1 Ahn  08 Ehn  08 Ihn	Second Day of the First Hand of En'Kara, 10,193 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 193 Contasta Ar
+2310532083000	sun:151.2	13 Ahn  27 Ehn  45 Ihn	First Day of the First Hand of En'Kara, 10,193 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 193 Contasta Ar
+2310593283000	utc	19 Ahn  22 Ehn  20 Ihn	Second Day of the First Hand of En'Kara, 10,193 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 193 Contasta Ar
+2310593283000	zone:Asia/Tokyo	7 Ahn  02 Ehn  20 Ihn	Second Day of the First Hand of En'Kara, 10,193 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 193 Contasta Ar
+2310593283000	zone:America/Toronto	16 Ahn  08 Ehn  73 Ihn	Second Day of the First Hand of En'Kara, 10,193 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 193 Contasta Ar
+2310593283000	sun:-73.56	15 Ahn  14 Ehn  70 Ihn	Second Day of the First Hand of En'Kara, 10,193 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 193 Contasta Ar
+2310593283000	sun:151.2	7 Ahn  34 Ehn  28 Ihn	Second Day of the First Hand of En'Kara, 10,193 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 193 Contasta Ar
+2341934442000	utc	14 Ahn  18 Ehn  13 Ihn	Fifth Day of the Waiting Hand, 10,193 Contasta Ar	Cinquième jour de la Main d'Attente, 10 193 Contasta Ar
+2341934442000	zone:Asia/Tokyo	1 Ahn  38 Ehn  13 Ihn	Fifth Day of the Waiting Hand, 10,193 Contasta Ar	Cinquième jour de la Main d'Attente, 10 193 Contasta Ar
+2341934442000	zone:America/Toronto	11 Ahn  04 Ehn  66 Ihn	Fifth Day of the Waiting Hand, 10,193 Contasta Ar	Cinquième jour de la Main d'Attente, 10 193 Contasta Ar
+2341934442000	sun:-73.56	10 Ahn  10 Ehn  31 Ihn	Fifth Day of the Waiting Hand, 10,193 Contasta Ar	Cinquième jour de la Main d'Attente, 10 193 Contasta Ar
+2341934442000	sun:151.2	2 Ahn  29 Ehn  68 Ihn	Fifth Day of the Waiting Hand, 10,193 Contasta Ar	Cinquième jour de la Main d'Attente, 10 193 Contasta Ar
+2341995642000	utc	8 Ahn  24 Ehn  66 Ihn	First Day of the First Hand of En'Kara, 10,194 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 194 Contasta Ar
+2341995642000	zone:Asia/Tokyo	16 Ahn  04 Ehn  66 Ihn	Fifth Day of the Waiting Hand, 10,193 Contasta Ar	Cinquième jour de la Main d'Attente, 10 193 Contasta Ar
+2341995642000	zone:America/Toronto	5 Ahn  11 Ehn  40 Ihn	First Day of the First Hand of En'Kara, 10,194 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 194 Contasta Ar
+2341995642000	sun:-73.56	4 Ahn  17 Ehn  13 Ihn	First Day of the First Hand of En'Kara, 10,194 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 194 Contasta Ar
+2341995642000	sun:151.2	16 Ahn  36 Ehn  51 Ihn	Fifth Day of the Waiting Hand, 10,193 Contasta Ar	Cinquième jour de la Main d'Attente, 10 193 Contasta Ar
+2342042442000	utc	19 Ahn  18 Ehn  13 Ihn	First Day of the First Hand of En'Kara, 10,194 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 194 Contasta Ar
+2342042442000	zone:Asia/Tokyo	6 Ahn  38 Ehn  13 Ihn	First Day of the First Hand of En'Kara, 10,194 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 194 Contasta Ar
+2342042442000	zone:America/Toronto	16 Ahn  04 Ehn  66 Ihn	First Day of the First Hand of En'Kara, 10,194 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 194 Contasta Ar
+2342042442000	sun:-73.56	15 Ahn  10 Ehn  47 Ihn	First Day of the First Hand of En'Kara, 10,194 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 194 Contasta Ar
+2342042442000	sun:151.2	7 Ahn  30 Ehn  05 Ihn	First Day of the First Hand of En'Kara, 10,194 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 194 Contasta Ar
+2342089242000	utc	10 Ahn  11 Ehn  40 Ihn	Second Day of the First Hand of En'Kara, 10,194 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 194 Contasta Ar
+2342089242000	zone:Asia/Tokyo	17 Ahn  31 Ehn  40 Ihn	First Day of the First Hand of En'Kara, 10,194 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 194 Contasta Ar
+2342089242000	zone:America/Toronto	6 Ahn  38 Ehn  13 Ihn	Second Day of the First Hand of En'Kara, 10,194 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 194 Contasta Ar
+2342089242000	sun:-73.56	6 Ahn  04 Ehn  01 Ihn	Second Day of the First Hand of En'Kara, 10,194 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 194 Contasta Ar
+2342089242000	sun:151.2	18 Ahn  23 Ehn  38 Ihn	First Day of the First Hand of En'Kara, 10,194 Contasta Ar	Premier jour de la Première Main d'En'Kara, 10 194 Contasta Ar
+2342150442000	utc	4 Ahn  18 Ehn  13 Ihn	Third Day of the First Hand of En'Kara, 10,194 Contasta Ar	Troisième jour de la Première Main d'En'Kara, 10 194 Contasta Ar
+2342150442000	zone:Asia/Tokyo	11 Ahn  38 Ehn  13 Ihn	Second Day of the First Hand of En'Kara, 10,194 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 194 Contasta Ar
+2342150442000	zone:America/Toronto	1 Ahn  04 Ehn  66 Ihn	Third Day of the First Hand of En'Kara, 10,194 Contasta Ar	Troisième jour de la Première Main d'En'Kara, 10 194 Contasta Ar
+2342150442000	sun:-73.56	20 Ahn  10 Ehn  64 Ihn	Third Day of the First Hand of En'Kara, 10,194 Contasta Ar	Troisième jour de la Première Main d'En'Kara, 10 194 Contasta Ar
+2342150442000	sun:151.2	12 Ahn  30 Ehn  21 Ihn	Second Day of the First Hand of En'Kara, 10,194 Contasta Ar	Deuxième jour de la Première Main d'En'Kara, 10 194 Contasta Ar
