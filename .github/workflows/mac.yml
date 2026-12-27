@@ -1,0 +1,42 @@
+# Tests and builds the Mac app on GitHub's Mac, then saves it in release/.
+name: Mac app
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["mac/**", "testdata/golden.tsv"]
+permissions:
+  contents: write
+concurrency: mac
+jobs:
+  build:
+    runs-on: macos-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Test and build
+        run: |
+          set -o pipefail
+          { sw_vers; mac/test.sh; mac/build.sh; lipo -archs "mac/build/Gorean Clock.app/Contents/MacOS/GoreanClock"; } 2>&1 | tee "$RUNNER_TEMP/log.txt"
+      - name: Run the app
+        run: |
+          set -o pipefail
+          mac/check.sh "$RUNNER_TEMP" 2>&1 | tee -a "$RUNNER_TEMP/log.txt"
+      - name: Save the app
+        run: |
+          git config user.name MrCruello
+          git config user.email 373272576+MrCruello@users.noreply.github.com
+          git add release/GoreanClock-Mac.zip
+          git commit -m "Build the Mac app"
+          git pull --rebase
+          git push
+      - name: Save the pictures for checking
+        if: always()
+        run: |
+          git config user.name MrCruello
+          git config user.email 373272576+MrCruello@users.noreply.github.com
+          git checkout --orphan mac-check
+          git rm -rfq --cached .
+          mkdir -p check && cp "$RUNNER_TEMP"/log.txt "$RUNNER_TEMP"/*.png check/ || true
+          git add -f check
+          git commit -qm "Pictures of the Mac app" && git push -f origin mac-check

@@ -1,2 +1,4 @@
 *.exe
 !/release/GoreanClock.exe
+java/build/
+mac/build/

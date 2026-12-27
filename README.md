@@ -1,14 +1,18 @@
 # Gorean Clock
 
 Shows local and universal time in the calendar of Ar, from John Norman's Gor
-novels. There is a Windows program and an [Android app](#android).
+novels. There are versions for
+[Windows](#windows), [Mac](#mac), [Android](#android) and any computer with
+[Java](#java).
 
 ## Download
 
 - **Windows 10 and 11 (64-bit):** [GoreanClock.exe](https://github.com/MrCruello/gorean-clock/raw/main/release/GoreanClock.exe)
 - **Android 8 or later:** [GoreanClock.apk](https://github.com/MrCruello/gorean-clock/raw/main/release/GoreanClock.apk)
+- **Mac, macOS 13 or later:** [GoreanClock-Mac.zip](https://github.com/MrCruello/gorean-clock/raw/main/release/GoreanClock-Mac.zip)
+- **Windows, Mac or Linux with Java 17 or later:** [GoreanClock.jar](https://github.com/MrCruello/gorean-clock/raw/main/release/GoreanClock.jar)
 
-Both are in the [release](release) folder.
+All are in the [release](release) folder.
 
 ## Windows
 
@@ -35,6 +39,27 @@ Windows time zone.
 **Privacy:** automatic location shows your IP address to ipwho.is, or to
 freeipapi.com if that fails. Setting the place yourself turns this off.
 Settings are in `%APPDATA%\GoreanClock\config.json`.
+
+## Mac
+
+One app for Apple silicon and Intel. Unzip it and move it to Applications. It is
+not signed with a paid Apple developer account, so macOS blocks the first
+opening: open it once, then go to System Settings > Privacy & Security and choose
+**Open Anyway**.
+
+It works like the Windows program, and shows the Ahn and Ehn in the menu bar.
+Closing the window keeps it there. Its menu has **Open at Login** and **Quit**.
+Time comes from pool.ntp.org, time.apple.com or time.cloudflare.com. Location
+works as on Windows, with the same privacy.
+
+## Java
+
+Needs [Java 17 or later](https://adoptium.net). Double-click `GoreanClock.jar`, or
+run `java -jar GoreanClock.jar`. It works like the Windows program, with the same
+servers and the same privacy, but cannot start with the computer. The tray icon
+appears only on systems that have a tray. Settings are in
+`GoreanClock/java.properties` in your settings folder (`%APPDATA%`,
+`~/Library/Application Support` or `~/.config`).
 
 ## Android
 
@@ -86,14 +111,19 @@ Pages used:
 [chronology](https://www.oocities.org/bretthor_kor/chrono.html),
 [time measures](https://www.oocities.org/waterfall_inn/timemeasurecalender.html).
 
-Months and rules are in `internal/gorean`, and ported to Android in
-`Gorean.java`. Both programs are tested against `testdata/golden.tsv`; after
-changing a rule, update both and run
+Months and rules are in `internal/gorean`, ported to Java (Android
+and `java`) in `Gorean.java` and to the Mac in `Gorean.swift`. All are tested
+against `testdata/golden.tsv`; after changing a rule, update the three and run
 `UPDATE_GOLDEN=1 go test ./internal/gorean`.
 
 ## Building
 
 Windows: with Go installed, run `./build.sh`. Tests: `go test ./...`.
+
+Mac: on a Mac with Xcode's command line tools, run `mac/build.sh`. Tests:
+`mac/test.sh`. GitHub also builds and saves the app after each change in `mac`.
+
+Java: with JDK 17 or later, run `java/build.sh`. Tests: `java/test.sh`.
 
 Android: with JDK 17 or later and the Android SDK, run `./gradlew
 assembleDebug` in `android`. Tests: `./gradlew testDebugUnitTest`. Release
