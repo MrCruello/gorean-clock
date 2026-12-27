@@ -1,0 +1,17 @@
+# Runs the Windows, Java and web tests, which all compare with testdata/golden.tsv.
+name: Tests
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - run: go test ./...
+      - run: java/test.sh
+      - run: node --test web-test/test.mjs

@@ -10,7 +10,12 @@ permissions:
 concurrency: mac
 jobs:
   build:
-    runs-on: macos-15-intel # it builds for both processors, and is free sooner than the Apple silicon ones
+    # Each builds for both processors. GitHub is often short of one kind.
+    strategy:
+      fail-fast: false
+      matrix:
+        mac: [macos-latest, macos-15-intel]
+    runs-on: ${{ matrix.mac }}
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
@@ -26,8 +31,11 @@ jobs:
         run: |
           git config user.name MrCruello
           git config user.email 373272576+MrCruello@users.noreply.github.com
+          title="Build the Mac app from ${GITHUB_SHA::7}"
+          git fetch origin main
+          if git log origin/main --format=%s | grep -qxF "$title"; then exit; fi # the other Mac was first
           git add release/GoreanClock-Mac.zip
-          git commit -m "Build the Mac app"
+          git commit -m "$title"
           git pull --rebase
           git push
       - name: Save the pictures for checking
@@ -39,4 +47,4 @@ jobs:
           git rm -rfq --cached .
           mkdir -p check && cp "$RUNNER_TEMP"/log.txt "$RUNNER_TEMP"/*.png check/ || true
           git add -f check
-          git commit -qm "Pictures of the Mac app" && git push -f origin mac-check
+          git commit -qm "Pictures of the Mac app" && git push -f origin mac-check:mac-check-${{ matrix.mac }}
