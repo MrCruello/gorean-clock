@@ -2,17 +2,18 @@
 
 Shows local and universal time in the calendar of Ar, from John Norman's Gor
 novels. There are versions for
-[Windows](#windows), [Mac](#mac), [Android](#android) and any computer with
-[Java](#java).
+[Windows](#windows), [Mac](#mac), [iPhone](#iphone), [Android](#android) and any
+computer with [Java](#java).
 
 ## Download
 
 - **Windows 10 and 11 (64-bit):** [GoreanClock.exe](https://github.com/MrCruello/gorean-clock/raw/main/release/GoreanClock.exe)
 - **Android 8 or later:** [GoreanClock.apk](https://github.com/MrCruello/gorean-clock/raw/main/release/GoreanClock.apk)
+- **iPhone and iPad:** open [mrcruello.github.io/gorean-clock](https://mrcruello.github.io/gorean-clock/) in Safari
 - **Mac, macOS 13 or later:** [GoreanClock-Mac.zip](https://github.com/MrCruello/gorean-clock/raw/main/release/GoreanClock-Mac.zip)
 - **Windows, Mac or Linux with Java 17 or later:** [GoreanClock.jar](https://github.com/MrCruello/gorean-clock/raw/main/release/GoreanClock.jar)
 
-All are in the [release](release) folder.
+The files are in the [release](release) folder.
 
 ## Windows
 
@@ -60,6 +61,17 @@ servers and the same privacy, but cannot start with the computer. The tray icon
 appears only on systems that have a tray. Settings are in
 `GoreanClock/java.properties` in your settings folder (`%APPDATA%`,
 `~/Library/Application Support` or `~/.config`).
+
+## iPhone
+
+A web app. Open [the page](https://mrcruello.github.io/gorean-clock/) in Safari, tap
+Share, then **Add to Home Screen**. It then opens like an app, also without a
+connection. The page works in other browsers too.
+
+- **Time:** web pages cannot use NTP. It uses the time of the web server that the
+  page comes from (GitHub), usually right to about a tenth of a second.
+- **Location:** only asked for when you choose **Show sun time**. If you refuse, the
+  place comes from your IP address, as on Windows. Settings stay on your device.
 
 ## Android
 
@@ -112,8 +124,9 @@ Pages used:
 [time measures](https://www.oocities.org/waterfall_inn/timemeasurecalender.html).
 
 Months and rules are in `internal/gorean`, ported to Java (Android
-and `java`) in `Gorean.java` and to the Mac in `Gorean.swift`. All are tested
-against `testdata/golden.tsv`; after changing a rule, update the three and run
+and `java`) in `Gorean.java`, to the Mac in `Gorean.swift` and to the web
+in `gorean.js`. All are tested against `testdata/golden.tsv`; after changing a
+rule, update all four and run
 `UPDATE_GOLDEN=1 go test ./internal/gorean`.
 
 ## Building
@@ -122,6 +135,9 @@ Windows: with Go installed, run `./build.sh`. Tests: `go test ./...`.
 
 Mac: on a Mac with Xcode's command line tools, run `mac/build.sh`. Tests:
 `mac/test.sh`. GitHub also builds and saves the app after each change in `mac`.
+
+iPhone: the page is `docs`, which GitHub Pages publishes from `main`. It has no
+build step. Tests: `node --test web-test/test.mjs`.
 
 Java: with JDK 17 or later, run `java/build.sh`. Tests: `java/test.sh`.
 

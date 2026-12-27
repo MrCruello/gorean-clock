@@ -4,13 +4,13 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ["mac/**", "testdata/golden.tsv"]
+    paths: ["mac/**", ".github/workflows/mac.yml", "testdata/golden.tsv"]
 permissions:
   contents: write
 concurrency: mac
 jobs:
   build:
-    runs-on: macos-latest
+    runs-on: macos-15-intel # it builds for both processors, and is free sooner than the Apple silicon ones
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
