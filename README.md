@@ -10,7 +10,7 @@ computer with [Java](#java).
 - **Windows 10 and 11 (64-bit):** [GoreanClock.exe](https://github.com/MrCruello/gorean-clock/raw/main/release/GoreanClock.exe)
 - **Android 8 or later:** [GoreanClock.apk](https://github.com/MrCruello/gorean-clock/raw/main/release/GoreanClock.apk)
 - **iPhone and iPad:** open [mrcruello.github.io/gorean-clock](https://mrcruello.github.io/gorean-clock/) in Safari
-- **Mac, macOS 13 or later:** [GoreanClock-Mac.zip](https://github.com/MrCruello/gorean-clock/raw/main/release/GoreanClock-Mac.zip)
+- **Mac, macOS 13 or later:** coming soon; until then, use the Java version
 - **Windows, Mac or Linux with Java 17 or later:** [GoreanClock.jar](https://github.com/MrCruello/gorean-clock/raw/main/release/GoreanClock.jar)
 
 The files are in the [release](release) folder.
