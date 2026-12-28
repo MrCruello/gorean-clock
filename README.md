@@ -2,7 +2,7 @@
 
 Shows local and universal time in the calendar of Ar, from John Norman's Gor
 novels. There are versions for
-[Windows](#windows), [Mac](#mac), [iPhone](#iphone), [Android](#android) and any
+[Windows](#windows), [iPhone](#iphone), [Android](#android) and any
 computer with [Java](#java).
 
 ## Download
@@ -10,7 +10,6 @@ computer with [Java](#java).
 - **Windows 10 and 11 (64-bit):** [GoreanClock.exe](https://github.com/MrCruello/gorean-clock/raw/main/release/GoreanClock.exe)
 - **Android 8 or later:** [GoreanClock.apk](https://github.com/MrCruello/gorean-clock/raw/main/release/GoreanClock.apk)
 - **iPhone and iPad:** open [mrcruello.github.io/gorean-clock](https://mrcruello.github.io/gorean-clock/) in Safari
-- **Mac, macOS 13 or later:** coming soon; until then, use the Java version
 - **Windows, Mac or Linux with Java 17 or later:** [GoreanClock.jar](https://github.com/MrCruello/gorean-clock/raw/main/release/GoreanClock.jar)
 
 The files are in the [release](release) folder.
@@ -40,18 +39,6 @@ Windows time zone.
 **Privacy:** automatic location shows your IP address to ipwho.is, or to
 freeipapi.com if that fails. Setting the place yourself turns this off.
 Settings are in `%APPDATA%\GoreanClock\config.json`.
-
-## Mac
-
-One app for Apple silicon and Intel. Unzip it and move it to Applications. It is
-not signed with a paid Apple developer account, so macOS blocks the first
-opening: open it once, then go to System Settings > Privacy & Security and choose
-**Open Anyway**.
-
-It works like the Windows program, and shows the Ahn and Ehn in the menu bar.
-Closing the window keeps it there. Its menu has **Open at Login** and **Quit**.
-Time comes from pool.ntp.org, time.apple.com or time.cloudflare.com. Location
-works as on Windows, with the same privacy.
 
 ## Java
 
@@ -123,18 +110,14 @@ Pages used:
 [chronology](https://www.oocities.org/bretthor_kor/chrono.html),
 [time measures](https://www.oocities.org/waterfall_inn/timemeasurecalender.html).
 
-Months and rules are in `internal/gorean`, ported to Java (Android
-and `java`) in `Gorean.java`, to the Mac in `Gorean.swift` and to the web
-in `gorean.js`. All are tested against `testdata/golden.tsv`; after changing a
-rule, update all four and run
+Months and rules are in `internal/gorean`, ported to Java (Android and `java`)
+in `Gorean.java` and to the web in `gorean.js`. All are tested against
+`testdata/golden.tsv`; after changing a rule, update all of them and run
 `UPDATE_GOLDEN=1 go test ./internal/gorean`.
 
 ## Building
 
 Windows: with Go installed, run `./build.sh`. Tests: `go test ./...`.
-
-Mac: on a Mac with Xcode's command line tools, run `mac/build.sh`. Tests:
-`mac/test.sh`. GitHub also builds and saves the app after each change in `mac`.
 
 iPhone: the page is `docs`, which GitHub Pages publishes from `main`. It has no
 build step. Tests: `node --test web-test/test.mjs`.
