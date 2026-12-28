@@ -153,8 +153,14 @@ private struct PanelView: View {
 private struct SettingsView: View {
     @ObservedObject var model: ClockModel
     @State private var auto = true
-    @State private var name = "", longitude = "", zone = "", server = "", offset = ""
+    @State private var name = ""
+    @State private var longitude = ""
+    @State private var zone = ""
+    @State private var server = ""
+    @State private var offset = ""
     @State private var problem: String?
+
+    init(model: ClockModel) { self.model = model }
 
     var body: some View {
         let t = model.t
