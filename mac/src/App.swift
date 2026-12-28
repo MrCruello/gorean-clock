@@ -22,7 +22,8 @@ struct GoreanClockApp: App {
 }
 
 private func color(_ rgb: Int) -> Color {
-    Color(red: Double(rgb >> 16) / 255, green: Double(rgb >> 8 & 255) / 255, blue: Double(rgb & 255) / 255)
+    func part(_ shift: Int) -> Double { Double((rgb >> shift) & 255) / 255 }
+    return Color(red: part(16), green: part(8), blue: part(0))
 }
 
 private let back = color(0x1D232A), card = color(0x28313A), ink = color(0xF0E8DC), muted = color(0x9CAAB4), accent = color(0xE6A05C)

@@ -62,10 +62,7 @@ struct Tests {
             withUnsafeMutablePointer(to: &from) {
                 $0.withMemoryRebound(to: sockaddr.self, capacity: 1) {
                     _ = recvfrom(fd, &req, 48, 0, $0, &length)
-                    let t = Date().timeIntervalSince1970 + ahead + 2_208_988_800
-                    let stamp = UInt64(t) << 32 | UInt64(t.truncatingRemainder(dividingBy: 1) * 4_294_967_296)
-                    let bytes = (0..<8).map { UInt8(truncatingIfNeeded: stamp >> UInt64(56 - 8 * $0)) }
-                    var r = [4 << 3 | 4, 2] + [UInt8](repeating: 0, count: 22) + req[40..<48] + bytes + bytes
+                    var r = answer(req, ahead)
                     change(&r)
                     sendto(fd, r, r.count, 0, $0, length)
                 }
@@ -73,6 +70,22 @@ struct Tests {
             close(fd)
         }
         return "127.0.0.1:\(UInt16(bigEndian: a.sin_port))"
+    }
+
+    private static func answer(_ request: [UInt8], _ ahead: Double) -> [UInt8] {
+        let t: Double = Date().timeIntervalSince1970 + ahead + 2_208_988_800
+        let fraction: Double = (t - t.rounded(.down)) * 4_294_967_296
+        let stamp: UInt64 = (UInt64(t) << 32) + UInt64(fraction)
+        var r = [UInt8](repeating: 0, count: 48)
+        r[0] = 4 << 3 | 4 // version 4, server
+        r[1] = 2 // stratum
+        for i in 0..<8 {
+            let byte = UInt8(truncatingIfNeeded: stamp >> UInt64(56 - 8 * i))
+            r[24 + i] = request[40 + i]
+            r[32 + i] = byte
+            r[40 + i] = byte
+        }
+        return r
     }
 
     static func near(_ want: Double, _ got: Int, line: Int = #line) {

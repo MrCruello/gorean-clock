@@ -22,8 +22,16 @@ jobs:
       - name: Test and build
         run: |
           set -o pipefail
-          { sw_vers; mac/test.sh; mac/build.sh; lipo -archs "mac/build/Gorean Clock.app/Contents/MacOS/GoreanClock"; } 2>&1 | tee "$RUNNER_TEMP/log.txt"
+          {
+            sw_vers
+            failed=0
+            mac/test.sh || failed=1 # go on, to see all problems in one run
+            mac/build.sh || failed=1
+            lipo -archs "mac/build/Gorean Clock.app/Contents/MacOS/GoreanClock" || failed=1
+            exit $failed
+          } 2>&1 | tee "$RUNNER_TEMP/log.txt"
       - name: Run the app
+        if: ${{ !cancelled() }}
         run: |
           set -o pipefail
           mac/check.sh "$RUNNER_TEMP" 2>&1 | tee -a "$RUNNER_TEMP/log.txt"
